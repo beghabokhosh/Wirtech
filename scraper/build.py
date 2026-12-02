@@ -160,28 +160,40 @@ def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
     candidates = uniq_candidates[:max_links]
 
     if not candidates:
+        # Preserve fallback images/content even when no candidates (e.g. unresolved google URLs)
+        fallback_imgs = []
+        if story.get("rss_image"):
+            fallback_imgs.append(story["rss_image"])
+        if story.get("image"):
+            fallback_imgs.append(story["image"])
+        if fallback_imgs:
+            story["images_collected"] = fallback_imgs
+        if not story.get("content_collected") and not story.get("content_hint"):
+            story["content_collected"] = story.get("description") or story.get("summary") or ""
+        story["_extract_results"] = []
+        story["_fallback_used"] = False
         return story
 
-        # Fetch each candidate with detailed debug for first 5 stories
-        results: list[dict] = []
-        debug_log = []
-        for cand in candidates:
-            res = extract_for_link(client, cand["url"])
-            if res:
-                res["publisher_hint"] = cand.get("publisher", "")
-                results.append(res)
-                debug_log.append(f"  OK {cand['url'][:70]} -> {len(res.get('content',''))} chars img={len(res.get('images',[]))}")
-            else:
-                debug_log.append(f"  FAIL {cand['url'][:70]}")
-            time.sleep(0.35)
-        # stash debug for pipeline summary
-        try:
-            if debug_log and len(getattr(enrich_story, "_debug_samples", [])) < 8:
-                if not hasattr(enrich_story, "_debug_samples"):
-                    enrich_story._debug_samples = []  # type: ignore
-                enrich_story._debug_samples.append((story.get("title","")[:50], debug_log))  # type: ignore
-        except Exception:
-            pass
+    # Fetch each candidate with detailed debug
+    results: list[dict] = []
+    debug_log: list[str] = []
+    for cand in candidates:
+        res = extract_for_link(client, cand["url"])
+        if res:
+            res["publisher_hint"] = cand.get("publisher", "")
+            results.append(res)
+            debug_log.append(f"  OK {cand['url'][:70]} -> {len(res.get('content',''))} chars img={len(res.get('images',[]))}")
+        else:
+            debug_log.append(f"  FAIL {cand['url'][:70]}")
+        time.sleep(0.35)
+    # stash debug for pipeline summary
+    try:
+        if debug_log and len(getattr(enrich_story, "_debug_samples", [])) < 8:
+            if not hasattr(enrich_story, "_debug_samples"):
+                enrich_story._debug_samples = []  # type: ignore
+            enrich_story._debug_samples.append((story.get("title","")[:50], debug_log))  # type: ignore
+    except Exception:
+        pass
 
     if not results:
         # No extraction succeeded — keep story with what we had, but preserve rss_image
