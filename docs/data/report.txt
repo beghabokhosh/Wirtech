@@ -1,9 +1,16 @@
-WirTech scrape report — 2026-12-02T22:23:26.543496Z
+WirTech scrape report — 2026-12-02T22:27:05.759532Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 0 (0%)
-With full text: 70 (70%)
+With full text: 69 (69%)
 Fallback used: 0
 By source: {'perplexity': 20, 'google_news': 80}
-By category: {'Other': 34, 'Entertainment': 14, 'Sports': 15, 'Business': 8, 'Health': 4, 'Technology': 12, 'World': 8, 'Science': 5}
+By category: {'Other': 33, 'Entertainment': 14, 'Sports': 14, 'Business': 8, 'Health': 4, 'Technology': 13, 'World': 8, 'Science': 6}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
+Elapsed: 146.62s
+
+--- Debug ---
+  Rubio warns of a growing risk of Ukraine war sprea images_collected=None content_len=0 best=False results=0
+  German embassy in Kyiv damaged as eight killed in  images_collected=None content_len=0 best=False results=0
+  BBC images_collected=None content_len=0 best=False results=0
+

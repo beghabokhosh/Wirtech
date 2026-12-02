@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T22:23:26.543496Z",
-    "generated_at_gregorian": "2026-12-02 22:23 UTC",
-    "generated_at_jalali": "1405/09/12 - 01:53",
+    "generated_at": "2026-12-02T22:27:05.759532Z",
+    "generated_at_gregorian": "2026-12-02 22:27 UTC",
+    "generated_at_jalali": "1405/09/12 - 01:57",
     "version": "1.0.0",
     "brand": "WirTech",
     "sources": [
@@ -19,26 +19,27 @@
       "jalali_tz": "Asia/Tehran"
     },
     "stats": {
-      "google_raw": 505,
+      "google_raw": 504,
       "perplexity_raw": 20,
-      "enriched": 405,
+      "enriched": 404,
       "with_image": 0,
-      "with_text": 70,
+      "with_text": 69,
       "fallback_used": 0,
+      "_debug": "  Rubio warns of a growing risk of Ukraine war sprea images_collected=None content_len=0 best=False results=0\n  German embassy in Kyiv damaged as eight killed in  images_collected=None content_len=0 best=False results=0\n  BBC images_collected=None content_len=0 best=False results=0\n",
       "total": 100,
       "by_source": {
         "perplexity": 20,
         "google_news": 80
       },
       "by_category": {
-        "Other": 34,
+        "Other": 33,
         "Entertainment": 14,
-        "Sports": 15,
+        "Sports": 14,
         "Business": 8,
         "Health": 4,
-        "Technology": 12,
+        "Technology": 13,
         "World": 8,
-        "Science": 5
+        "Science": 6
       }
     },
     "jalali_checks": [
@@ -61,7 +62,7 @@
         "ok": true
       }
     ],
-    "elapsed_sec": 138.29
+    "elapsed_sec": 146.62
   },
   "categories": [
     "World",
@@ -83,9 +84,9 @@
       "caption": "Defense Minister Güler spoke after meeting Hegseth at the Pentagon, as Ankara races for sanctions relief before Democrats take Congress.",
       "content": "Defense Minister Güler spoke after meeting Hegseth at the Pentagon, as Ankara races for sanctions relief before Democrats take Congress.",
       "content_from": "https://www.perplexity.ai/discover/article/turkey-says-it-s-ready-to-give-YFuktJy2Tfq_whi5qRcQvA",
-      "published_at_iso": "2026-12-02T22:22:56.410741Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:31.390037Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -95,7 +96,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/turkey-says-it-s-ready-to-give-YFuktJy2Tfq_whi5qRcQvA",
-      "scraped_at": "2026-12-02T22:23:26.087803Z",
+      "scraped_at": "2026-12-02T22:27:04.922851Z",
       "_word_count": 20,
       "_fallback_used": false
     },
@@ -107,9 +108,9 @@
       "caption": "The first state visit by a North Korean leader since 1982 comes ahead of Xi's planned meeting with Trump in Miami.",
       "content": "The first state visit by a North Korean leader since 1982 comes ahead of Xi's planned meeting with Trump in Miami.",
       "content_from": "https://www.perplexity.ai/discover/article/xi-hosts-kim-on-first-state-vi-q3.urhq5TP60D.ZgJysM4A",
-      "published_at_iso": "2026-12-02T22:22:56.306676Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:31.153148Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -119,7 +120,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/xi-hosts-kim-on-first-state-vi-q3.urhq5TP60D.ZgJysM4A",
-      "scraped_at": "2026-12-02T22:23:26.087784Z",
+      "scraped_at": "2026-12-02T22:27:04.922810Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -131,9 +132,9 @@
       "caption": "In the party's first contested leader race since 1994, Schumer will lead a 56-44 Democratic majority when Congress convenes Jan. 3.",
       "content": "In the party's first contested leader race since 1994, Schumer will lead a 56-44 Democratic majority when Congress convenes Jan. 3.",
       "content_from": "https://www.perplexity.ai/discover/article/schumer-beats-van-hollen-to-st-YGN3OPqbTxOoltt04k1mvg",
-      "published_at_iso": "2026-12-02T22:22:56.154319Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:31.017282Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -143,7 +144,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/schumer-beats-van-hollen-to-st-YGN3OPqbTxOoltt04k1mvg",
-      "scraped_at": "2026-12-02T22:23:26.087763Z",
+      "scraped_at": "2026-12-02T22:27:04.922772Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -155,9 +156,9 @@
       "caption": "Trump says Washington wants a lasting end to the war, not a short-term fix. He spoke hours after Qatar said it was working to restart talks.",
       "content": "Trump says Washington wants a lasting end to the war, not a short-term fix. He spoke hours after Qatar said it was working to restart talks.",
       "content_from": "https://www.perplexity.ai/discover/article/trump-says-us-no-longer-seekin-gC0DQv05SXWeYhzJuzjaiQ",
-      "published_at_iso": "2026-12-02T22:22:56.066083Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.847499Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -167,7 +168,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/trump-says-us-no-longer-seekin-gC0DQv05SXWeYhzJuzjaiQ",
-      "scraped_at": "2026-12-02T22:23:26.087746Z",
+      "scraped_at": "2026-12-02T22:27:04.922732Z",
       "_word_count": 26,
       "_fallback_used": false
     },
@@ -179,9 +180,9 @@
       "caption": "A Guards navy official said Tehran could target U.S. interests across the region, as Iran claimed three tankers hit mines near Hormuz.",
       "content": "A Guards navy official said Tehran could target U.S. interests across the region, as Iran claimed three tankers hit mines near Hormuz.",
       "content_from": "https://www.perplexity.ai/discover/article/iran-s-guards-vow-to-soon-coun-fDKe_F2GQp.oxkyU.V_8Gg",
-      "published_at_iso": "2026-12-02T22:22:55.974181Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.656557Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -191,7 +192,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/iran-s-guards-vow-to-soon-coun-fDKe_F2GQp.oxkyU.V_8Gg",
-      "scraped_at": "2026-12-02T22:23:26.087729Z",
+      "scraped_at": "2026-12-02T22:27:04.922686Z",
       "_word_count": 22,
       "_fallback_used": false
     },
@@ -203,9 +204,9 @@
       "caption": "Net outflows of up to 890,000 immigrants would outweigh roughly 500,000 more births than deaths, decades ahead of CBO projections.",
       "content": "Net outflows of up to 890,000 immigrants would outweigh roughly 500,000 more births than deaths, decades ahead of CBO projections.",
       "content_from": "https://www.perplexity.ai/discover/article/brookings-aei-study-projects-f-O01iqae5RYWRI_jU484YDA",
-      "published_at_iso": "2026-12-02T22:22:55.893650Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.512533Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -215,7 +216,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/brookings-aei-study-projects-f-O01iqae5RYWRI_jU484YDA",
-      "scraped_at": "2026-12-02T22:23:26.087712Z",
+      "scraped_at": "2026-12-02T22:27:04.922648Z",
       "_word_count": 20,
       "_fallback_used": false
     },
@@ -227,9 +228,9 @@
       "caption": "The 249-176 vote, with 46 Democrats joining Republicans, caps a four-year push to speed approvals for power plants, pipelines and data centers.",
       "content": "The 249-176 vote, with 46 Democrats joining Republicans, caps a four-year push to speed approvals for power plants, pipelines and data centers.",
       "content_from": "https://www.perplexity.ai/discover/article/house-sends-sweeping-permittin-a2Alq41mTniKJ6LCszU5Tw",
-      "published_at_iso": "2026-12-02T22:22:55.815512Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.384974Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -239,7 +240,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/house-sends-sweeping-permittin-a2Alq41mTniKJ6LCszU5Tw",
-      "scraped_at": "2026-12-02T22:23:26.087695Z",
+      "scraped_at": "2026-12-02T22:27:04.922611Z",
       "_word_count": 22,
       "_fallback_used": false
     },
@@ -251,9 +252,9 @@
       "caption": "The October test in low-Earth orbit had not been made public before. One Reuters source said the weapon was a kinetic system able to strike satellites.",
       "content": "The October test in low-Earth orbit had not been made public before. One Reuters source said the weapon was a kinetic system able to strike satellites.",
       "content_from": "https://www.perplexity.ai/discover/article/pentagon-confirms-china-tested-lE8W7upiTgeWmYR2RACCWQ",
-      "published_at_iso": "2026-12-02T22:22:55.707763Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.269845Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -263,7 +264,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/pentagon-confirms-china-tested-lE8W7upiTgeWmYR2RACCWQ",
-      "scraped_at": "2026-12-02T22:23:26.087679Z",
+      "scraped_at": "2026-12-02T22:27:04.922567Z",
       "_word_count": 26,
       "_fallback_used": false
     },
@@ -275,9 +276,9 @@
       "caption": "The four-party change bloc holds 48 Knesset seats, short of a majority, as President Herzog's Sunday deadline nears.",
       "content": "The four-party change bloc holds 48 Knesset seats, short of a majority, as President Herzog's Sunday deadline nears.",
       "content_from": "https://www.perplexity.ai/discover/article/eisenkot-seals-coalition-deal-yXEQow.qS9.ihneU9qj6hA",
-      "published_at_iso": "2026-12-02T22:22:55.573454Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.153339Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -287,7 +288,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/eisenkot-seals-coalition-deal-yXEQow.qS9.ihneU9qj6hA",
-      "scraped_at": "2026-12-02T22:23:26.087661Z",
+      "scraped_at": "2026-12-02T22:27:04.922528Z",
       "_word_count": 18,
       "_fallback_used": false
     },
@@ -299,9 +300,9 @@
       "caption": "Approved unanimously after a 419-4 House vote, the bill would let survivors and state prosecutors sue the Justice Department over withheld files.",
       "content": "Approved unanimously after a 419-4 House vote, the bill would let survivors and state prosecutors sue the Justice Department over withheld files.",
       "content_from": "https://www.perplexity.ai/discover/article/senate-passes-new-epstein-file-6uIhgxJ5R2i1jwAk9e44TA",
-      "published_at_iso": "2026-12-02T22:22:55.458365Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:30.022840Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -311,7 +312,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/senate-passes-new-epstein-file-6uIhgxJ5R2i1jwAk9e44TA",
-      "scraped_at": "2026-12-02T22:23:26.087641Z",
+      "scraped_at": "2026-12-02T22:27:04.922490Z",
       "_word_count": 22,
       "_fallback_used": false
     },
@@ -323,9 +324,9 @@
       "caption": "The MoD and U.S. Air Force say they are responding at the Cambridgeshire base, which houses U.S. and NATO intelligence staff.",
       "content": "The MoD and U.S. Air Force say they are responding at the Cambridgeshire base, which houses U.S. and NATO intelligence staff.",
       "content_from": "https://www.perplexity.ai/discover/article/suspicious-package-sparks-resp-kwgP2H9AS5emt3.Ru0i77A",
-      "published_at_iso": "2026-12-02T22:22:55.375342Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.882843Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -335,7 +336,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/suspicious-package-sparks-resp-kwgP2H9AS5emt3.Ru0i77A",
-      "scraped_at": "2026-12-02T22:23:26.087623Z",
+      "scraped_at": "2026-12-02T22:27:04.922452Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -347,9 +348,9 @@
       "caption": "Berkshire Hathaway said its chairman emeritus died peacefully Tuesday, after handing leadership to CEO Greg Abel and his son Howard Buffett.",
       "content": "Berkshire Hathaway said its chairman emeritus died peacefully Tuesday, after handing leadership to CEO Greg Abel and his son Howard Buffett.",
       "content_from": "https://www.perplexity.ai/discover/article/warren-buffett-the-oracle-of-o-H2APOvRtTkeZ1e1XMeE7hg",
-      "published_at_iso": "2026-12-02T22:22:55.296423Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.764951Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -359,7 +360,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/warren-buffett-the-oracle-of-o-H2APOvRtTkeZ1e1XMeE7hg",
-      "scraped_at": "2026-12-02T22:23:26.087606Z",
+      "scraped_at": "2026-12-02T22:27:04.922414Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -371,9 +372,9 @@
       "caption": "Iranian Parliament Speaker Ghalibaf warned no one could export Gulf oil if the U.S. naval blockade continues in the nine-month war.",
       "content": "Iranian Parliament Speaker Ghalibaf warned no one could export Gulf oil if the U.S. naval blockade continues in the nine-month war.",
       "content_from": "https://www.perplexity.ai/discover/article/iran-threatens-gulf-oil-export-5XigdnCsRnStJaN_xAzNnA",
-      "published_at_iso": "2026-12-02T22:22:55.207194Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.640967Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -383,7 +384,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/iran-threatens-gulf-oil-export-5XigdnCsRnStJaN_xAzNnA",
-      "scraped_at": "2026-12-02T22:23:26.087587Z",
+      "scraped_at": "2026-12-02T22:27:04.922373Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -395,9 +396,9 @@
       "caption": "A debris flow struck a Lake Sherwood home in Ventura County, while flash flood warnings covered more than 16 million people.",
       "content": "A debris flow struck a Lake Sherwood home in Ventura County, while flash flood warnings covered more than 16 million people.",
       "content_from": "https://www.perplexity.ai/discover/article/southern-california-storm-floo-KKM_sqrJTTOC5tfZJ.8dJQ",
-      "published_at_iso": "2026-12-02T22:22:55.106921Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.518560Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -407,7 +408,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/southern-california-storm-floo-KKM_sqrJTTOC5tfZJ.8dJQ",
-      "scraped_at": "2026-12-02T22:23:26.087570Z",
+      "scraped_at": "2026-12-02T22:27:04.922331Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -419,9 +420,9 @@
       "caption": "Her office said she found the Capitol's attending physician office unexpectedly closed before EMTs took her to a hospital.",
       "content": "Her office said she found the Capitol's attending physician office unexpectedly closed before EMTs took her to a hospital.",
       "content_from": "https://www.perplexity.ai/discover/article/rep-pressley-hospitalized-afte-S9nEAw4QRG2sZs6f1RpIRw",
-      "published_at_iso": "2026-12-02T22:22:54.985188Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.400029Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -431,7 +432,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/rep-pressley-hospitalized-afte-S9nEAw4QRG2sZs6f1RpIRw",
-      "scraped_at": "2026-12-02T22:23:26.087554Z",
+      "scraped_at": "2026-12-02T22:27:04.922291Z",
       "_word_count": 19,
       "_fallback_used": false
     },
@@ -443,9 +444,9 @@
       "caption": "The Agioi Fanendes left waters off New York for a non-US destination, meaning no fuel from the October pact reached American shores.",
       "content": "The Agioi Fanendes left waters off New York for a non-US destination, meaning no fuel from the October pact reached American shores.",
       "content_from": "https://www.perplexity.ai/discover/article/trump-s-russian-diesel-deal-fa-zJYpinnETiam9t_cuxlg2g",
-      "published_at_iso": "2026-12-02T22:22:54.892866Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.280826Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -455,7 +456,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/trump-s-russian-diesel-deal-fa-zJYpinnETiam9t_cuxlg2g",
-      "scraped_at": "2026-12-02T22:23:26.087537Z",
+      "scraped_at": "2026-12-02T22:27:04.922246Z",
       "_word_count": 22,
       "_fallback_used": false
     },
@@ -467,9 +468,9 @@
       "caption": "The Transportation Secretary told senators the contractor won't release outage logs and the FAA plans to hire another firm to monitor it.",
       "content": "The Transportation Secretary told senators the contractor won't release outage logs and the FAA plans to hire another firm to monitor it.",
       "content_from": "https://www.perplexity.ai/discover/article/duffy-blames-l3harris-for-grou-do1oZdXgTxG6QwzkJtMCGQ",
-      "published_at_iso": "2026-12-02T22:22:54.786885Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.158350Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -479,7 +480,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/duffy-blames-l3harris-for-grou-do1oZdXgTxG6QwzkJtMCGQ",
-      "scraped_at": "2026-12-02T22:23:26.087519Z",
+      "scraped_at": "2026-12-02T22:27:04.922207Z",
       "_word_count": 22,
       "_fallback_used": false
     },
@@ -491,9 +492,9 @@
       "caption": "Poland sought allied interceptions over Ukraine after Russian missiles crashed on its soil; Germany objected, while Rubio urged coordination with Kyiv.",
       "content": "Poland sought allied interceptions over Ukraine after Russian missiles crashed on its soil; Germany objected, while Rubio urged coordination with Kyiv.",
       "content_from": "https://www.perplexity.ai/discover/article/rutte-says-no-nato-consensus-o-N_2dZBR0QHyvCCj4UvLTcg",
-      "published_at_iso": "2026-12-02T22:22:54.611813Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:29.042886Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -503,7 +504,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/rutte-says-no-nato-consensus-o-N_2dZBR0QHyvCCj4UvLTcg",
-      "scraped_at": "2026-12-02T22:23:26.087501Z",
+      "scraped_at": "2026-12-02T22:27:04.922168Z",
       "_word_count": 21,
       "_fallback_used": false
     },
@@ -515,9 +516,9 @@
       "caption": "Citing U.S. officials, the Times says Iranian drones and missiles struck at least 15 U.S.-protected ships in November despite stepped-up American strikes.",
       "content": "Citing U.S. officials, the Times says Iranian drones and missiles struck at least 15 U.S.-protected ships in November despite stepped-up American strikes.",
       "content_from": "https://www.perplexity.ai/discover/article/us-hormuz-losses-exceed-pentag-zM91LZrLTKS6cnRIBy40zg",
-      "published_at_iso": "2026-12-02T22:22:54.523903Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:28.912813Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -527,7 +528,7 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/us-hormuz-losses-exceed-pentag-zM91LZrLTKS6cnRIBy40zg",
-      "scraped_at": "2026-12-02T22:23:26.087482Z",
+      "scraped_at": "2026-12-02T22:27:04.922125Z",
       "_word_count": 22,
       "_fallback_used": false
     },
@@ -539,9 +540,9 @@
       "caption": "Nvidia's top lawyer faced House committee leaders behind closed doors a day after CEO Jensen Huang said compliance was his responsibility.",
       "content": "Nvidia's top lawyer faced House committee leaders behind closed doors a day after CEO Jensen Huang said compliance was his responsibility.",
       "content_from": "https://www.perplexity.ai/discover/article/blanche-says-nvidia-not-doj-ta-6DBsRmt_T4CN1yh1tEEWwg",
-      "published_at_iso": "2026-12-02T22:22:54.442885Z",
-      "published_gregorian": "2026-12-02 22:22 UTC",
-      "published_jalali": "1405/09/12 - 01:52",
+      "published_at_iso": "2026-12-02T22:26:28.789375Z",
+      "published_gregorian": "2026-12-02 22:26 UTC",
+      "published_jalali": "1405/09/12 - 01:56",
       "images": [],
       "links": [
         {
@@ -551,52 +552,8 @@
         }
       ],
       "primary_link": "https://www.perplexity.ai/discover/article/blanche-says-nvidia-not-doj-ta-6DBsRmt_T4CN1yh1tEEWwg",
-      "scraped_at": "2026-12-02T22:23:26.087462Z",
+      "scraped_at": "2026-12-02T22:27:04.922064Z",
       "_word_count": 21,
-      "_fallback_used": false
-    },
-    {
-      "id": "e43824b801f2199f",
-      "source": "google_news",
-      "category": "Other",
-      "title": "Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns - The New York Times",
-      "caption": "Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns &nbsp;&nbsp; The New York Times Supreme Court scrutinizes AR-15 bans during oral arguments in its latest major gun rights case. Here are the key takeaways. &nbsp;&nbsp; Yahoo Supreme Court questions constitutionality of CT’s AR-15 ban &nbsp;&nbsp; Hartford Courant Supreme Court seems split on whether assault ",
-      "content": "Majority of Supreme Court Seems Skeptical of Bans on AR-15-Style Guns &nbsp;&nbsp; The New York Times    Supreme Court scrutinizes AR-15 bans during oral arguments in its latest major gun rights case. Here are the key takeaways. &nbsp;&nbsp; Yahoo    Supreme Court questions constitutionality of CT’s AR-15 ban &nbsp;&nbsp; Hartford Courant    Supreme Court seems split on whether assault weapons bans violate the Second Amendment &nbsp;&nbsp; Dallas News    Supreme Court asks: Are AR-15s too popular to ban? &nbsp;&nbsp; Axios",
-      "content_from": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzd0wxeXBoVFlLMjRUYnI3ckZfcU1NdWRranFWNzgzR3F4MU4yN05WRGJNN0lkQjAyTjUwLUp1ZWtBQlJObnF3Y2VITWtWMkdhWU9vNDRmT2FNcTByX1lTWFNvN0Eya2hsQmFWLU9HMmllX1RaMVE?oc=5",
-      "published_at_iso": "2026-12-02T21:52:33Z",
-      "published_gregorian": "2026-12-02 21:52 UTC",
-      "published_jalali": "1405/09/12 - 01:22",
-      "images": [],
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzd0wxeXBoVFlLMjRUYnI3ckZfcU1NdWRranFWNzgzR3F4MU4yN05WRGJNN0lkQjAyTjUwLUp1ZWtBQlJObnF3Y2VITWtWMkdhWU9vNDRmT2FNcTByX1lTWFNvN0Eya2hsQmFWLU9HMmllX1RaMVE?oc=5",
-          "publisher": "The New York Times",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMWVRTjh3REx2dExueWNwWTJ1NWoyVFpER2RwLXo3cS15S0lmWVRza0REdGgyaWQ0VDN4S0ZQX2ktQzdzcWlmd09nUU1NaGJEZWtCaUFLRFAxNkpJTkhBTXc5V29TYzZ2S3VtUFMzVTdqTkg0dFB3OUFUZU5UdVpCNE4zdzNYNVNLQXRTQVAwaXNWNDQ1cXQ2ZUtrQ1E0V1J2end3Q2lkR01pZ3NOYVB1UWxQUUJITl9mbWpmelAzRUpNeS1aYjFVMmpfR2VCaGFqLXFFS1h1MUM2OGJPOVpib0ZybkZkbU53aFVfdTNNZ21BQWppUUlOUXo3OGl4bm8?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOblpWN2Z1OEFhSGhEcjdIOFB5RkVsSE5ySXl1SG1YcHZKYU1yZFhXNU44bVdTZlNHV2dBVjlaZk0ydVZpbXExbzJrTnFQZGtLYncySklZci04N3lIVlQzZjBTakFjR3FKQjNIQWxqZTBCYUZwd3V1Nzl5T1h0S19xd2xWdWhPY1dGSUxfV3VIMVlhNnEyaEY3ZGJn?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWk5qb2FLTTBUX1loWW1hTDB4SmxIWnBzX3Nfd3JEUVpYcnVBaDlXUzlPbzdDMzRkeGliR3pKNHlYRXpQQ09wUEROWWZJdmdCSzBqc2tWeUJ4T2pfdHM0MWxCYms1UDhXTkNtMDRHSkZ6WUFfcThqMXl1YlROUVU4OVpXYUd6dGtiLS1tLWtiRmVqU2JpMVVSVTZ5NVVzT01p?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHdmVG1IYUY2SlI0V09fTnlMcXBwNVZMOXBhMi0zRVFTVm5aWFNqN3JlbjJjbWlOVTA0ZGxmTTE4Y01xeFQ1aS16NjNYaGhzaXFHMzdFel83Rm1STlJ0NTZiVW1rYnZpbWxyN0ZQa1dLWm9pUno4aEdxUmdYT0VsX0NhX1ozZkRJSmNqcg?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        }
-      ],
-      "primary_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzd0wxeXBoVFlLMjRUYnI3ckZfcU1NdWRranFWNzgzR3F4MU4yN05WRGJNN0lkQjAyTjUwLUp1ZWtBQlJObnF3Y2VITWtWMkdhWU9vNDRmT2FNcTByX1lTWFNvN0Eya2hsQmFWLU9HMmllX1RaMVE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085510Z",
-      "_word_count": 76,
       "_fallback_used": false
     },
     {
@@ -604,8 +561,8 @@
       "source": "google_news",
       "category": "Entertainment",
       "title": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65 - Deadline",
-      "caption": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65 &nbsp;&nbsp; Deadline Chi McBride, ‘Boston Public’ and ‘Hawaii Five-0’ actor, dies at 65, TMZ reports &nbsp;&nbsp; FOX 13 Tampa Bay Chi McBride, 'Boston Public' and 'Hawaii Five-0' star, dead at 65 &nbsp;&nbsp; 13wham.com Chi McBride Cause of Death: Everything We Know So Far &nbsp;&nbsp; Parade Magazine ‘Boston Pub",
-      "content": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65 &nbsp;&nbsp; Deadline    Chi McBride, ‘Boston Public’ and ‘Hawaii Five-0’ actor, dies at 65, TMZ reports &nbsp;&nbsp; FOX 13 Tampa Bay    Chi McBride, 'Boston Public' and 'Hawaii Five-0' star, dead at 65 &nbsp;&nbsp; 13wham.com    Chi McBride Cause of Death: Everything We Know So Far &nbsp;&nbsp; Parade Magazine    ‘Boston Public’ Star Chi McBride Dies at 65 &nbsp;&nbsp; extratv.com",
+      "caption": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65 &nbsp;&nbsp; Deadline 'Hawaii Five-0' Actor Chi McBride Dead at 65 &nbsp;&nbsp; TMZ Chi McBride, ‘Boston Public’ and ‘Hawaii Five-0’ actor, dies at 65, TMZ reports &nbsp;&nbsp; FOX 5 DC Chi McBride Cause of Death: Everything We Know So Far &nbsp;&nbsp; Parade Magazine Popular TV and film actor, known for ‘Hawaii Fi",
+      "content": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65 &nbsp;&nbsp; Deadline    'Hawaii Five-0' Actor Chi McBride Dead at 65 &nbsp;&nbsp; TMZ    Chi McBride, ‘Boston Public’ and ‘Hawaii Five-0’ actor, dies at 65, TMZ reports &nbsp;&nbsp; FOX 5 DC    Chi McBride Cause of Death: Everything We Know So Far &nbsp;&nbsp; Parade Magazine    Popular TV and film actor, known for ‘Hawaii Five-0,’ unexpectedly dead at 65 &nbsp;&nbsp; NJ.com",
       "content_from": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQXdUSHItSFVBOGxQcmZUYjFwcDhld0hvZ3FZVnh2VmtZc0IzdnVMeW94MHNadUVRUzlGb2lYMVF3RnkwWEY2WXdtOFNMRGMtQVRNenQtT1NGcks1ZndnQmw0LWhsak5R?oc=5",
       "published_at_iso": "2026-12-02T21:43:00Z",
       "published_gregorian": "2026-12-02 21:43 UTC",
@@ -618,12 +575,12 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFN2ZzZG1xd3FPbDRyR05sQWs0Uzl2WTlwaklHMTFaRlRLc0ZLNzhfV3V3S2M3bExDU1lUejlIblpaMjRTc0dPelhHN2h1WE9RelBsLUhDSHdSdzA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94QkNHLWh0VzhLQjdXWXFLV3FTbjE5R2F6U3Q0TTNjNnVTLUpEVDdURHF0dlk2UktoYkxBVjJ4UmFiZ0VXdmRKMjFudGVMRFd6aC11Q2szZENOUzQz?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOckRnQTRmWnYxMjBtSU05aFozVDRVMktKNjR1Q3lQaUJ5cmF0Sjk4UWtibDltaDd1d2YyX2M0UHJsa2FNYnlCQVhtUDd0NlBZWGNkX2taYlpXVlJyVEtRV2VVakpRaVNEanc2d09RUjdnSnNkb3c0WlVSU0dLX2Vnd2FwYXV6LVZwbTd3Y21IV0xFa2RCN1VoT1BQQUliQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MTmRLR2ZGNTFvRjBwdTVMYlBtaHVab1FQQ3NDNnJrcnp5N3dvdHVrZnRqRkp0S1BfMURkOGFSelNMSDF6VGhrUV9iVHdiOERxTXNEeXF6UQ?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -633,14 +590,14 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LYWNTakxRZGhycFNoTzRNMFpPMjU3Qk1XUTJHY3ZhaHZWdE5obndoTUdwaklZNFh3Wmx6MmVGeHM2Y0xsaEdsdEtrSENrRmYxV2VuQWlkazNOVWNxVVFLTHlTZlZHOGxvVS13REl6WW11NDVJcUo4bTVBUmIxQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUh1cEVKUTB4d2lMeUhHWlVSMFhOLXQ2OE10VTZXbl9FV3F4NXd3S3gtUFUtZEJyWkRlb0RXaVdRTmthMW1naTBRSWUxRDB3WmZYWTZKNmtZVmJWWnJZMXh1NjA2NzZBMlNQajhMSnpQT1BzdGp5WEFZUmpSTzF1amZfYm41cE9RR21aZzF3WDItbFY2eDdiUXczVEI1bjVMUXFFdS10R0ZUUDJFWHQ1bTV6Y3dzdw?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQXdUSHItSFVBOGxQcmZUYjFwcDhld0hvZ3FZVnh2VmtZc0IzdnVMeW94MHNadUVRUzlGb2lYMVF3RnkwWEY2WXdtOFNMRGMtQVRNenQtT1NGcks1ZndnQmw0LWhsak5R?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.082251Z",
-      "_word_count": 66,
+      "scraped_at": "2026-12-02T22:27:04.911097Z",
+      "_word_count": 67,
       "_fallback_used": false
     },
     {
@@ -683,7 +640,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd01sTFVFdVRjaEMzbmIxQjRuTW5uX3dqeloweVNEaWpuRUpFSnhmMWJIUDc0R2xpQTNqOUw5MUpwYk0wUHJULTY1X2xCbUNaN3VvRjNrRG5hQVRwdWhvVGQ0clBQQzI5dlZmVHRObE8xVFRKZG93UkUtdC1ET2s5U012ZVRGZ01UVFR1M0dpbnpaNEJVcnM0cW0zR1E3Y3NFSUZ3VzVudW1FWUdHNl9XOGtpcXdtR1BTYW5Yd2gyWTMxYkVKME5HV29ZVUNQT2VlWHZxeEFjWjAwTy1haVBaMmlQUm1YeHBZ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.083430Z",
+      "scraped_at": "2026-12-02T22:27:04.913626Z",
       "_word_count": 74,
       "_fallback_used": false
     },
@@ -727,7 +684,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3NrenRjV2JmX2pWekxSOVJhMGpsaGtXLXNTSC0yU2VKRDUxTmcyUXlKcU9veVZJc1plWkdGZjlIM0J5R0tRSWwwcXZKTnVjRWpBUi1SWkIxc1lFeG1XOE45VkdzdGtkek5rMDBVc0pIUlBhSU1jZ2tQbWJIa3hsaFlB0gGHAUFVX3lxTFBsMmk3akZMV3AwRkVzZmVCQ2ZGLXpFa2Zma1I1YjlrOUhwN3JTN2ZDU3RIaXJZV3cwTXRFc1NyWm5JRWM5dHlsamdvVW1DYTNrVHVmbUFucW1NdVZIaUJvQlNSX2ZremkyOUlBTUk5RXVOQWRXMVZsZUM1MDZSWWhEZ0RhanU2QQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085812Z",
+      "scraped_at": "2026-12-02T22:27:04.918277Z",
       "_word_count": 69,
       "_fallback_used": false
     },
@@ -771,7 +728,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZzRYMzN4U2ROWXFTbGFuVDRhallUQU03UEk2Ym1hR0JKSndOSjFjRUVpNzZhWjV6bmFpR0ZvZDBNNzVGUnpjS2dpMEhQSTlNTG1DMFN1UXlJeXJRRVBkRHNNMUxCMkVYWE9vcVVEbGMxWnZ3QnJnc1RPOFozdFd6Q0tkMEhqRVBaMGJFUWl6aGt5eVhyMkVMWUlxdlRGa0VCMzlfSFJZdWlCZVgzX2M0eWMxUlN0VVlFOWxFamFrWGE0X2FwTGNfWWN1aWdrNHNGYXZZTEZNeGxMWEFJRDBEUTVuM0VFUE1DX1Fn?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.079388Z",
+      "scraped_at": "2026-12-02T22:27:04.905191Z",
       "_word_count": 83,
       "_fallback_used": false
     },
@@ -815,7 +772,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc0s1SV9SeGxZWTUxUzhKLU1TM2pmbHBYdnJrM0lqd19nY1hvb0hBRWYxMjl1M0lNVG5FTkc2Tk5odTg2bm5rZ005Y3poX29tbUp3X1J6NUpmc3IzT3czS21WUVF4MUx1aFd1eGNtZjJyV1NFLXZvckw0VHB6SG9fMGM1dnUzUzM1WUxRQ3ZNVEFJOFB6NWhYdnhTbndBNmlfMG41YXFJTUFMek5MZGczQXdoMy10cnU3SW9DZzNuakF1eGJweVQwdHNMTFZ5cDktNXJzX2lrbFVHejQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.079843Z",
+      "scraped_at": "2026-12-02T22:27:04.906134Z",
       "_word_count": 79,
       "_fallback_used": false
     },
@@ -844,7 +801,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.068433Z",
+      "scraped_at": "2026-12-02T22:27:04.882680Z",
       "_word_count": 18,
       "_fallback_used": false
     },
@@ -888,7 +845,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXZFQnB2VF82U2xlY29QTTVmeTVFdC1sTUxzaUZFRkJNY3JGQWxSQkdVZ0F4ODVfZ3ZfTlFSb3VpR1Z5OENoWmJicVZSc2gzUVpoVVhYaDlUck5yZmdRZEhEbFVHTlNLOWNfNVN6OU5VdHpnaW9KYmkxdEZXOG5KcmV2V1lpUHJBdkdPb0JuVGpudw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.076690Z",
+      "scraped_at": "2026-12-02T22:27:04.899615Z",
       "_word_count": 59,
       "_fallback_used": false
     },
@@ -932,7 +889,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTbHBkMFhvQ1Z1RW92ZXBhSl81Mk1qaUoxZXVhYzhiUy1CT05vamRqa0ZHNzRUVXN4QVN2Z1ZidlVaajRwSVFQNVdWTmxxUG5ZVzZDc2xUZU11Q3hSYVJ0aTRuSmRZQWhRV2RodmczN05Ndw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.071895Z",
+      "scraped_at": "2026-12-02T22:27:04.889815Z",
       "_word_count": 74,
       "_fallback_used": false
     },
@@ -970,8 +927,8 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.marketwatch.com/",
-          "publisher": "marketwatch.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3pobzFVMnBvR0hZNXp5ZENoUjA4VEV5elJTT3ZEbXFVYVhaVWtySTFyVlhZZXZBeXhWNDF1V0ViSWNRaG00WEs5LVh1R2hDWW5SVWlTck9Gb2xSYW1zMTFpRGZkSFFtekttcjZxcXg3S0UxUm51V2NxTVV1b21hZlZGa3BPemVvakFVcVVBRWluTjdyYzRmQVZycUFYX0o3NjA4VjhfTnpwRlpZN3Y4RlVaUHphM2JSTDYw?oc=5",
+          "publisher": "news.google.com",
           "has_full_text": false
         },
         {
@@ -1001,8 +958,52 @@
         }
       ],
       "primary_link": "https://www.barron",
-      "scraped_at": "2026-12-02T22:23:26.065971Z",
+      "scraped_at": "2026-12-02T22:27:04.877763Z",
       "_word_count": 51,
+      "_fallback_used": false
+    },
+    {
+      "id": "84559fec3de6efbd",
+      "source": "google_news",
+      "category": "Other",
+      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink - Yahoo Finance",
+      "caption": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink &nbsp;&nbsp; Yahoo Finance What made Warren Buffett, the Oracle of Omaha, a once-in-a-lifetime investor? &nbsp;&nbsp; CBS News Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96 &nbsp;&nbsp; PBS ‘Write the Obituary You Want to See Printed’ &nbsp;&nbsp; WSJ Opinion",
+      "content": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink &nbsp;&nbsp; Yahoo Finance    What made Warren Buffett, the Oracle of Omaha, a once-in-a-lifetime investor? &nbsp;&nbsp; CBS News    Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96 &nbsp;&nbsp; PBS    ‘Write the Obituary You Want to See Printed’ &nbsp;&nbsp; WSJ    Opinion | What The Post owes Warren Buffett &nbsp;&nbsp; The Washington Post",
+      "content_from": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+      "published_at_iso": "2026-12-02T21:08:35Z",
+      "published_gregorian": "2026-12-02 21:08 UTC",
+      "published_jalali": "1405/09/12 - 00:38",
+      "images": [],
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+          "publisher": "Yahoo Finance",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBENXBScWdCTjhMS0s0VnJubFY4cjU2a0RCaU5XR1ppU0w4bm45aFliano0a3RjeU9hcXRKaGJ6cWNoWEFMQms2alJlR3c3VDhQQktmYjduZ0p0WXhTT09GRjhsUlNzRU5CdVZvYW5xZ0Y?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmRqRm1xT2EyMkFHUmQzeG1fZkhueWNKQmJPMGJPR3kwNExYYnBBdUt3RlZhTTdKMy1VdnlhUS1fMnFkbVd1NXRuVmQ3YUdvMlduUE5JTV9VeTliRXdLMXlyYVRpOXNlaXYtcF9hYmdRakxydzgxOUR1ZHh1QnQxOVlEY2dwSWhXZTY5WHo3UGRpUEczQ1UyRXVxNXY0cGs1NzZ3dk8xNXF1Si1Ea1g1S0sxNjBxTWNPWWUyWHY5cjNuaUh5QWYw?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJDVTNraklXSGdnWTJBQWhuMEVHSzlYV1A3NzROcnR0Q010TU1xR3lkekU5SW9jUEpKQUJiRHFsV0RYWkRtbVZKR3JYdzZRODNKNldIc3E3U2tTdEFKaE9iQjRjSl9hX2dfUVdvWVpvSlUxS0JPTUh1RjRsSU13akRPc2s5b1Ffb2JaSVJJNkNteUtjRmJfanZPaXlOWlh5bUczR2huYVhlcDlfZXFvaXBleHBSUnh5Mzk3MUxaUjM?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1VFSW5nTUJNbnl6aHIxOEhmbVU2UDBXZDY5UWlyTlV5WWd3dDR6ZzJteEpjZEN4QTZiandvQXhwRFFmU08xbUFPTDlMcUtibFpyUlJiSGFlZV9LWlBtOS1mZ0YwYVpXMWJGeHFKR3Y4eXlfakg1VDNjSEFGRG1OWGhUTzhRenliNXdBVHNRUzdTa184akVaLXVwRjdjZw?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
+      "scraped_at": "2026-12-02T22:27:04.919421Z",
+      "_word_count": 65,
       "_fallback_used": false
     },
     {
@@ -1045,7 +1046,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2F5blhDTUxTT0Jad2hiUlVKVVd1bW53WUZFbjFkMk55RDlUVDc5am9UbFF4Wk5ma0lMczEyQm1QZkw2QWlnWnJVZzhreUIyRmlJWk4yQ1NIQlVieWlJc18zc1dyc0l3NHBLenFoelpGdDVNRFFBMEQzLUk3SkJwVC1XdU9ZNHZhUmRZeTVjcXJrVjBBTUtRTVRhbGdXRkNtd2lMdGhtZ2VzV0pTd25WNGx2WkV3bEVfMFlnNk04TmhkQzQ2OGc?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.082309Z",
+      "scraped_at": "2026-12-02T22:27:04.911219Z",
       "_word_count": 76,
       "_fallback_used": false
     },
@@ -1054,8 +1055,8 @@
       "source": "google_news",
       "category": "World",
       "title": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted - The New York Times",
-      "caption": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted &nbsp;&nbsp; The New York Times Eisenkot aiming to swear in government before mandate expires Sunday, even without UTJ -- report &nbsp;&nbsp; The Times of Israel UTJ spiritual leadership set to meet over Gadi Eisenkot government talks &nbsp;&nbsp; The Jerusalem Post Eisenkot Seeking to Clear Final Hurdle in Israeli Po",
-      "content": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted &nbsp;&nbsp; The New York Times Eisenkot aiming to swear in government before mandate expires Sunday, even without UTJ -- report &nbsp;&nbsp; The Times of Israel UTJ spiritual leadership set to meet over Gadi Eisenkot government talks &nbsp;&nbsp; The Jerusalem Post Eisenkot Seeking to Clear Final Hurdle in Israeli Po",
+      "caption": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted &nbsp;&nbsp; The New York Times See more headlines & perspectives on Google News",
+      "content": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial &nbsp;&nbsp; The New York Times Duterte trial opens at International Criminal Court &nbsp;&nbsp; | International Criminal Court Former Philippines President Duterte pleads not guilty to crimes against humanity at ICC &nbsp;&nbsp; AP News Duterte made Philippine population safer, defence lawyer tells ICC tri",
       "content_from": "https://www.nytime",
       "published_at_iso": "2026-12-02T20:51:39Z",
       "published_gregorian": "2026-12-02 20:51 UTC",
@@ -1068,23 +1069,8 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.time",
-          "publisher": "time",
-          "has_full_text": false
-        },
-        {
           "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
           "publisher": "lh3.googleusercontent.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://www.bloomberg.com/new",
-          "publisher": "bloomberg.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://www.ynetnew",
-          "publisher": "ynetnew",
           "has_full_text": false
         },
         {
@@ -1098,18 +1084,13 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.economi",
-          "publisher": "economi",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-prote",
+          "publisher": "dw.com",
           "has_full_text": false
         },
         {
-          "url": "https://www.newyorker.com/new",
-          "publisher": "newyorker.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://www.tabletmag.com/",
-          "publisher": "tabletmag.com",
+          "url": "https://www.france24.com/en/middle-ea",
+          "publisher": "france24.com",
           "has_full_text": false
         },
         {
@@ -1128,23 +1109,23 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.cnbc.com/2026/12/02/jen",
-          "publisher": "cnbc.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://www.wired.com/",
-          "publisher": "wired.com",
-          "has_full_text": false
-        },
-        {
           "url": "https://www.cnn.com/2026/12/02/politic",
           "publisher": "cnn.com",
           "has_full_text": false
         },
         {
-          "url": "https://thehill.com/homenew",
-          "publisher": "thehill.com",
+          "url": "https://www.bloomberg.com/new",
+          "publisher": "bloomberg.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.politico.com/live-update",
+          "publisher": "politico.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.wired.com/",
+          "publisher": "wired.com",
           "has_full_text": false
         },
         {
@@ -1159,8 +1140,8 @@
         }
       ],
       "primary_link": "https://www.nytime",
-      "scraped_at": "2026-12-02T22:23:26.063322Z",
-      "_word_count": 59,
+      "scraped_at": "2026-12-02T22:27:04.872693Z",
+      "_word_count": 23,
       "_fallback_used": false
     },
     {
@@ -1184,11 +1165,6 @@
         {
           "url": "https://www.reuter",
           "publisher": "reuter",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWGZybXJMQUJpczNYU1dibElmNFV6YmQ2cXZ0VVN0NXk2OHdPTDVkbjlPTWhKaU9xWGwyNU4zYzhQMDVFMnV3YVNCSHF5RUFmN0ZNTTNZOC1jWFM4cEpCcGdCNjlMSFY5aDhFb2ZZU1hHX1NGenJiVDJQNFpramY5MXJlR0ZZVy1LZlpLNUlKdThhU0pUN1VaanBNT3B4aGtrUHllVHdQa2ZNQVluTFRqc05SMU5CWE40V18xTlh3RdIBxAFBVV95cUxOdVdpVHI0VzV5TnhaZ0dtVUFRQ0JHNFFEUGFUaDR0OU83SkZfWkx1NE9janIxSkZMNjV1aTNCTlY2cWZYeUoySG9JNGttRkZ5RHlhTEk3UWxkNnhzVXBXLVQtY2ZVY3BXT2tyYzVxS1p6R2Qwci1KOTI3T2hYWkQxb1VqX3RLeld0dUh1SmtaS3JydEhJbjRoVkZ0c0daQkR1UVVkWHFRblRKb292ZmRjdmFaRjZIcUZFaWZaeEtFOGZFVzRD?oc=5",
-          "publisher": "news.google.com",
           "has_full_text": false
         },
         {
@@ -1317,6 +1293,16 @@
           "has_full_text": false
         },
         {
+          "url": "https://www.theatlantic.com/idea",
+          "publisher": "theatlantic.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.politico.com/new",
+          "publisher": "politico.com",
+          "has_full_text": false
+        },
+        {
           "url": "https://www.cnn.com/2026/12/01/food/uncru",
           "publisher": "cnn.com",
           "has_full_text": false
@@ -1368,8 +1354,47 @@
         }
       ],
       "primary_link": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
-      "scraped_at": "2026-12-02T22:23:26.062965Z",
+      "scraped_at": "2026-12-02T22:27:04.872154Z",
       "_word_count": 56,
+      "_fallback_used": false
+    },
+    {
+      "id": "1676e1e46a24bd5c",
+      "source": "google_news",
+      "category": "Technology",
+      "title": "The Only Place You Can Have A Reasonable Conversation About GTA VI Is r/girlsGTA - Aftermath",
+      "caption": "The Only Place You Can Have A Reasonable Conversation About GTA VI Is r/girlsGTA &nbsp;&nbsp; Aftermath GTA 6's Lucia is making boyfriends and husbands step up: Meet the actor behind the viral sensation &nbsp;&nbsp; Open Magazine 'We've always been here, stop ignoring us': The girlies who love GTA are breaking down walls &nbsp;&nbsp; The Tab GTA 6 Lucia haters are just \"guys th",
+      "content": "The Only Place You Can Have A Reasonable Conversation About GTA VI Is r/girlsGTA &nbsp;&nbsp; Aftermath    GTA 6's Lucia is making boyfriends and husbands step up: Meet the actor behind the viral sensation &nbsp;&nbsp; Open Magazine    'We've always been here, stop ignoring us': The girlies who love GTA are breaking down walls &nbsp;&nbsp; The Tab    GTA 6 Lucia haters are just \"guys that don't like women\" and \"idiots,\" says GTA 5 Michael actor &nbsp;&nbsp; Yahoo Tech",
+      "content_from": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUzVKMHZyS0g2LUMwUHdaZ3h0ODZFUUFFazFZQl9wdEV0Ylo2VDJhNnZGaTJhdm52U3VBX3pPZUI3ZnkteHk1cDZLOTVpTDBGTWRMSVAxZE1OUG9iYVZ5a0NYdEdrMmowcXRzbVo2ODNNQQ?oc=5",
+      "published_at_iso": "2026-12-02T20:48:04Z",
+      "published_gregorian": "2026-12-02 20:48 UTC",
+      "published_jalali": "1405/09/12 - 00:18",
+      "images": [],
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUzVKMHZyS0g2LUMwUHdaZ3h0ODZFUUFFazFZQl9wdEV0Ylo2VDJhNnZGaTJhdm52U3VBX3pPZUI3ZnkteHk1cDZLOTVpTDBGTWRMSVAxZE1OUG9iYVZ5a0NYdEdrMmowcXRzbVo2ODNNQQ?oc=5",
+          "publisher": "Aftermath",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0lIVVJSYlFacE5nWE93U3NhOWZnX0RQaVpBd25Qay1PeFpXQ3hLaGRYZlJ2eHUwUnB0Q2UzejNydEtJMWVlekZBNkk2ZUJnNHJqcjhXeU9RSzRJT19JOWFtZ2N1VGJYOEhpNzBpX1lQY0UxSUo5ektUNXZvMjRpNW1tbEg0UlNhSTVLcURBMXk2ODB5MWtoV1JIUnNhcGZWb0p3YmNrMEhIYU4xUktVeVI0SVdtdDd6eXJlSGRqNUx3UXJUOTNpbngySHc4ak0?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObjdtUXpuNC1XN185UmREd0ZUeFRfQmVDZ3IwQndLNmtXRE9uRG5zQW1sbG9mamdSMG9vMlpBZjdtTVpoQU52dWlwN2czbWFHR3Bab0NjMTJpS2lEZlNxbUpuS2dUbmdhbjZaUTdKM3lsa1lsTzdmODRNVlIzaV9qcm5KUDUtV0k0LWoxZGJSUGx4aWVCb1Ixd2Z2dF90c1M3eEVvcXBEc01LNk02dUx5RjZqUllkR1VT?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3Y0SVBuU0xzNklCeHNmQ2k4QTd4cTlteWJ2SnJLRjFyNG15ZzY0S0xhblhHYWxnWUEtTHQ5QUhWSVo0MVVKc3FEZVVlMk1VbUc1MjRSSmhCc25VZGlUcGthQm5wV1FHZFBPZ2JJdmJxWTBZM2p1NHNZQ2tnd1JBYzlMWQ?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DUzVKMHZyS0g2LUMwUHdaZ3h0ODZFUUFFazFZQl9wdEV0Ylo2VDJhNnZGaTJhdm52U3VBX3pPZUI3ZnkteHk1cDZLOTVpTDBGTWRMSVAxZE1OUG9iYVZ5a0NYdEdrMmowcXRzbVo2ODNNQQ?oc=5",
+      "scraped_at": "2026-12-02T22:27:04.889913Z",
+      "_word_count": 76,
       "_fallback_used": false
     },
     {
@@ -1487,7 +1512,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXQ3NDlXTGdNdVJLLVNVYjRuQVJSUE1JSlZMVFI2WENTVm1CeXZjYl9zbUhfaGVfVTVQS1pBV183NEVCZ3BCRU5ISktKRjRSQzBYVXhtdEtxRVJZaGxxVzJvVU1oV0ljQW1NOTFkWWdfRDE5N2drMktOYWlKdUhrSkVLa2x5SDNCNnZaWER2dFJhOTRGTTRlZ0UwTVdOQQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.078368Z",
+      "scraped_at": "2026-12-02T22:27:04.903135Z",
       "_word_count": 91,
       "_fallback_used": false
     },
@@ -1531,52 +1556,8 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3BtaGI3WWwwMFNEcWtzS0FkQkNvbTdOLUlFSWJnYU54ZkpONXVPNGlWSnNyQkcxN2tKcE9vTW1ZUkczSEZEdkl0WDZBczRuYWRZQkVZcU1XbXF6NHgyUWwzdVFrVzdtREhLVFNLMXFuc0VBNVVsYWttbTU2eC04TkQzU2dUbXZHeFJmenFxYUIybEk3MTRFWlFYQ2p5Q2lpc3M5QTJWUlU?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.084269Z",
+      "scraped_at": "2026-12-02T22:27:04.915382Z",
       "_word_count": 63,
-      "_fallback_used": false
-    },
-    {
-      "id": "0d5dfb2f7c32ab3c",
-      "source": "google_news",
-      "category": "Other",
-      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote - NPR",
-      "caption": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote &nbsp;&nbsp; NPR Congress Clears Another Epstein Files Bill With Unanimous Senate Vote &nbsp;&nbsp; The New York Times US Senate unanimously passes Epstein bill, Trump signing uncertain &nbsp;&nbsp; Reuters Exclusive / Republicans refuse to block Epstein files bill after White House asks &nbsp;&nbsp; ",
-      "content": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote &nbsp;&nbsp; NPR    Congress Clears Another Epstein Files Bill With Unanimous Senate Vote &nbsp;&nbsp; The New York Times    US Senate unanimously passes Epstein bill, Trump signing uncertain &nbsp;&nbsp; Reuters    Exclusive / Republicans refuse to block Epstein files bill after White House asks &nbsp;&nbsp; Semafor    This California Republican was one of four people to vote against Epstein files bill &nbsp;&nbsp; San Francisco Chronicle",
-      "content_from": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
-      "published_at_iso": "2026-12-02T20:38:53Z",
-      "published_gregorian": "2026-12-02 20:38 UTC",
-      "published_jalali": "1405/09/12 - 00:08",
-      "images": [],
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
-          "publisher": "NPR",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHdleElUZEFOU2pTaENCNDZFN0l1U3htckpnbkVPYVZIUnkwbDA4NDRPaTdtVkdCYWlQWm10cXRSdF9Va1NjY055MlRHSl91Y0VrTFFMZUV0T0lMSmlqZHlPOVFxWmtlNmlPS2QxSXlhUTBDQlFHdG16bDAxWFMyanVaOA?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRU16bzlpMGVKVTRGR1FTZDZmZFJsODdGQWxxX3RlZ3JKX3c3ODREaFNadkRFS0djTmh3MU1LU050VElIeUI4UTQ4T0pHUHYwUWN4cTg3NFY0YkZqQnVKTXNYSGlRNkkzSFk2MHB3eVhYWm5nZUw3M1ItSkNoMWNyNGNjYUpDZW9nX09SZnVJUE1MdGhQdXNLOFBHcU5mRUhRSkVrWFRpekplc2lrekdzRkNxY2dMcld2Qm5BT0tR?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmpya1JIay1WTHd3X1I5Zkk0S2VkTmM4b19mSlpYODBzWUxWRVU5dWhZOTQ2YlRjUXFoOUoyb0owWWItTUpuUXdtMXBXU0djbk1wMUhFR0w4b0hCRVBYdVNXNmdmN3RIVDFCOGFwaUJHbGt5cjVIY0dhNXRhNGZKZHNUM2hFalVCU3MxdHFVUEZESWNlNTFJdkJISXNLTllneEZGeHFVM3UyYnFMTGNpajhn?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkpqYTlDTnJXNnE1QWowbUt1a1ZjV1ZkVVhCM21maU5yMi1ZX05sTkRnRnVXdEI0LWFDemRnRlJCczJrMEJuUjlNbmFjc0Z4NllmbDQxbUhvSlgya3pQZDZwVHVfcF93ZldvMGxzN2tIWTVTVmdIbjlBOEw5UHc1NW01MktEZUZRX0xteFZzamdqZw?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        }
-      ],
-      "primary_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085750Z",
-      "_word_count": 73,
       "_fallback_used": false
     },
     {
@@ -1619,7 +1600,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU1Y0RmhkLWl0NUM4cVRVYWNiRkNWY0xpb0N4aEVIVkVjaTY1MUZlODRsckhTcFhiZnZ6em8zRXk2WlMydE0tMlBLRDA3M2VrMUoyRWdseDhiTmJKeEFJbzE5dGhxejlTd2pLZXQ5TjE2QWVUbmdTbXc1RWxjaWFvajBxYWFRRXlOS2Faa2VrSTd6SjA4amNrQmsyWlZBYUZ6cEs1QW1RMy1IN3JFcGRfUkR5akwta0lhZWFCVUE2cnh6WUV5UUJHNg?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.078475Z",
+      "scraped_at": "2026-12-02T22:27:04.903356Z",
       "_word_count": 60,
       "_fallback_used": false
     },
@@ -1663,7 +1644,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb2FIS3h6MUhRaW84VjVEVllHTUlCaFU4eEpxbDZudWJkeDZpLTdKNERORW1Yd0N6RmRibnZJZUh4TFBTSEdLdmVVQWV1alNZWXRxRERUQlBhZFJhMHF2SlBPOGc4VENDbGlDVjlWNF9oQl9Cb0pUMHNyV2U2Rk1wT05BUnJCUQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.075434Z",
+      "scraped_at": "2026-12-02T22:27:04.896999Z",
       "_word_count": 76,
       "_fallback_used": false
     },
@@ -1707,7 +1688,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pTldpbE5WSGVqR2o1N3pEdlNvSWJFYVRBZUlJMFY5cFJXMzkyX052bEhLM2YwYnFScDZPT2NHU3pRZUszUm15OVMwV3drYzF5SkwyT1l5RFpFaEZtSDBr?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.072292Z",
+      "scraped_at": "2026-12-02T22:27:04.890505Z",
       "_word_count": 58,
       "_fallback_used": false
     },
@@ -1751,7 +1732,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWd2WTNTenF4cGw4eEUxYTlDV2Z4ekY0RGhIUXQzR3NHOWNEZXRlai1IY21yTTMxdGJsV0FMbVZGSmJyb05ENEtNRVl0Q3JlNm5qdVpGY0RnTE1ZWGtOUFlUTEFtTmh3NmR3LUVPX3p5VzB6Q3lCaEVJTGJOMkpqdGMwM21fMUtQcnQ0R2d3czNGYnJDa3BtY2RDcnhEeENaak9Gd0RyV3pDYjdBc25CR1JjajNpTTVIY243U0Z3Vldydw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.072188Z",
+      "scraped_at": "2026-12-02T22:27:04.890247Z",
       "_word_count": 76,
       "_fallback_used": false
     },
@@ -1795,7 +1776,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMkhfSGYwUXJiZ0FYVFcwRXF5NzRKUXo1REgxRXIxY0VCTDNZZDZxTXltZFRRbVBva0Rxc3FGTFVqWWV3b3piMzZpRXhJZWk3RDQxN2dybkhLNl8wcVpZZjA5Mm52ZlVZOEhtZm9FNldLVEw5YUthU0FQdk4xOXp1d1RDemtPMWJTQXFnTGdTR0RBT2VENjV2b0dILVBJMGlkMUYyaWtuc0xVYjA0YzJuaU9maS0?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.071018Z",
+      "scraped_at": "2026-12-02T22:27:04.887982Z",
       "_word_count": 73,
       "_fallback_used": false
     },
@@ -1804,8 +1785,8 @@
       "source": "google_news",
       "category": "Science",
       "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way - The Guardian",
-      "caption": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way &nbsp;&nbsp; The Guardian New map of the Milky Way reveals billions of stars and possible planets in unprecedented detail &nbsp;&nbsp; CNN Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope &nbsp;&nbsp; PBS Astronomers just got the most stunning Milky Way map ever made &",
-      "content": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way &nbsp;&nbsp; The Guardian    New map of the Milky Way reveals billions of stars and possible planets in unprecedented detail &nbsp;&nbsp; CNN    Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope &nbsp;&nbsp; PBS    Astronomers just got the most stunning Milky Way map ever made &nbsp;&nbsp; Axios    The Milky Way in full colour from Gaia’s Data Release 4 &nbsp;&nbsp; ESA",
+      "caption": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way &nbsp;&nbsp; The Guardian Astronomers unveil unprecedented map of the Milky Way &nbsp;&nbsp; CNN Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope &nbsp;&nbsp; PBS Astronomers just got the most stunning Milky Way map ever made &nbsp;&nbsp; Axios The Milky Way in full co",
+      "content": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way &nbsp;&nbsp; The Guardian    Astronomers unveil unprecedented map of the Milky Way &nbsp;&nbsp; CNN    Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope &nbsp;&nbsp; PBS    Astronomers just got the most stunning Milky Way map ever made &nbsp;&nbsp; Axios    The Milky Way in full colour from Gaia’s Data Release 4 &nbsp;&nbsp; ESA",
       "content_from": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXlXQ1dWUUt6NnpfY1lYQU4tZnJoRUxfU1cyWkprMTdfN1hiZjNlbzZubGJGMW1NR0hrYXlHcGVhSnJudGJHdkpkRXJWWERYWUlrSnhUWWlxNFFnWW96MVo4RkhHVGU5UllXRFN0X0w1enZmZFpQSkRNdVB2eEViajI0Mkp5am1ocU9uMzRsYXJxcXRzdjR3?oc=5",
       "published_at_iso": "2026-12-02T20:16:00Z",
       "published_gregorian": "2026-12-02 20:16 UTC",
@@ -1839,8 +1820,8 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXlXQ1dWUUt6NnpfY1lYQU4tZnJoRUxfU1cyWkprMTdfN1hiZjNlbzZubGJGMW1NR0hrYXlHcGVhSnJudGJHdkpkRXJWWERYWUlrSnhUWWlxNFFnWW96MVo4RkhHVGU5UllXRFN0X0w1enZmZFpQSkRNdVB2eEViajI0Mkp5am1ocU9uMzRsYXJxcXRzdjR3?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.072345Z",
-      "_word_count": 77,
+      "scraped_at": "2026-12-02T22:27:04.890610Z",
+      "_word_count": 69,
       "_fallback_used": false
     },
     {
@@ -1883,7 +1864,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNlR4M3BTTXNsRy0xSzZzX1E5NGxKY0t4Z0g2ZXYxNG02b2d2dXVaMkRIN3Y3cE94WWxWZGJ2QVZhakFiUFRZT3AzbWJ3VVVSTWplMG5EVENqMkJUUjZKRjljN0NDdE1iaThtYk91WDVDa3lDSDBRbzY3MjRkZXZIdTV6Nl92TDhWcEtEeERWRUktYmpaUFdRQWlhM2RZblBNdGo3UHphWjBVa0FtMkEzQW12eDkydw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085397Z",
+      "scraped_at": "2026-12-02T22:27:04.917709Z",
       "_word_count": 79,
       "_fallback_used": false
     },
@@ -1912,7 +1893,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWZyZE55MEtxYmFUY3F5eW9tT25hZ2U2clZYSGU2NkFpZVd4TktZTmZMYnpVYUtLRmxXWUlGNHZHZ1RPbmcxdjZRZ0toMFdmX0p0RUtndGo3a2lmWWt0N0tXY3U3WGMxang2MGw4THZ3V0RqX1ItMzRnWUFUYlpWNmNOdnBsRExldFE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.083137Z",
+      "scraped_at": "2026-12-02T22:27:04.912988Z",
       "_word_count": 23,
       "_fallback_used": false
     },
@@ -1921,8 +1902,8 @@
       "source": "google_news",
       "category": "Science",
       "title": "NASA data shows Kelvin waves raising sea levels off Southern California coast: ‘This is the biggest El Niño we’ve seen’ - KTLA",
-      "caption": "NASA data shows Kelvin waves raising sea levels off Southern California coast: ‘This is the biggest El Niño we’ve seen’ &nbsp;&nbsp; KTLA El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline &nbsp;&nbsp; ABC7 Los Angeles What Kelvin waves mean for Santa Cruz County’s coastal flooding risk this winter &nbsp;&nbsp; Lookout ",
-      "content": "NASA data shows Kelvin waves raising sea levels off Southern California coast: ‘This is the biggest El Niño we’ve seen’ &nbsp;&nbsp; KTLA    El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline &nbsp;&nbsp; ABC7 Los Angeles    What Kelvin waves mean for Santa Cruz County’s coastal flooding risk this winter &nbsp;&nbsp; Lookout Santa Cruz    NASA satellite tracks El Niño waves that lifted SoCal seas up to 16 inches &nbsp;&nbsp; MLQ.ai    El Niño Wave Lifted Southern California Seas 12 to 16 Inches, NASA Shows &nbsp;&nbsp; Around Prague",
+      "caption": "NASA data shows Kelvin waves raising sea levels off Southern California coast: ‘This is the biggest El Niño we’ve seen’ &nbsp;&nbsp; KTLA NASA Data Captures El Niño’s Kelvin Waves Off California Coastline &nbsp;&nbsp; NASA Jet Propulsion Laboratory (JPL) (.gov) What Kelvin waves mean for Santa Cruz County’s coastal flooding risk this winter &nbsp;&nbsp; Lookout Santa Cruz NASA ",
+      "content": "NASA satellite captures Kelvin waves raising sea levels off California coast: ‘This is the biggest El Niño we’ve seen’ &nbsp;&nbsp; KTLA    El Nino 2026: NASA satellite data records Kelvin waves lifting water levels off Southern California coastline &nbsp;&nbsp; ABC7 Los Angeles    NASA Data Captures El Niño’s Kelvin Waves Off California Coastline &nbsp;&nbsp; NASA Jet Propulsion Laboratory (JPL) (.gov)    What Kelvin waves mean for Santa Cruz County’s coastal flooding risk this winter &nbsp;&nbsp; Lookout Santa Cruz    NASA satellite tracks El Niño waves that lifted SoCal seas up to 16 inches",
       "content_from": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSGNLdnNIZXhqSmNROUIwcVhWV3JtaU0zY2VJMGVGQkVjSjktTF8wRkgza3FzVHBXZncwalVCRHNyLWdKTzdLdjF4NmVYNnNyZHgwV3JKSnIzZXVhQ01FdjgxZG5wV1JjeVdnRWUwRFlxeHNwUlBLd0tCdWh4QdIBgwFBVV95cUxNdWFHUnJIdlFfbllXNElZeDJETEFjQnY2cW9XS0drcmdNVnVtTkN3QkVaUW15YkJqckY4RHBtbm1TNGhYQUpQbnZBSmlJMDdoT2VhYi0tdTFDUmNhSklGcUlkMW1GQUNKdDNNR1dNM1FFSEJKeWRYZ2pqWWdyQXFnUlFlSQ?oc=5",
       "published_at_iso": "2026-12-02T20:14:51Z",
       "published_gregorian": "2026-12-02 20:14 UTC",
@@ -1935,7 +1916,7 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFFsUWJUV3lFQkZEUW9FMHJhMWtIc3BKQWQzSTM4RDJOYVRJR1pleU4weFhYZUJFcUtLSXBlaHpLX2JSSzNrb2JuMW9IeDE0UzFsTkN5Ql9iekVWTnQ5RjEwd3YwckJ3UXFzTjVCZWRZNmRMUjQ3UnRod2c1MW9hQmFmajJZV0Rsem9sRVoyTFp2WTZfUU5vSkZBT1p3OFMtYUpDaGdOVHR4NnNfU0QzZFEyT3B1RjFzMnRPdGt1bVV1SURfa0JWMVRhcHVuTlJQN1ltRDhTONIB3AFBVV95cUxNWTVJOFlYWkZiLTlveG1fcHZ2SnZ3TU1pT0RObVJtbFVhTUZ5dGdRSklVU1U2QVdmTkxZaFBvM3l0YkY4anhNUXZNRHhUR1JUYi1vMVNPSUd4d0ZTWFhOOEJEV01hcWNGUEtpZ2tLcnA4b0UwVTF6Y3NTelZZek16Tk9rZEplQWl2T1JwZ1NnSkxpelVFS2d5QTloN1oxQmZKSWtLRGhOTzJYT28xc2FEWFdadnVjTF9PeWtpYmVqZUJXeHZITUlzOG8xUTJ3RjFjNUNNM1VSYzJsdk5C?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNampVOVpLT1pudW9ZQ3J3X1dHazBnU01ScVM0Wmprc2ZnTEwzVEl0ZnBNbS1uOWtTcWtZQWRieVVyOE1yQ1dhM1ZYWnIzY0lJQ0JTcTc4cm84a3lLZTljRW10T3Y2azBQRlJmUW9lSzlLeHptcmdLaFMyWGZqenplYWRJcktEaEFDcWVyNUZmcTBIYzNlWDVlZnBlRWw?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -1950,14 +1931,19 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY0lBRkh6Mk1Oc2J0ZkNReTNleXc0ZE9YMXNfM0ZQWWhENUkwUkJ5QVI3RGlncy0tNkdPSnhfSERUUjRuczdnT1NobHlvazhYR2FsSHV3NEhSX1BfME5MNmJONzVyT0o4MEpNNUJNRWRiVm1qRU45Y25GeDRLSHk5UGhzamZqSWlLUDk1ZjVYZUk3WE5YXzIwLVpyeWFyYmFCZ3hOeWhmNE80b0xMVE9oOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2I4dXVEMjlGUWtPVnMzSm1JQkZzd0lzZzRTMkpzMGFyVHlySnRvOFo2Y3dRWS1VUll6VUxFVzA4NUJzRnplXzVpVU9UNHFOeEYtYXJfZlpLQ1NJV2FZWmEtbmJkcnlVSGRBdnlDVC1GYmVDeDNmNnp6REg1azRqM0VaQlNUS1BCYXA4ajJYRWF4NGlS?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFFsUWJUV3lFQkZEUW9FMHJhMWtIc3BKQWQzSTM4RDJOYVRJR1pleU4weFhYZUJFcUtLSXBlaHpLX2JSSzNrb2JuMW9IeDE0UzFsTkN5Ql9iekVWTnQ5RjEwd3YwckJ3UXFzTjVCZWRZNmRMUjQ3UnRod2c1MW9hQmFmajJZV0Rsem9sRVoyTFp2WTZfUU5vSkZBT1p3OFMtYUpDaGdOVHR4NnNfU0QzZFEyT3B1RjFzMnRPdGt1bVV1SURfa0JWMVRhcHVuTlJQN1ltRDhTONIB3AFBVV95cUxNWTVJOFlYWkZiLTlveG1fcHZ2SnZ3TU1pT0RObVJtbFVhTUZ5dGdRSklVU1U2QVdmTkxZaFBvM3l0YkY4anhNUXZNRHhUR1JUYi1vMVNPSUd4d0ZTWFhOOEJEV01hcWNGUEtpZ2tLcnA4b0UwVTF6Y3NTelZZek16Tk9rZEplQWl2T1JwZ1NnSkxpelVFS2d5QTloN1oxQmZKSWtLRGhOTzJYT28xc2FEWFdadnVjTF9PeWtpYmVqZUJXeHZITUlzOG8xUTJ3RjFjNUNNM1VSYzJsdk5C?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwSGNLdnNIZXhqSmNROUIwcVhWV3JtaU0zY2VJMGVGQkVjSjktTF8wRkgza3FzVHBXZncwalVCRHNyLWdKTzdLdjF4NmVYNnNyZHgwV3JKSnIzZXVhQ01FdjgxZG5wV1JjeVdnRWUwRFlxeHNwUlBLd0tCdWh4QdIBgwFBVV95cUxNdWFHUnJIdlFfbllXNElZeDJETEFjQnY2cW9XS0drcmdNVnVtTkN3QkVaUW15YkJqckY4RHBtbm1TNGhYQUpQbnZBSmlJMDdoT2VhYi0tdTFDUmNhSklGcUlkMW1GQUNKdDNNR1dNM1FFSEJKeWRYZ2pqWWdyQXFnUlFlSQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.072451Z",
-      "_word_count": 91,
+      "scraped_at": "2026-12-02T22:27:04.890820Z",
+      "_word_count": 83,
       "_fallback_used": false
     },
     {
@@ -1965,8 +1951,8 @@
       "source": "google_news",
       "category": "Business",
       "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
-      "caption": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap &nbsp;&nbsp; Bloomberg.com Much of Wall Street rises, but Nvidia’s drop keeps the stock market in check &nbsp;&nbsp; Los Angeles Times Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed &nbsp;&nbsp; Yahoo Finance Much of Wall Street rises, but Nvidia’s drop helps keep the US s",
-      "content": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap &nbsp;&nbsp; Bloomberg.com    Much of Wall Street rises, but Nvidia’s drop keeps the stock market in check &nbsp;&nbsp; Los Angeles Times    Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed &nbsp;&nbsp; Yahoo Finance    Much of Wall Street rises, but Nvidia’s drop helps keep the US stock market mixed &nbsp;&nbsp; AP News    Markets News, Dec. 2, 2026: Nasdaq Slips as AI Rally Stalls; Dow Jumps 300 Points to Post 7th Straight Day of Gains &nbsp;&nbsp; Investopedia",
+      "caption": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap &nbsp;&nbsp; Bloomberg.com See more headlines & perspectives on Google News",
+      "content": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap &nbsp;&nbsp; Bloomberg.com   See more headlines & perspectives on Google News",
       "content_from": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
       "published_at_iso": "2026-12-02T20:07:14Z",
       "published_gregorian": "2026-12-02 20:07 UTC",
@@ -1979,29 +1965,14 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQk1MbDluSzFpaDdJZy1jc214M0pNa2ZLSmV3RUxUcXJVNlk2NjByYWRPQk9DY05hQ1RtcVVYNlRpdEFhS2ppaDJPTUdHcVl1ZmVtQ3ZWOTZWVG9nZlduZW5zRmlPT0ZqWlZBNVYxX1dXOEFFN0V0UHAzLU9zeDZCXzB4a3VJeGJyZDBNWHJOSVpaVzctWEJVdzlBWEpDMjE2WUlrRVpSY2ZlaWxXYWR6V3Y0Mzlrekc3TUJIZg?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlRYOHlVNktnZHlhbVVBVzR2ZkpxZ2VFVmRzZlZzX3JKMkRPcVJ4SHJqakVwMzItTFByanNVZXJFQ0MzN0NqVmxBb3dWcG1KazZfaHhRMkZ2am5PVDhfd0dtU29mWkJEMl8wZGIwNnF1SU5LRk0tdzhmNkdmdGhtd3dsUlVaaktrUzZscm0xdXY5OFNVT2ltU3g4ODZWbkR1TkJZ?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlhSU3VNTmxyb21VWThiaGtkOGlQeEh3ZlpySmJLUDRlRm83RmdKeTBBZHdaeS1paEdUSHdiUHpwbUlqU0FBVmxxLW8ybWVUVXNXNFV1eFRCdDZOdlAyRG9TNHZqUUZIaFlmcmF2NWktLWJwX2ZBTE9Hd2J0dk90QzVrTy1FS2pvOG5ncmF2Mks5Y2xCT1V6alVB?oc=5",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pCX3Y2dEVoRXA5R3hHNFBkS1ZTZ0FQAQ?hl=en-US&gl=US&ceid=US:en&oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.069022Z",
-      "_word_count": 92,
+      "scraped_at": "2026-12-02T22:27:04.883819Z",
+      "_word_count": 20,
       "_fallback_used": false
     },
     {
@@ -2009,8 +1980,8 @@
       "source": "google_news",
       "category": "Other",
       "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress - The New York Times",
-      "caption": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress &nbsp;&nbsp; The New York Times Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’ &nbsp;&nbsp; CNBC Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon &nbsp;&nbsp; WIRED Republicans are owning a rare break with Trump on Nvidia scandal &nbsp;&nbsp",
-      "content": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress &nbsp;&nbsp; The New York Times    Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’ &nbsp;&nbsp; CNBC    Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon &nbsp;&nbsp; WIRED    Republicans are owning a rare break with Trump on Nvidia scandal &nbsp;&nbsp; CNN    McCaul on Nvidia chips smuggled to China: ‘Borderline treason and espionage’ &nbsp;&nbsp; The Hill",
+      "caption": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress &nbsp;&nbsp; The New York Times Republicans are owning a rare break with Trump on Nvidia scandal &nbsp;&nbsp; CNN Huang Says Nvidia Chips Were Diverted to China, Reversing Denials &nbsp;&nbsp; Bloomberg.com Nvidia CEO meets with Himes after Intelligence Committee shut out of briefing &nbsp;&nbsp; Politico ",
+      "content": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress &nbsp;&nbsp; The New York Times    Republicans are owning a rare break with Trump on Nvidia scandal &nbsp;&nbsp; CNN    Huang Says Nvidia Chips Were Diverted to China, Reversing Denials &nbsp;&nbsp; Bloomberg.com    Nvidia CEO meets with Himes after Intelligence Committee shut out of briefing &nbsp;&nbsp; Politico    Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon &nbsp;&nbsp; WIRED",
       "content_from": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5",
       "published_at_iso": "2026-12-02T19:55:39Z",
       "published_gregorian": "2026-12-02 19:55 UTC",
@@ -2023,7 +1994,17 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRVJUakJKQ1JMTFVIbUx4dkpJcndqaEtRdHVwTnBxbjduNGxsa0hScjdpcG41N3k1MGFyWGUtQnA1OFJreG9Jb09Od0pMaGgteml0MVVXQmVGa0RqYXRHNXZIcUlNLVpVVXlzd9IBckFVX3lxTE9xbUZ5dG85RTRRSl9JaHRyVGk1Q05DV0ZCNDFvTEYtNVRDQWFKbG5YZG9ha3BUSldSRHNTYVY0MTJ1eWtBMmc2OHdfM3l0R01iSjdNZ2syUDNhc0VjZ1pzSkhyc0VvV3A5UE1ZYXhjU3MxUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DR2FJTTd1M0lnSEdiV25RcE1kbVp1V3JWck9ud3Z2SHotRlFGYVpJSENIekFRTmZDTWZsT1FxTjQwQ3htRXRJZGR6dnJxQTVJdllmeXIzdnRsU0IzcXM4RFNKRjVZYnZEOXlpTF96Mk5DOWV4THBzS0xGeDE?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOFRxTzRFLTZRUkxudnJocGdTOVltQjZWc2JlMHBKNGtDR3Z5SGRid3h1WTlMaVpFdnd0dDBlb1pVSVlUODFnZXFWM2VTa0N1NTVjTE4tYVlSVC1HYzZUQXFjRDJaa0RIbHFEbmdfN1hUakt4MmpFd1ozRUxiYzdMSng3WXB1MmdUc2l1cWhRZzlJVGMwWFNaQmo4bXR3eDczSE9TN1NZdFgwR2JYOUxFcEx5UW9pb2M0bGY2c2p2TE1EN0JoR2wxRGVVS2JiV2pGNVBTX1d0NkVtTi1XZnlV?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -2031,21 +2012,11 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnp5RklWblB4RFVuTWhnNFc4M3UyNFc5SzFMalZCVEMyRUNjRF9TTm52Z1hSVEVsZmVEYl9RQWx0Vjl1YzlJREpHb2Q0dkYtdjlXWmVvbHg3NHpMc1FwaVFTcmZLak5hMXVBaE1MbXotZnRycGltdnJtQXhTS3dvN3VIbkpjWFp1SEJDbllaLTRFVTVGTlZHUTVMM1RBN3RiSU1R?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DR2FJTTd1M0lnSEdiV25RcE1kbVp1V3JWck9ud3Z2SHotRlFGYVpJSENIekFRTmZDTWZsT1FxTjQwQ3htRXRJZGR6dnJxQTVJdllmeXIzdnRsU0IzcXM4RFNKRjVZYnZEOXlpTF96Mk5DOWV4THBzS0xGeDE?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52RE4yUVJLZFJ0dGNnWm9STzdKajY3RXBYaDFBTXlkMWJ2QllJY0o3WjliMlpzbzJsa0hOVE8tenQ5aFdqcl90RWl2T3RST0toNFVyb1R1UDB4b0l0MnZFOGV3bFNZZGtpazRIOUVSWE1iRDFuNFJHaklKSjHSAYIBQVVfeXFMUHNrWXZaa25jUDlBTjR0VUZnY2NYM2FlNGptYWpmNmlDUEQ5TkItOF91b2NNdWdaaFRFUDRueFVWUVdGM0N1dGdaUTZLQkw5Wk5HeTNLRC1LMnlpT01WdW1yWmJVQnlvVWRDcmRVNThUbXlYVFBhLWdraFl3WTduZ3pCUQ?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlBJbmhGZm1jWEwtX19Bd1ZLRE1LOW91MzhEQ0F4eUhMYVVJT2xrRE12VkRraE4ybVlGYW4zWTFqUkMyaUpLRTNiWlNIVzR5bzN0SkZHRDE3VldzMHk0Qm01Wjh4OFZNYUg0QkZtaElDdFowRGk4RlFQeGI1Ykk4RFhGeDBrVW93bktONmVlX0pld2JJOHZzQQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.086298Z",
-      "_word_count": 76,
+      "scraped_at": "2026-12-02T22:27:04.919534Z",
+      "_word_count": 69,
       "_fallback_used": false
     },
     {
@@ -2088,8 +2059,32 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHVzcE5BMlJtb2F3Qlp3aFBNQ3RZcW1RbzBKbThmM21CMnk1YnR4LU5WRk5EXzlhRkxSam1wem5JT2tBb1NCRGpYRElpUGptQlpPSkJnX2FsYmJOcURvUVpYQlpyOC1fZi1aaXJXRXhTUVpia3docHRhNFhMQldpdVFYZS1PMjAteDJaa1dUVldYakZvX1VtZE1QazdIZw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.078900Z",
+      "scraped_at": "2026-12-02T22:27:04.904273Z",
       "_word_count": 84,
+      "_fallback_used": false
+    },
+    {
+      "id": "6de5ea303911d158",
+      "source": "google_news",
+      "category": "Science",
+      "title": "Prion strain evolution across a species barrier viewed at molecular scale - Nature",
+      "caption": "Prion strain evolution across a species barrier viewed at molecular scale &nbsp;&nbsp; Nature",
+      "content": "Prion strain evolution across a species barrier viewed at molecular scale &nbsp;&nbsp; Nature",
+      "content_from": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UUzB4WnM5bU9TbEozMmJvN1FPMFFNeWdjNFczdE5neWdwRGtaUDZWWmhXWWZvSFhyaHdtYnVBZkstN1Z6ZEJuUWhDYUFaeUxwcmlCV2dneng2UjRvak9R?oc=5",
+      "published_at_iso": "2026-12-02T19:52:30Z",
+      "published_gregorian": "2026-12-02 19:52 UTC",
+      "published_jalali": "1405/09/11 - 23:22",
+      "images": [],
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UUzB4WnM5bU9TbEozMmJvN1FPMFFNeWdjNFczdE5neWdwRGtaUDZWWmhXWWZvSFhyaHdtYnVBZkstN1Z6ZEJuUWhDYUFaeUxwcmlCV2dneng2UjRvak9R?oc=5",
+          "publisher": "Nature",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UUzB4WnM5bU9TbEozMmJvN1FPMFFNeWdjNFczdE5neWdwRGtaUDZWWmhXWWZvSFhyaHdtYnVBZkstN1Z6ZEJuUWhDYUFaeUxwcmlCV2dneng2UjRvak9R?oc=5",
+      "scraped_at": "2026-12-02T22:27:04.895904Z",
+      "_word_count": 13,
       "_fallback_used": false
     },
     {
@@ -2097,7 +2092,7 @@
       "source": "google_news",
       "category": "Sports",
       "title": "NBC Sports",
-      "caption": "Seahawks to sign Nick Mullens off of Jaguars practice squad &nbsp;&nbsp; NBC Sports Seahawks sign QB Nick Mullens to replace injured Drew Lock &nbsp;&nbsp; The Seattle Times Seahawks put QB Drew Lock on IR due to lingering elbow injury &nbsp;&nbsp; ESPN Seahawks place backup QB Drew Lock (elbow) on injured reserve &nbsp;&nbsp; NFL.com Seahawks place Drew Lock on IR with nagging",
+      "caption": "Seahawks to sign Nick Mullens off of Jaguars practice squad &nbsp;&nbsp; NBC Sports Seahawks place backup QB Drew Lock (elbow) on injured reserve &nbsp;&nbsp; NFL.com Seahawks place Drew Lock on IR with nagging elbow injury, reframing QB controversy &nbsp;&nbsp; The New York Times Seahawks’ QB Injury Could Clear Path to Add Tua Tagovailoa &nbsp;&nbsp; Yahoo Sports Jalen Milroe ",
       "content": "Ben Johnson: Bears have confidence, not complacency &nbsp;&nbsp; NBC Sports    Where to Watch: Jaguars vs. Bears, Week 13 of 2026 NFL Season &nbsp;&nbsp; Jacksonville Jaguars    Jaguars Endless Offensive Line Injuries Gives Bears Pass Rush an Opening to Dominate &nbsp;&nbsp; Yahoo Sports    3 things we learned from the Chicago Bears, including when Caleb WiIliams uses his ‘big-boy voice’ &nbsp;&nbsp; Chicago Tribune    Bears' Ben Johnson, Jaguars' Liam Coen on identical paths heading into one of NFL's best matchups this season &nbsp;&nbsp; Chicago Sun-Times",
       "content_from": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1lQaVJwZDB5MjVxM29TVHZLUjdqMjBta2FTZHJiT2hQcTJjWlFKdlZaSFB4Tkd6Y2VVOUNjcTVKTy13amFaZW9BbWE1ZGdCeVVhS1VVQXVCWmVvc1l2dC00WGFlRnk4STh5SkhiY1RPeGRkbkM3ampLbmtzZ1dwX1BDODhVblBaRlZqRjVtVlExQUxmeUNIVS1idWVIU2pQdWdaZjRyVEo5ZzJhcGExYw?oc=5",
       "published_at_iso": "2026-12-02T19:51:44Z",
@@ -2111,22 +2106,22 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOUxLNUt4ZkpTNDNpaVp2RG1jYXFuSkxYZEN1cWFDUU5VcHpxVmZuTzR0T25UNzJkaG5ES1hSbzhpRHNOQ2w4Wm9iS1pEVUItVE9ZenNlWVFMMFBzN3Zhc3E0NldLOUw1d3NqNWYzT3Y3eEtLSW4zTHg0MWZ0OTVFSS1wa0tUSFI1Mm5DU0pyVEdsMjI5MU9BcGREeTdmRVpnc2RrMm5LNA?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYmFMMHp4TWdkMURPY2xsdEVrWW5iYnBHWG5RN2QyeXRGNThOTS1rc0xjTm9vYVBYdVp1YVNJUmRpZVhzeERtU0hFSmVTQlJkby10T1FmRmxyQWZIQ3JuTGd6MDEwTndRYnNGYnBvNXZRYWRITHFlb2VUSFg2bmYzUy0xc1ktMktEazAxR2p3MGljZURmS21XWUNZVjVnV1lXU0E?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0hvT2tITzV1LVR2S0V6ZHhrQjBKd1NvUXFKLWZLemxEaExPeUxPZnNZeEp0ZThhcEhFYUo5U01VVTE2NUlIOXh2MkxIQ2J3YXZSTWhPZ3Zmd0FET1VTR2pSc3VlSVJhRGlseGNlSFBma3BPeVdzd1pZdzAxMTZsc3FacTg0cmhVblNnUw?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
         {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV29BbGJ6MTRqQ09TRmZfR1lJMEdPZWh6c3k4LXhNODJvVEJkZTk3R1ZhRXQtamh6OVluNnlMZm5jR3pGTXIzNnpqeFlOVTMtMzRkOGtwZ3ZDOTVjUVhPMDBhNkEzT3FWNlVaTjBMdXpVZnhIWndIXzJYdFJTaG1lcTVJa0RvT2FnaUE3NmpzNHBDWkN3cU1GSkNXNmxnTVpZOHhJeQ?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelZIRlItTTRZNWNlRkZCUmE3WXhrR1l4d1hQY04xaVRCeTBxMWpuSXg3TXFjdE5PVC02V0wxejdramhEcGJVVEFSdUw0LVJDWVVrQ0laVnJRVkR6VUtjeFU3dlYzLXhpcHFCSDl3U2l1UUR2ZXhnODE2bW1EZ05EOWpRY0RTa2FrTE1J?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaDdRUUsteFBzUXgxTzZTNzIzQkhHWUhlcUhWN3hjek9oUEFNeDkxbGpjMUlDNlF0NExMR0Q0bkFPeklIandPa2F6eU5TbHJmTWFKaXp6NVZVN3RTZTlNLUp6QnZFWUlXUkhWM0c2STIxOHk5dkt1bTZKMHRkT2hEYWM2bDZRRWh5dGV4bXBLR3hHVlQ3Rm1PN3pONGFEdmc3V0RLMjF2Z0I1U2RkVkFDaFdsNzY2cXlmLUhLQWtqVU5YV2s?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -2166,7 +2161,7 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORUQ2RWQ0VnU5MFg4LTdPZ2JrNXJoSVBxaTlXdzVETklYa2ZpanV6VXc5SmR0Qkt3Z1ZpaDR6ZHVudDEzdUlnNVR2UWNuOHZhZUhuajVfRzhYTldXQnJ5dFhrUWdNNEFWX1c5S2EzNHV1cF85aEl0R1Z1LTBTNTh0aTJiQU9OaFlRa0kzUmhlb2E1NWxUN0lDeC1zcnJYd2h2YmtkQWo4dG1mSWlWc25sZlZmTWJUME9GNWxrcG1iUFVCc05YUG52ejFadGNsbVZwb2o3eXdJYlFVZDZzVUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWEzMm9NLXdxaE9TZzI1cFBIYkFhSWFha1BmcUFsbE9LeWN3dXc3aWQ3RWp5QWs2dl96bzczNURnWmVURFdkYi1CMk11cVJ2VFFFMlI4cVJIb0JVLWpjMGdmQ1pFS2RXVmQ4b0x4NGJCOERJVkFEbWFMOFpsc2dQWWlkRzFRdmpvUUk2MTI0YmI?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -2182,8 +2177,8 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYUVPTDFJSUN4bngzTWlGLWRBS0YtWXhqOUdBa0pzV0RVVE9URV9HMEpNNjNUN0VsYXpnQ0hHVmIyRUFjOUtXaGlGUGZPUjRaaVltdW1uTXo2eEJvWXMzZl9Sby02S1ZoYWtxYXFxdU95WlV1Ty1CM2hoYkQ2NVdSNXFfbG5ldTBTUGtnUEVpcHQwd21LeHBTaWhTTGN2OC1mLVlkYWY0andNWXRtRGZCMVNQbjREWl84dGoyQWRB?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.079894Z",
-      "_word_count": 71,
+      "scraped_at": "2026-12-02T22:27:04.906246Z",
+      "_word_count": 76,
       "_fallback_used": false
     },
     {
@@ -2226,7 +2221,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzBhZjZncEV6UlhYRENwdVFXaGRzZlM4dXduZjZQSnlpODNnclVKMU5lQUZ2MlpEY0tCblJXQU1qXzRVYVZ3aVM3ZmpFeW8wRFFTYVdDeER2UlFrSXZlS0w3R0hSTTNpRXA5a0VHbEdRMFpkcUJBVEZhY2h6NE1JYlA3OTlXSklJZl9ya2dpeHQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.079282Z",
+      "scraped_at": "2026-12-02T22:27:04.905055Z",
       "_word_count": 65,
       "_fallback_used": false
     },
@@ -2235,8 +2230,8 @@
       "source": "google_news",
       "category": "World",
       "title": "The Economist",
-      "caption": "Get a move on, Gadi Eisenkot &nbsp;&nbsp; The Economist Israel’s Eisenkot Poised to Form New Government Without Netanyahu &nbsp;&nbsp; The New York Times 'Change is on the way': Eisenkot urges 'patience and composure' after Bennett limits his options &nbsp;&nbsp; The Times of Israel The Problem Netanyahu’s Departure Won’t Solve &nbsp;&nbsp; The Atlantic What’s behind Netanyahu’",
-      "content": "Get a move on, Gadi Eisenkot &nbsp;&nbsp; The Economist Israel’s Eisenkot Poised to Form New Government Without Netanyahu &nbsp;&nbsp; The New York Times 'Change is on the way': Eisenkot urges 'patience and composure' after Bennett limits his options &nbsp;&nbsp; The Times of Israel The Problem Netanyahu’s Departure Won’t Solve &nbsp;&nbsp; The Atlantic What’s behind Netanyahu’",
+      "caption": "Get a move on, Gadi Eisenkot &nbsp;&nbsp; The Economist Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand &nbsp;&nbsp; Reuters 'You stabbed us in the back': Oct. 7 victims lay into Bennett for hampering effort to replace PM &nbsp;&nbsp; The Times of Israel Israel’s Eisenkot Poised to Form New Government Without Netanyahu &nbsp;&nbsp; The New York Ti",
+      "content": "Get a move on, Gadi Eisenkot &nbsp;&nbsp; The Economist Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand &nbsp;&nbsp; Reuters 'You stabbed us in the back': Oct. 7 victims lay into Bennett for hampering effort to replace PM &nbsp;&nbsp; The Times of Israel Israel’s Eisenkot Poised to Form New Government Without Netanyahu &nbsp;&nbsp; The New York Ti",
       "content_from": "https://www.economi",
       "published_at_iso": "2026-12-02T19:40:10Z",
       "published_gregorian": "2026-12-02 19:40 UTC",
@@ -2249,8 +2244,8 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.nytime",
-          "publisher": "nytime",
+          "url": "https://www.reuter",
+          "publisher": "reuter",
           "has_full_text": false
         },
         {
@@ -2259,19 +2254,19 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.theatlantic.com/idea",
-          "publisher": "theatlantic.com",
+          "url": "https://www.nytime",
+          "publisher": "nytime",
           "has_full_text": false
         },
         {
-          "url": "https://www.aljazeera.com/new",
-          "publisher": "aljazeera.com",
+          "url": "https://www.theatlantic.com/idea",
+          "publisher": "theatlantic.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://www.economi",
-      "scraped_at": "2026-12-02T22:23:26.063824Z",
-      "_word_count": 55,
+      "scraped_at": "2026-12-02T22:27:04.873700Z",
+      "_word_count": 60,
       "_fallback_used": false
     },
     {
@@ -2279,7 +2274,7 @@
       "source": "google_news",
       "category": "Business",
       "title": "TechCrunch",
-      "caption": "Flock to lay off 28% of its staff &nbsp;&nbsp; TechCrunch An Important Update on Our Team &nbsp;&nbsp; Flock Safety Exclusive: Flock is laying off 28% of its staff &nbsp;&nbsp; Axios Flock lays off 28% of staff, announces anti-abuse camera tech &nbsp;&nbsp; FOX 5 Atlanta Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers &nbsp;&nbsp; WIRED",
+      "caption": "Flock to lay off 28% of its staff &nbsp;&nbsp; TechCrunch An Important Update on Our Team &nbsp;&nbsp; Flock Safety Flock Safety Lays Off 28% of Its Staff &nbsp;&nbsp; WSJ Flock lays off 28% of staff, announces anti-abuse camera tech &nbsp;&nbsp; FOX 5 Atlanta Flock lays off more than a quarter of its staff amid camera scrutiny &nbsp;&nbsp; The Hill",
       "content": "OpenAI rolls out Dots agent to ChatGPT Plus &nbsp;&nbsp; TechCrunch Bringing dots to more people in ChatGPT &nbsp;&nbsp; OpenAI OpenAI Rolls Out Its Always-On Agent, Dots, to More Users &nbsp;&nbsp; Bloomberg.com OpenAI’s Personal Assistant Is Getting a Killer New Email Feature. Here’s How to Start Setting It Up Today &nbsp;&nbsp; Inc.com ChatGPT hits 100 million paid users and",
       "content_from": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQVl5cXF4cVl6RVVrM29aQ09mQW1FRjloaVNPcC1JOWFDZ0RVb3RpOFVoSTNnd1pKc0dCN1JiMmpPX1RTWWZsMkNPUTM0LURPQndFN3NhOWlMdlk4dU03QzFBaVBZcWFQaTZ2a3U3QTcwU3VxcndERWhFY3FaZndOUy01XzU?oc=5",
       "published_at_iso": "2026-12-02T19:39:10Z",
@@ -2298,8 +2293,8 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.axio",
-          "publisher": "axio",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+          "publisher": "lh3.googleusercontent.com",
           "has_full_text": false
         },
         {
@@ -2308,8 +2303,8 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.wired.com/",
-          "publisher": "wired.com",
+          "url": "https://thehill.com/bu",
+          "publisher": "thehill.com",
           "has_full_text": false
         },
         {
@@ -2389,8 +2384,8 @@
         }
       ],
       "primary_link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-it",
-      "scraped_at": "2026-12-02T22:23:26.066412Z",
-      "_word_count": 58,
+      "scraped_at": "2026-12-02T22:27:04.878633Z",
+      "_word_count": 59,
       "_fallback_used": false,
       "_also_in": [
         "Technology"
@@ -2436,7 +2431,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVZJQmhLanlIRFA1VC1HSDJTWVJ0allGaUFyRTl1c053ZlI2WTFlTWwwLUZ1bDZpNHJ0cG9JMzBLc2xSbEVvTVh3ZlVQck5YSUpxQk5uWS1OazZla0NfXzJORDNxX0RwQVh1QUlpM21hZzNYMEZQb2V5WEpyT0ZWZmtBTmRzQUdsQ1dmdFdhRzFEOEpOeXhINDMzdV9tR0FLYVJ6QjZpcXJUdw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.071630Z",
+      "scraped_at": "2026-12-02T22:27:04.889254Z",
       "_word_count": 76,
       "_fallback_used": false
     },
@@ -2480,7 +2475,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFlHTENnblFPenVqc25vVVI2T3JjSFBpcHZsaHRTV0tuNWZKdFZ6Rzc5WFNhcmJiaVZUSldGSHo0bEVPSVk1dmZLWllRM0NUelNfTEh4eE1tOTNMZjl1d2pINWJPZWNPTzU3ankwdEJPQURrUnlUSDlfd3I4X01hQVB2RDRvczYwMEZFTWNCNjFxQlcxYzFPbzlhU2ZQOGNwekNB?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.067324Z",
+      "scraped_at": "2026-12-02T22:27:04.880428Z",
       "_word_count": 59,
       "_fallback_used": false
     },
@@ -2524,52 +2519,8 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWUtfN09VNmdQdTBqbDd0QkNsLVctMUUtcTZTb0xDTkxDOVJpaTBxM0lXMUQxR2lBMWlFdFVLQ0xhdWRsX0otalY1NUwzNVpVR29YLUtPNTBQUGliNjhDU0p3RVZFNmV1eXI3bHB6VllrY3NIbXpZZ1ZDUE9sbDZmZVVhbHRYbXFPcFVEem1VeEdjQzliVmdWUlBMdjZNZ3Y3V3VJSThCeE9mSmN5ek9ZRUhBR19kQVJJalM5anJ3SdIBxAFBVV95cUxPbGNWMHhyZzNQS3FHd3IwMEJhN0F1OTI2RWE1NGhjdFBuZjZOSnBXejB5Q19FM2pvdlgySXFKYVR1NWhXUzFrLWxQZ1NsUlZmMmVrZzBWM25XZklKRGVNWGs4bDV5elNTNWdtY0UtRUxlcmR3Szhvbk5VdTVILW5FWXg4YTRNX3dYUzFZZkt5RVRjay1GYWh4aXByRUJ4UERmMHlkSkhVOC1Qd3lvdWdIODRzSk9OOHZQcnYxQkZDb09OLVlm?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.084803Z",
+      "scraped_at": "2026-12-02T22:27:04.916484Z",
       "_word_count": 72,
-      "_fallback_used": false
-    },
-    {
-      "id": "7bb2c99b6f7518f4",
-      "source": "google_news",
-      "category": "Sports",
-      "title": "Pride Of Detroit",
-      "caption": "Dan Campbell reveals plan for Detroit Lions LB Bobby Wagner &nbsp;&nbsp; Pride Of Detroit Banged-up Lions sign 6-time All-Pro LB Bobby Wagner to practice squad &nbsp;&nbsp; ESPN Lions sign 10-time Pro Bowl linebacker Bobby Wagner to practice squad &nbsp;&nbsp; NFL.com Bobby Wagner joins Lions for one more Super Bowl run &nbsp;&nbsp; Yahoo Sports Former Seahawks LB Bobby Wagner ",
-      "content": "Dan Campbell reveals plan for Detroit Lions LB Bobby Wagner &nbsp;&nbsp; Pride Of Detroit    Banged-up Lions sign 6-time All-Pro LB Bobby Wagner to practice squad &nbsp;&nbsp; ESPN    Lions sign 10-time Pro Bowl linebacker Bobby Wagner to practice squad &nbsp;&nbsp; NFL.com    Bobby Wagner joins Lions for one more Super Bowl run &nbsp;&nbsp; Yahoo Sports    Former Seahawks LB Bobby Wagner finds new home &nbsp;&nbsp; The Seattle Times",
-      "content_from": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUY2Y1Q2eHVZNUdlWXpfblZYM0daMkRpT1JFa2F6d0s0MVQxUE5TVV9USmxabHNrVEdBWk1uSGxqU0hqeHFVRnI1eks4eDNvMG8xNUNsMjlkR21TS2hha25fRWRId2VBUjE5bHB6LWtXMUVILTdKNnJlWTVyOFROSHVYeDkwejRaem15TFB5V3FtUkhiWi1QRnlRbkMtXzhpRW5ESmdzUHhpNUpSbWFhMHV3?oc=5",
-      "published_at_iso": "2026-12-02T19:27:50Z",
-      "published_gregorian": "2026-12-02 19:27 UTC",
-      "published_jalali": "1405/09/11 - 22:57",
-      "images": [],
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUY2Y1Q2eHVZNUdlWXpfblZYM0daMkRpT1JFa2F6d0s0MVQxUE5TVV9USmxabHNrVEdBWk1uSGxqU0hqeHFVRnI1eks4eDNvMG8xNUNsMjlkR21TS2hha25fRWRId2VBUjE5bHB6LWtXMUVILTdKNnJlWTVyOFROSHVYeDkwejRaem15TFB5V3FtUkhiWi1QRnlRbkMtXzhpRW5ESmdzUHhpNUpSbWFhMHV3?oc=5",
-          "publisher": "Pride Of Detroit",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUllDOVEwTlA2NGdiRXdtYV9VU081dDJCdFdSTHRsV0JSa1ExVEVYQS11ZjVRTjkzWGlZWm5ka09KeGZ0cmxPLTFuRFNwUXo5b3UzcGZ6MEJmU1BJWWtpVDBCemFVd0FJVWFFby1JQjFBa2FWTTFIU1lpMlhHeGh3OGcweWg5Q2tfSU5kRGlkdGE4b3JwWnlJ?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelVtRThiSU55NWduNV9TRW1lbkdmeWZkRGFDb2RjUkROak1DWW00YzRfMDFQZ3dQa2ZZQVhsT2wzN1pRQTRuNGdlRmhCOG5Jd3FfQ2U0bHNKMFp4YlRyRmdFcWNIa3BMWEdrdnNVVFV2VVNTcXF1RjNzSjB6NHNLQ0tB?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1hoVVpEWXVuZjJUOGRFRDRGWHhBQkR0SzRHY01najFXQXVSblFEdGdoTm02c1ZQaVpWZklDTVNYZ3JCZGx6MDhreEJ1OHB5X0VvSUYzV0JZcDB6aDZtdEwzLTV2bmRVaTR5WTZPWnBrY09UZGxEZFhHQUk1bWxpTGRWdnFobWpPeWZES1pMSDBMT3F4b2RCZUw5eDNWWTlRR2h5VGJlRm5wTGtWRzFGc2JTOUJxbTZiUEE?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXNuRlZ6VUo3RGJNSDNpNmtoZUNZTjI2OG4tc2dqVE1kejVmRHptcV9FYWJ2WFBERi1TdkdvVU0wd19YYTFlR0xSTzg5SUhBbEswa0ZzdTJ2RmZUbjQzbmUtMWx3U0ZpdVhwLUhzRlpub1dBOFlzSFhveHQ2SUhfUmZiY0pwNnFJSGV3ZUJEcFJwNXlsd1BfQmozU19KTloxUktKWENVX1I?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        }
-      ],
-      "primary_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUY2Y1Q2eHVZNUdlWXpfblZYM0daMkRpT1JFa2F6d0s0MVQxUE5TVV9USmxabHNrVEdBWk1uSGxqU0hqeHFVRnI1eks4eDNvMG8xNUNsMjlkR21TS2hha25fRWRId2VBUjE5bHB6LWtXMUVILTdKNnJlWTVyOFROSHVYeDkwejRaem15TFB5V3FtUkhiWi1QRnlRbkMtXzhpRW5ESmdzUHhpNUpSbWFhMHV3?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.079333Z",
-      "_word_count": 65,
       "_fallback_used": false
     },
     {
@@ -2597,7 +2548,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMWtBczQ3OGxHVGpxRmFMRV9yaW5YX1VObDhxZWlIME5mM1ZweFdBSDJfS2NzZGRxbGxoZm5SWTZMQnZ4YUZWUF9LUGVjXzZDRlk0aVk5bGpzNnRjbGJvY2tYbFlSRHZ1REIwczZNRVlSRzhqYmN5RlBLUnRHUHhyejZZaFFXMm5lbXRGbXdMTmVaalVHd0hadE9oYUtMSEY3R1p4NlRPeTFGQU1Dc0RrVGNVMlhPNld5SHFXNXhWUEh2bl9QWEt2Y19hQzVqell6M0F1eQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.084643Z",
+      "scraped_at": "2026-12-02T22:27:04.916158Z",
       "_word_count": 25,
       "_fallback_used": false
     },
@@ -2606,8 +2557,8 @@
       "source": "google_news",
       "category": "World",
       "title": "Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry - The Times",
-      "caption": "Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry &nbsp;&nbsp; The Times Police Ask to Investigate Spain’s Leader, Days After He Lost Election &nbsp;&nbsp; The New York Times Sanchez involved in plot to disrupt probes into allies: Spanish police &nbsp;&nbsp; Yahoo Spain’s UCO calls for Pedro Sánchez to be investigated over alleged PSOE covert operations &",
-      "content": "Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry &nbsp;&nbsp; The Times Police Ask to Investigate Spain’s Leader, Days After He Lost Election &nbsp;&nbsp; The New York Times Sanchez involved in plot to disrupt probes into allies: Spanish police &nbsp;&nbsp; Yahoo Spain’s UCO calls for Pedro Sánchez to be investigated over alleged PSOE covert operations &",
+      "caption": "Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry &nbsp;&nbsp; The Times Police Ask to Investigate Spain’s Leader, Days After He Lost Election &nbsp;&nbsp; The New York Times Pedro Sánchez denies role in alleged plot targeting corruption investigations &nbsp;&nbsp; The Guardian Sanchez involved in plot to disrupt probes into allies: Spanish police &nbsp;&",
+      "content": "Pedro Sánchez faces investigation over ‘plot’ to foil corruption inquiry &nbsp;&nbsp; The Times Police Ask to Investigate Spain’s Leader, Days After He Lost Election &nbsp;&nbsp; The New York Times Pedro Sánchez denies role in alleged plot targeting corruption investigations &nbsp;&nbsp; The Guardian Sanchez involved in plot to disrupt probes into allies: Spanish police &nbsp;&",
       "content_from": "https://www.thetime",
       "published_at_iso": "2026-12-02T19:25:00Z",
       "published_gregorian": "2026-12-02 19:25 UTC",
@@ -2625,13 +2576,13 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.yahoo.com/new",
-          "publisher": "yahoo.com",
+          "url": "https://www.theguardian.com/world/2026/dec/02/pedro-",
+          "publisher": "theguardian.com",
           "has_full_text": false
         },
         {
-          "url": "https://laveulliure.ad/en/new",
-          "publisher": "laveulliure.ad",
+          "url": "https://www.yahoo.com/new",
+          "publisher": "yahoo.com",
           "has_full_text": false
         },
         {
@@ -2641,8 +2592,8 @@
         }
       ],
       "primary_link": "https://www.thetime",
-      "scraped_at": "2026-12-02T22:23:26.063516Z",
-      "_word_count": 57,
+      "scraped_at": "2026-12-02T22:27:04.873060Z",
+      "_word_count": 54,
       "_fallback_used": false
     },
     {
@@ -2685,7 +2636,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGtCSGtiVUpVR0xqU1VleWQzWjc0cFJoNmVPU1ZoaWM5dWZqejZXQnN4V0dRcjFIUmhEb3RlMTRtZDZPb194U0NpdHBpZ2EwSENTdENUWVFCU05SNUJaM3l2ZWJDRDZndVR1LVNLdERVRUt5bEpqMHA1ZkpDVWtCM0p2YS1xbmx6MzdGUVpKaVJId2IzcUJqa1NVbzVRSHlsdXgyWU9aLUFLd1VJR0VTNnlrR3pIMDF4VlE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085919Z",
+      "scraped_at": "2026-12-02T22:27:04.918792Z",
       "_word_count": 78,
       "_fallback_used": false
     },
@@ -2729,7 +2680,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT043NWhNa2N0b2JZSVNNWmxsREdldzQ5SlZ2d0ttdXZKcnJpdjNjZGdGRWg4NXk0UWF3WnFCRWI0VHpRMVcwZnZ1WjRSMzVJRE9RbFE5SE5BZ2Z0SUhUZGhRc1RkLUk0X3QwWU1PZkRMd0NVVk5jTlhrTkpoT2JlT0QzM3pXb3hmU3dRTGJ0T3JzNVhuLVlvcFhZSjB6NzlVaWQ4ZUEtUHJqMXdXUGtMaFVybjZQZThlcFlvdE9B?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.081496Z",
+      "scraped_at": "2026-12-02T22:27:04.909506Z",
       "_word_count": 66,
       "_fallback_used": false
     },
@@ -2738,8 +2689,8 @@
       "source": "google_news",
       "category": "Entertainment",
       "title": "The Hollywood Reporter",
-      "caption": "Nick Reiner to Sue Psychiatrist Over Killings of Parents &nbsp;&nbsp; The Hollywood Reporter Nick Reiner’s Psychiatrist ‘Failed’ Him Before Killings, Lawyer Says &nbsp;&nbsp; The New York Times Nick Reiner Plans to Sue Psychiatrist, Claiming Doctor ‘Failed’ Him and Parents ‘at the Most Critical Time’: Docs &nbsp;&nbsp; People.com Nick Reiner Plans to Sue Psychiatrist for ‘Faili",
-      "content": "Nick Reiner to Sue Psychiatrist Over Killings of Parents &nbsp;&nbsp; The Hollywood Reporter    Nick Reiner’s Psychiatrist ‘Failed’ Him Before Killings, Lawyer Says &nbsp;&nbsp; The New York Times    Nick Reiner Plans to Sue Psychiatrist, Claiming Doctor ‘Failed’ Him and Parents ‘at the Most Critical Time’: Docs &nbsp;&nbsp; People.com    Nick Reiner Plans to Sue Psychiatrist for ‘Failing’ Him Before Double Murder, Lawyer Says &nbsp;&nbsp; Rolling Stone",
+      "caption": "Nick Reiner to Sue Psychiatrist Over Killings of Parents &nbsp;&nbsp; The Hollywood Reporter Nick Reiner’s Psychiatrist ‘Failed’ Him Before Killings, Lawyer Says &nbsp;&nbsp; The New York Times Nick Reiner Plans to Sue Psychiatrist, Claiming Doctor ‘Failed’ Him and Parents ‘at the Most Critical Time’: Docs &nbsp;&nbsp; People.com Nick Reiner Plans To Sue Psychiatrist For Medica",
+      "content": "Nick Reiner to Sue Psychiatrist Over Killings of Parents &nbsp;&nbsp; The Hollywood Reporter    Nick Reiner’s Psychiatrist ‘Failed’ Him Before Killings, Lawyer Says &nbsp;&nbsp; The New York Times    Nick Reiner Plans to Sue Psychiatrist, Claiming Doctor ‘Failed’ Him and Parents ‘at the Most Critical Time’: Docs &nbsp;&nbsp; People.com    Nick Reiner Plans To Sue Psychiatrist For Medical Malpractice As Battle For Trust Fund Intensifies &nbsp;&nbsp; Deadline    Nick Reiner Plans to Sue Psychiatrist for ‘Failing’ Him Before Double Murder, Lawyer Says &nbsp;&nbsp; Rolling Stone",
       "content_from": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWdRSU1zaVM3V0N4ZWhxWnozVHJpX3pYN2l1VkhocHBNN0FDNUxNdjRxU0FQWjRjeGJUN2NpbGdTdlZOUXlEeGJmZXFhY0U0V3R3cnJjdlJ1TnBMOGsxbE0yNVlHNWlRUFRlZWhoRE1UbTRVQkREdzNZbExIYmExQ3lRSU5za2hiekN4Q1RLVWN2NnoxeTFhZnkyUVlLaGNtQ3I1eTJpYnRoZGJVc3c?oc=5",
       "published_at_iso": "2026-12-02T19:17:06Z",
       "published_gregorian": "2026-12-02 19:17 UTC",
@@ -2762,14 +2713,63 @@
           "has_full_text": false
         },
         {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUFaOFM2NmlKN1VUNk0wOGxydDhtTkhTSzJaMWRFZmlpWkQ0QnIzNHk0cjUtZE1EWG5LeC1PU1VfdnRubGhtNDRJbzQzNktzbGFtRDNxdHRxZTBIRVhCMm9xbk9SQXAwaFFGWFRqT19fbU50U2s4MExLYW9SQUR0bGVudnE3VE92dXVUZlM3N1E1OXFVWkE?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNG5GNFdQbzc5aTJVNVpycXQyTlpNTk9DcEJWdDNoQzBHaHpVQWZSeEVhQWpYSTZnUml1UUNiaTJWekZ3X3NhT2Jpd08zSEJ4U2I3dGs0SkNjNElJd1ctc19qYzFDYjZzc0JiVk16Sm1pMi1xbHBETWlaMGNuMmhnS1QwdWhJcWxfSVhWMndsX3dKSU5OTGJlQ0R4ZUlKZzF1alVhT3lDMmRsQVNMeWZlT3Fna2FhcHVBckpMd2NB?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWdRSU1zaVM3V0N4ZWhxWnozVHJpX3pYN2l1VkhocHBNN0FDNUxNdjRxU0FQWjRjeGJUN2NpbGdTdlZOUXlEeGJmZXFhY0U0V3R3cnJjdlJ1TnBMOGsxbE0yNVlHNWlRUFRlZWhoRE1UbTRVQkREdzNZbExIYmExQ3lRSU5za2hiekN4Q1RLVWN2NnoxeTFhZnkyUVlLaGNtQ3I1eTJpYnRoZGJVc3c?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.083632Z",
-      "_word_count": 64,
+      "scraped_at": "2026-12-02T22:27:04.914068Z",
+      "_word_count": 81,
+      "_fallback_used": false
+    },
+    {
+      "id": "0d5dfb2f7c32ab3c",
+      "source": "google_news",
+      "category": "Other",
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote - NPR",
+      "caption": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote &nbsp;&nbsp; NPR Congress Clears Another Epstein Files Bill With Unanimous Senate Vote &nbsp;&nbsp; The New York Times US Senate unanimously passes Epstein bill, Trump signing uncertain &nbsp;&nbsp; Reuters Exclusive / Republicans refuse to block Epstein files bill after White House asks &nbsp;&nbsp; ",
+      "content": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote &nbsp;&nbsp; NPR    Congress Clears Another Epstein Files Bill With Unanimous Senate Vote &nbsp;&nbsp; The New York Times    US Senate unanimously passes Epstein bill, Trump signing uncertain &nbsp;&nbsp; Reuters    Exclusive / Republicans refuse to block Epstein files bill after White House asks &nbsp;&nbsp; Semafor    This California Republican was one of four people to vote against Epstein files bill &nbsp;&nbsp; San Francisco Chronicle",
+      "content_from": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
+      "published_at_iso": "2026-12-02T19:11:42Z",
+      "published_gregorian": "2026-12-02 19:11 UTC",
+      "published_jalali": "1405/09/11 - 22:41",
+      "images": [],
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
+          "publisher": "NPR",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHdleElUZEFOU2pTaENCNDZFN0l1U3htckpnbkVPYVZIUnkwbDA4NDRPaTdtVkdCYWlQWm10cXRSdF9Va1NjY055MlRHSl91Y0VrTFFMZUV0T0lMSmlqZHlPOVFxWmtlNmlPS2QxSXlhUTBDQlFHdG16bDAxWFMyanVaOA?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRU16bzlpMGVKVTRGR1FTZDZmZFJsODdGQWxxX3RlZ3JKX3c3ODREaFNadkRFS0djTmh3MU1LU050VElIeUI4UTQ4T0pHUHYwUWN4cTg3NFY0YkZqQnVKTXNYSGlRNkkzSFk2MHB3eVhYWm5nZUw3M1ItSkNoMWNyNGNjYUpDZW9nX09SZnVJUE1MdGhQdXNLOFBHcU5mRUhRSkVrWFRpekplc2lrekdzRkNxY2dMcld2Qm5BT0tR?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmpya1JIay1WTHd3X1I5Zkk0S2VkTmM4b19mSlpYODBzWUxWRVU5dWhZOTQ2YlRjUXFoOUoyb0owWWItTUpuUXdtMXBXU0djbk1wMUhFR0w4b0hCRVBYdVNXNmdmN3RIVDFCOGFwaUJHbGt5cjVIY0dhNXRhNGZKZHNUM2hFalVCU3MxdHFVUEZESWNlNTFJdkJISXNLTllneEZGeHFVM3UyYnFMTGNpajhn?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkpqYTlDTnJXNnE1QWowbUt1a1ZjV1ZkVVhCM21maU5yMi1ZX05sTkRnRnVXdEI0LWFDemRnRlJCczJrMEJuUjlNbmFjc0Z4NllmbDQxbUhvSlgya3pQZDZwVHVfcF93ZldvMGxzN2tIWTVTVmdIbjlBOEw5UHc1NW01MktEZUZRX0xteFZzamdqZw?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5",
+      "scraped_at": "2026-12-02T22:27:04.918562Z",
+      "_word_count": 73,
       "_fallback_used": false
     },
     {
@@ -2796,7 +2796,7 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWGZybXJMQUJpczNYU1dibElmNFV6YmQ2cXZ0VVN0NXk2OHdPTDVkbjlPTWhKaU9xWGwyNU4zYzhQMDVFMnV3YVNCSHF5RUFmN0ZNTTNZOC1jWFM4cEpCcGdCNjlMSFY5aDhFb2ZZU1hHX1NGenJiVDJQNFpramY5MXJlR0ZZVy1LZlpLNUlKdThhU0pUN1VaanBNT3B4aGtrUHllVHdQa2ZNQVluTFRqc05SMU5CWE40V18xTlh3RdIBxAFBVV95cUxOdVdpVHI0VzV5TnhaZ0dtVUFRQ0JHNFFEUGFUaDR0OU83SkZfWkx1NE9janIxSkZMNjV1aTNCTlY2cWZYeUoySG9JNGttRkZ5RHlhTEk3UWxkNnhzVXBXLVQtY2ZVY3BXT2tyYzVxS1p6R2Qwci1KOTI3T2hYWkQxb1VqX3RLeld0dUh1SmtaS3JydEhJbjRoVkZ0c0daQkR1UVVkWHFRblRKb292ZmRjdmFaRjZIcUZFaWZaeEtFOGZFVzRD?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWGZybXJMQUJpczNYU1dibElmNFV6YmQ2cXZ0VVN0NXk2OHdPTDVkbjlPTWhKaU9xWGwyNU4zYzhQMDVFMnV3YVNCSHF5RUFmN0ZNTTNZOC1jWFM4cEpCcGdCNjlMSFY5aDhFb2ZZU1hHX1NGenJiVDJQNFpramY5MXJlR0ZZVy1LZlpLNUlKdThhU0pUN1VaanBNT3B4aGtrUHllVHdQa2ZNQVluTFRqc05SMU5CWE40V18xTlh3RQ?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -2812,7 +2812,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085614Z",
+      "scraped_at": "2026-12-02T22:27:04.918170Z",
       "_word_count": 66,
       "_fallback_used": false
     },
@@ -2856,7 +2856,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdmFuWlNENV96LVpJY1RJNjItaHd0REFwNG4zZUIzWlBvWWVQVTF2WDJvdE5JLWhOQzFiSllkVUIyNzJzRExPNnJZS0gxY2k4MnFCa2pBOER4M0g5V0p3LUlyaFhHR2lEc0FqV1FHWWcyTDg?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.069129Z",
+      "scraped_at": "2026-12-02T22:27:04.884037Z",
       "_word_count": 81,
       "_fallback_used": false
     },
@@ -2865,8 +2865,8 @@
       "source": "google_news",
       "category": "World",
       "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says - BBC",
-      "caption": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says &nbsp;&nbsp; BBC Germany embassy damaged as Russia pounds Ukraine, killing 19 &nbsp;&nbsp; Reuters Strike in Kyiv kills 9, damages another European diplomatic building &nbsp;&nbsp; The Washington Post Russian Strikes, Including on Opera House, Kill Civilians in Kyiv &nbsp;&nbsp; The New York T",
-      "content": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says &nbsp;&nbsp; BBC    Germany embassy damaged as Russia pounds Ukraine, killing 19 &nbsp;&nbsp; Reuters    Strike in Kyiv kills 9, damages another European diplomatic building &nbsp;&nbsp; The Washington Post    Russian Strikes, Including on Opera House, Kill Civilians in Kyiv &nbsp;&nbsp; The New York Times    German embassy damaged in wave of Russian attacks on Kyiv &nbsp;&nbsp; The Guardian",
+      "caption": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says &nbsp;&nbsp; BBC German embassy damaged in wave of Russian attacks on Kyiv &nbsp;&nbsp; The Guardian Russian daytime strikes on Kyiv kill at least five &nbsp;&nbsp; RTE.ie Russian attacks across Ukraine kill at least 17, including eight in Kyiv &nbsp;&nbsp; Al Jazeera Five killed and British a",
+      "content": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says &nbsp;&nbsp; BBC    German embassy damaged in wave of Russian attacks on Kyiv &nbsp;&nbsp; The Guardian    Russian daytime strikes on Kyiv kill at least five &nbsp;&nbsp; RTE.ie    Russian attacks across Ukraine kill at least 17, including eight in Kyiv &nbsp;&nbsp; Al Jazeera    Five killed and British ambassador’s Kyiv residence hit by shrapnel in ‘reckless’ Russian attack on Ukraine &nbsp;&nbsp; Irish Independent",
       "content_from": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5",
       "published_at_iso": "2026-12-02T19:01:39Z",
       "published_gregorian": "2026-12-02 19:01 UTC",
@@ -2879,28 +2879,13 @@
           "has_full_text": false
         },
         {
-          "url": "https://www.reuter",
-          "publisher": "reuter",
-          "has_full_text": false
-        },
-        {
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
-          "publisher": "lh3.googleusercontent.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://www.nytime",
-          "publisher": "nytime",
-          "has_full_text": false
-        },
-        {
           "url": "https://www.theguardian.com/world/2026/dec/02/germany-reject",
           "publisher": "theguardian.com",
           "has_full_text": false
         },
         {
-          "url": "https://www.iranintl.com/en/202612026150",
-          "publisher": "iranintl.com",
+          "url": "https://www.rte.ie/new",
+          "publisher": "rte.ie",
           "has_full_text": false
         },
         {
@@ -2909,8 +2894,33 @@
           "has_full_text": false
         },
         {
+          "url": "https://www.independent.ie/world-new",
+          "publisher": "independent.ie",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.iranintl.com/en/202612026150",
+          "publisher": "iranintl.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16",
+          "publisher": "lh3.googleusercontent.com",
+          "has_full_text": false
+        },
+        {
           "url": "https://www.time",
           "publisher": "time",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.reuter",
+          "publisher": "reuter",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.bloomberg.com/new",
+          "publisher": "bloomberg.com",
           "has_full_text": false
         },
         {
@@ -2969,29 +2979,29 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdC1NQzBjZUZNdXY3MG9WMW1mbVZTemJvX2kzeG5reU5TemhCTC1CTjJQUmFuRnAxV1gxU3V5RnBYZ3h0cVZndXlxSjM0ZWlOODgwa0xnMW1OcmtQeF9GaEZjaUw5akc2UkVKbHBuSExnWWR4Nk9UT3BZRUVaQjhuR3FqUzUybVkyanlOQWY4OHU1ZFRSSS0xZ3BmeWJTTmZYQ1NiLUhzeXNna0U?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWVpmSEtIc3NtdDA4Z1FYV0JXd3JKbmZocXYwb202RkFrd0tfdHVsSFpyVmRWRDhlWmoxdW5xU1doOFZZQUQ2OGRrNlAzMHM5TndkOTJIOHN6Zy0tQ1lOaVg0Y1ExcDM1SWpEVFh3WDk4bUZnY0lBd2p3cTM4cXZOdGRhWEgtZXdocTc0?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanhBNnBlWVpnbDd0UkxmY2d4LUZuTlFWQ3NNMWNoU0JjbEdMR0p2YWJYbEQtbDluZFJTVkNDdzRMSnpUSEFaQzZMNTY5WE9ETGMxVWZLZXgyS3dVMlZEQ1FSV1YxYWtEQjJSM2JGemg5QUVXQjNfUkgwSUhEc090Q056anFOQk42YnozRTI1TVpqYVBRdk9hd2lNMVRab1AxTWo0UkJKNXl1MmhyYWFBX053?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sQ2gzZjM0Y3A3aHlXY3VMeC1SSmJ3MWNfbEVfYkc0a2NraHZUZGRjcXNKUVRKemZjcTBIUWlBVng2U3hqV1FNZE1rODBuLUg3WGVSeXRtMjFfelJCampEcklabC0yR1JPUWFJaGZJR2ZDVWs?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOWJKaFJEMU50QzZ1S1lwdEVRWHhyN0VvQ1VVcFJYNWxWNTh2Nk9JTUNjaDFIdmR1WV9wVURKc1RPaXV6UnJkWDJtY3lWM3ZTUjVfRjNSYUR2Ri00R05ZeUhLeHA1cE9jbW5IZGNBa0VJN1R5VHV4LVR5Si1oTS10SzF5NlVYRll5eUZWQlNGLXN4ZFdLNndic2swTXFhSVlENVFUYzBOTWJNTzloNHlsMnFpQ2xjZm43QVlHM29IWFFRYXRyVUhmdHpNUFRFb092NDV0ZWdPSEFpNXBQS2pfWXkxa2ROTHdRQjRnUjBTSmI?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://www.bbc.com/new",
-      "scraped_at": "2026-12-02T22:23:26.063073Z",
-      "_word_count": 56,
+      "scraped_at": "2026-12-02T22:27:04.872301Z",
+      "_word_count": 60,
       "_fallback_used": false,
       "_also_in": [
         "Other"
@@ -3022,7 +3032,7 @@
         }
       ],
       "primary_link": "https://finance.yahoo.com/market",
-      "scraped_at": "2026-12-02T22:23:26.065820Z",
+      "scraped_at": "2026-12-02T22:27:04.877431Z",
       "_word_count": 56,
       "_fallback_used": false
     },
@@ -3066,7 +3076,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk5XZEstLVlSaGN1cExKTWc2T2VmcnF4MmNZZW5La0ZBLUNRSXlpSXAzYzdHWXBQYl92YkxJR1EzUi0xLVlsX3VyREMzNWdNWFFjdWhYRlpYS2JiXzh0ZVVmT2RCOGpkcGNGdl9RVTN4dUE3MHROdnk3c2U5VjlYd1BVcUp2aXc?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.070071Z",
+      "scraped_at": "2026-12-02T22:27:04.885990Z",
       "_word_count": 78,
       "_fallback_used": false
     },
@@ -3105,7 +3115,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2VmpQSmJKX0R0b29xSWJza0RSbE5wbDVOVzBNcXo0LXRFLTNPZXlHVEZySFdKUF8zV0FfT2UydG1yV2t3NnltczB1aGFEUGZ4Yi1idTdDakhyQ0RzRmVBWkNMZlBEdmNaRkRfMkFDQjVTek1iOFVielVR?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.082839Z",
+      "scraped_at": "2026-12-02T22:27:04.912487Z",
       "_word_count": 50,
       "_fallback_used": false
     },
@@ -3149,7 +3159,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFJMZUR6aU9LcjJVT0p2T1FGU09oVzN1aWFrWVA3YkpfbVB4S0RtbDVHUzJIRnIybXNXY0llQ3ljc0NrWWg1d1NVMzkxTk5PdmxRRzhJVTBNOXl0WlBicmVGRWpDeWZfc0MwRDRCelgwTmR3aUdyS3pHM3EwQ05sdE5n0gGHAUFVX3lxTE15NFdoWEQ3RjFzSFRYbHpFeTV0TTlqOGJzY3dEeTBmdGlMWXFFRDluQkRkQmpoaG9aOWEzYVVVZ1p5bXBMYVBNSkx5NUZkWHdRME9Rel93QXdzX25NMi1wbEptVlY0U3l6X1YzaUdKYWpYazVlRXNVNUZGYmVCbUlRVjlUTGJFNA?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085972Z",
+      "scraped_at": "2026-12-02T22:27:04.918895Z",
       "_word_count": 65,
       "_fallback_used": false
     },
@@ -3173,52 +3183,8 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44cXpIYkw3QWF0aUpkdWFuZUxsZ1hxWFhVb2NGMko1eWhpMEhHeEw1RDNQUnJNTTVqNXc5dFY3MFpCWjFVWjYwM2ZPRktFQUVTeFdEczAzMGdKSC1MMi00?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.074865Z",
+      "scraped_at": "2026-12-02T22:27:04.895952Z",
       "_word_count": 12,
-      "_fallback_used": false
-    },
-    {
-      "id": "8d62398cc789c614",
-      "source": "google_news",
-      "category": "Other",
-      "title": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away - AP News",
-      "caption": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away &nbsp;&nbsp; AP News Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink &nbsp;&nbsp; Yahoo Finance What made Warren Buffett, the Oracle of Omaha, a once-in-a-lifetime investor? &nbsp;&nbsp; CBS News Warren Buffett, billionaire philanthropist and longtime head of Be",
-      "content": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away &nbsp;&nbsp; AP News    Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink &nbsp;&nbsp; Yahoo Finance    What made Warren Buffett, the Oracle of Omaha, a once-in-a-lifetime investor? &nbsp;&nbsp; CBS News    Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96 &nbsp;&nbsp; PBS    ‘Write the Obituary You Want to See Printed’ &nbsp;&nbsp; WSJ",
-      "content_from": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5",
-      "published_at_iso": "2026-12-02T18:37:00Z",
-      "published_gregorian": "2026-12-02 18:37 UTC",
-      "published_jalali": "1405/09/11 - 22:07",
-      "images": [],
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5",
-          "publisher": "AP News",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmJpNGp1ZUpSZnlMM3NNZk83QkJIUkNubk1JaEVDZl9HeEFzT0d6X05IZEo5QXpadV9KM2I4d1I4OHJHR1Q5amZnblhmNTVyNGFvSzNOZGtaWGhRYmd4b2dsQkp6NjNiVEFmMEtxWm5uMWtKRWkwdUV0YVpENWRFbVgyX0ozTFJDdUFVajNyQmliWWViWFJYcTlkbF9BemVURHU5eUNwYjdQSG4yV19rY2VUSXpHdlhmSEZBYWd5ZXU?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBENXBScWdCTjhMS0s0VnJubFY4cjU2a0RCaU5XR1ppU0w4bm45aFliano0a3RjeU9hcXRKaGJ6cWNoWEFMQms2alJlR3c3VDhQQktmYjduZ0p0WXhTT09GRjhsUlNzRU5CdVZvYW5xZ0Y?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdmRqRm1xT2EyMkFHUmQzeG1fZkhueWNKQmJPMGJPR3kwNExYYnBBdUt3RlZhTTdKMy1VdnlhUS1fMnFkbVd1NXRuVmQ3YUdvMlduUE5JTV9VeTliRXdLMXlyYVRpOXNlaXYtcF9hYmdRakxydzgxOUR1ZHh1QnQxOVlEY2dwSWhXZTY5WHo3UGRpUEczQ1UyRXVxNXY0cGs1NzZ3dk8xNXF1Si1Ea1g1S0sxNjBxTWNPWWUyWHY5cjNuaUh5QWYw?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONGJDVTNraklXSGdnWTJBQWhuMEVHSzlYV1A3NzROcnR0Q010TU1xR3lkekU5SW9jUEpKQUJiRHFsV0RYWkRtbVZKR3JYdzZRODNKNldIc3E3U2tTdEFKaE9iQjRjSl9hX2dfUVdvWVpvSlUxS0JPTUh1RjRsSU13akRPc2s5b1Ffb2JaSVJJNkNteUtjRmJfanZPaXlOWlh5bUczR2huYVhlcDlfZXFvaXBleHBSUnh5Mzk3MUxaUjM?oc=5",
-          "publisher": "news.google.com",
-          "has_full_text": false
-        }
-      ],
-      "primary_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.086246Z",
-      "_word_count": 71,
       "_fallback_used": false
     },
     {
@@ -3246,7 +3212,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xSXk0dUVLZUxfUE1TSHRYeEsweWg5OWVZNl9TbGZRWVZmVHNNVFFqV3JNUWRmV1M0NGRjdTlnVzR4RE1nNEJDMUFtU0hGREYwczU1d0FSZjQ1N3ZsVzlhMTlEdUxydlN3TXZaMnVZcFIyYzM4Tnc?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.069605Z",
+      "scraped_at": "2026-12-02T22:27:04.885047Z",
       "_word_count": 26,
       "_fallback_used": false
     },
@@ -3290,7 +3256,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY21oYlA5Nzh1VUpOcTRnbi1lSXV6TTFEVUo5Xy1JNFhyaE5tYzJwcEpmcFloa0w2dGJiRlZVSUtfTnpNNlFwbTlDTXQyQ0NuWDk1REtNWUMzVzVNWllBdml0b3p3c3dmM01VckkwTlNudHI5LXd4R3R5YVJST2tGWmFpU0V5QW9vZzN1eTl4ZVBra2dpdWRObzEtTW9neWg2VlQyX1lzTDZLLU9SVjg3Z09uUnJBMkE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085866Z",
+      "scraped_at": "2026-12-02T22:27:04.918674Z",
       "_word_count": 81,
       "_fallback_used": false
     },
@@ -3299,8 +3265,8 @@
       "source": "google_news",
       "category": "Other",
       "title": "California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 - ESPN",
-      "caption": "California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 &nbsp;&nbsp; ESPN See more headlines & perspectives on Google News",
-      "content": "California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 &nbsp;&nbsp; ESPN   See more headlines & perspectives on Google News",
+      "caption": "California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 &nbsp;&nbsp; ESPN The Tragedy of Prediction Markets &nbsp;&nbsp; The Atlantic California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation &nbsp;&nbsp; The Guardian California Sues Kalshi Over Sports Gambling, State AG Bonta Says &nbsp;&nbsp; Bloomberg.com California sues Kalsh",
+      "content": "California lawsuit claims Kalshi 'aggressively' markets to users as young as 18 &nbsp;&nbsp; ESPN    The Tragedy of Prediction Markets &nbsp;&nbsp; The Atlantic    California sues Kalshi, accusing it of running ‘illegal sports gambling’ operation &nbsp;&nbsp; The Guardian    California Sues Kalshi Over Sports Gambling, State AG Bonta Says &nbsp;&nbsp; Bloomberg.com    California sues Kalshi over alleged sports gambling &nbsp;&nbsp; NBC News",
       "content_from": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXBDVmt5UlFTOTVMQXl5VGZ4ajlDTjRmdS15Nnl3akx6WHBwdlpfZ3loU3lGVjRnOXhCczRTbnB2UmFYcS15QkZsWE1Ia3BpcDNzVERST3hWeXF5eWl3LVllNGNZZVJVejQteWtTUktyZ3ZLdDF3UGhlSV9CbGZ5dzNEX1FVLS1YWENnSzlLZS1iYlVMcnlUSjN2NDNRV2hGTExRSnNOdDlPX1Fvd2Z5Zg?oc=5",
       "published_at_iso": "2026-12-02T18:29:00Z",
       "published_gregorian": "2026-12-02 18:29 UTC",
@@ -3313,14 +3279,29 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p3b05fREVoRVZwWVk1aGdiQk9DZ0FQAQ?hl=en-US&gl=US&ceid=US:en&oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTF5ZDJUaVI5NDBUcUd1NzA2cWpTcy1WSTMwS2lMSFNsSGdpaVg5VWZRNUwzODdrQzE2ZzRYZzFsaG9lRXMtZFlKZFV5V3RTV29tOEtqU3R5ejR3aHNMcUdvTGUtV0VxV3Z1STA2dkZyOHFyOUlaLTVaMTg1ZmNnTVJISTlObnVObjJaZFA1U0k?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWF2ZFR1c3F4WThjR1Eza3JTc1ozOXNrRWx4VUhXdlA4cmV2cGduZF9IRHEzajdPYUVBU1ppdTJEQ2NzelprdkUxeXhRRnRiRl9lOGlQb0xRTzJNVl9nX19ObzhsZWJOT05JX0s2MTVyckhUeHMyVVJ2N2NuQWlWUVhFVWJBUQ?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDFUYUR0a2Zsbnl5aFFDSkN4TkRsbVYxLU1tMXI4QUVSV21vWmpDOUcxQzJJU2lST0VYSkQzVmlVMEVmelJSZmpYWjZhQWN4RndzRzU5ME01VDd2XzN0RFI3OVZjWHM3cmxwYllKTTVtSy1DZml0Tjhwd2hTN0dCeWhGcC0yWDU0cFcwazVsY3JvUVF2cElrNlc4bklFbENtUHhtb1ZUNnk1eVRidlVJcTllVE4?oc=5",
+          "publisher": "news.google.com",
+          "has_full_text": false
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3ZCa3AzV2FsdnBVQ2t4LUprWFlVOEJpM0xES2pxbmJSX3JWeW1ib2J2WlVlVUFuRVdIUjEwSUdFNXBVOVYtZC1Zb0ViT2JGMTc3NVdQOGh3R001ZmZMRHdLLWtXaEtsVG1QZzV0WkVKaGN5eThjNzVzNUk1NWZaenlKamVBNzZ5WVlIODBqdzFaMFlVYkpmbWc2ekg?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXBDVmt5UlFTOTVMQXl5VGZ4ajlDTjRmdS15Nnl3akx6WHBwdlpfZ3loU3lGVjRnOXhCczRTbnB2UmFYcS15QkZsWE1Ia3BpcDNzVERST3hWeXF5eWl3LVllNGNZZVJVejQteWtTUktyZ3ZLdDF3UGhlSV9CbGZ5dzNEX1FVLS1YWENnSzlLZS1iYlVMcnlUSjN2NDNRV2hGTExRSnNOdDlPX1Fvd2Z5Zg?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.086388Z",
-      "_word_count": 22,
+      "scraped_at": "2026-12-02T22:27:04.919759Z",
+      "_word_count": 58,
       "_fallback_used": false
     },
     {
@@ -3363,7 +3344,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSm1aLTNCcmR0aUlKNXlmb3RHbjBWRnU0S19rSHlza3JTWTl3UXpadHF4OWZkVFpsNTZpUGdEMm5rYktNbXNLR204MFdXV21HT0ZYWl9iVVBFc3pmc2cyd3N3Z0gxMm5HUkItbjExSmNBMzJwdVNTR29kVDU2Q3ppamwtb0h5bndqTG8wZUtsZF9ULWNyLXJ3RW9BTU9NTG5EMW95U3dKT1RsdzNyRllmOTBFbTBhem5PMHZUR01IMm9WZC1sbjhjRmlNaTVzbTdKQTQtbmJrODJZaGJBRV9HU1AtTVlHNXU4TnB1RUxzRy1hamFBY09fWA?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.080365Z",
+      "scraped_at": "2026-12-02T22:27:04.907258Z",
       "_word_count": 65,
       "_fallback_used": false
     },
@@ -3387,7 +3368,7 @@
         }
       ],
       "primary_link": "https://www.theguardian.com/u",
-      "scraped_at": "2026-12-02T22:23:26.064546Z",
+      "scraped_at": "2026-12-02T22:27:04.875067Z",
       "_word_count": 17,
       "_fallback_used": false
     },
@@ -3416,7 +3397,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORGIxY1ZpV2NERGlCMThiU0VpajRjU3Z1RFVMeXg3UUJtbWVpcG1wb29RWjRyNTVJYkpBUm1yUWI4eUVvLVNQYWR2X3hxR0xibXZrTFE4WFg1RUZoQmFBTWZIYWdqSWM1aC1KSWVVUnJOWnRvYzV3M1BPQlhBSE9Pa1JQUlJWSGpFVzBHV3VBOGlDbDgxZmU4bWt2ZWFueWRkeWlEaVFkb1V2OEFfd25nNW5xLTc1OWhBQktKOVM1SGRUbU5RYnRUbm5uY2F5c25mdDAxOWRMeHh6QkE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085700Z",
+      "scraped_at": "2026-12-02T22:27:04.918462Z",
       "_word_count": 24,
       "_fallback_used": false
     },
@@ -3440,7 +3421,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1heklNc3l0REJOMlFRN1Y2by1CTHdtb1lsdVZZS1pZbFFzQm1weTBOTXNDWDg3MXRJTm9TWDN3NlFoZWFTMG02OFRMa0Z5RmltTXFwS1R0UndqUQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.071151Z",
+      "scraped_at": "2026-12-02T22:27:04.888378Z",
       "_word_count": 12,
       "_fallback_used": false
     },
@@ -3484,7 +3465,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWmpmOHFXSEx0ZmJURERrM0ZIR1RfQ2VjLUw4VzB2c09jT21VSzhXZFFCdmRVaHExaTlYQm9JZGh3eGZWU0lhOWxPSDQ0QUpIQWdkeVlmUVc5bTlZRXg5ZURpNmt2c3V1VVVia1c1emo2TFJWREhKbjRYQnhBRzZNU3pzblBPNHRzZVE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.081812Z",
+      "scraped_at": "2026-12-02T22:27:04.910197Z",
       "_word_count": 85,
       "_fallback_used": false
     },
@@ -3528,7 +3509,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FaDJqRHNmbWFtVmFRWUJTMmtPblFBcnhvQ21obTFrWjRRc0xtUC1xSjBpM184SGRJTmpVY2J0S0VJYWxLRFVvS2I5X291Y2diSGxJekZnUzFmNktlVXcw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.072557Z",
+      "scraped_at": "2026-12-02T22:27:04.891040Z",
       "_word_count": 83,
       "_fallback_used": false
     },
@@ -3572,7 +3553,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPejBiRW5vSzc1bVRMLVVfM2tDalNoMVdNWnpuUWN4WUhkemoxMF9MYkZQSmFoejBUcHhfeUVJcEl4WHptaUR4bURhSmo3ZFBDdTYwbXRuNll1QVBiUTZKa1JCS3ZRWTd4TWFVV3ZqX1VONkNfTmxsak5ycFRiZkNrWE15czJYOE9MNk1vYTcyaGRLWlVLdzh2bkp6b1ZadjZTb3ZIcXhBeGNWSUw1UmdtUnhrVVl4cHFyZE50eWhQRDN0cW1KbHJZeTNKZGtuTzVNNTFjXw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.079071Z",
+      "scraped_at": "2026-12-02T22:27:04.904599Z",
       "_word_count": 82,
       "_fallback_used": false
     },
@@ -3616,7 +3597,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.086356Z",
+      "scraped_at": "2026-12-02T22:27:04.919649Z",
       "_word_count": 85,
       "_fallback_used": false
     },
@@ -3625,8 +3606,8 @@
       "source": "google_news",
       "category": "Sports",
       "title": "Hurrdat Sports",
-      "caption": "Signing Day HQ: Meet the 2027 Nebraska Football Commits &nbsp;&nbsp; Hurrdat Sports Trae Taylor leads Nebraska’s highest-ranked recruiting class under Matt Rhule &nbsp;&nbsp; KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE Adam Carriker's Gut Reaction to Nebraska Football's 2027 Recruiting Class &nbsp;&nbsp; Sports Illustrated Four-star Husker signee Pittman: 'It's ti",
-      "content": "Signing Day HQ: Meet the 2027 Nebraska Football Commits &nbsp;&nbsp; Hurrdat Sports    Trae Taylor leads Nebraska’s highest-ranked recruiting class under Matt Rhule &nbsp;&nbsp; KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE    Adam Carriker's Gut Reaction to Nebraska Football's 2027 Recruiting Class &nbsp;&nbsp; Sports Illustrated    Four-star Husker signee Pittman: 'It's time to work' &nbsp;&nbsp; 247Sports    Matt Rhule talks 2027 recruiting class, Trae Taylor's impact and ongoing OC search &nbsp;&nbsp; Omaha World-Herald",
+      "caption": "Signing Day HQ: Meet the 2027 Nebraska Football Commits &nbsp;&nbsp; Hurrdat Sports Trae Taylor leads Nebraska’s highest-ranked recruiting class under Matt Rhule &nbsp;&nbsp; KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE Tory Pittman Headlines Nebraska's 2027 Defensive Recruiting Class &nbsp;&nbsp; Sports Illustrated Four-star Husker signee Pittman: 'It's time to wo",
+      "content": "Signing Day HQ: Meet the 2027 Nebraska Football Commits &nbsp;&nbsp; Hurrdat Sports    Trae Taylor leads Nebraska’s highest-ranked recruiting class under Matt Rhule &nbsp;&nbsp; KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE    Tory Pittman Headlines Nebraska's 2027 Defensive Recruiting Class &nbsp;&nbsp; Sports Illustrated    Four-star Husker signee Pittman: 'It's time to work' &nbsp;&nbsp; 247Sports    Rhule calls this Nebraska signing class 'really special' &nbsp;&nbsp; KETV",
       "content_from": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1JPS21jdm0wWkFZRzM3X2sxN29MWmpsZmZ5a0ttQTlJaTVldTQtWkY2b1pFOTlkUEhLUXhHLTdFRGFSLU9ZdG9VU3JBcWdCMzZqbGdsRXM3S2JWemtoNTZSTjduenpWX0tKb1F0dktDTzlRSm9YRTlUZTUwSnpNeTBpSWdzZHVOR1VxMmdQNVBiUGtBQjNmQ2VQZkM2YzF3bVRjUXFtQTZUUWVLbUJEcG5Paw?oc=5",
       "published_at_iso": "2026-12-02T18:13:16Z",
       "published_gregorian": "2026-12-02 18:13 UTC",
@@ -3644,7 +3625,7 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGVfM0NUQzZpaUdGNnBwaHAzQXhZU1ZXdUtGYVgzSEt1LVZWMzBfeGN1d1RuNXlwZkRyYlZabFNJTS10SDJ6RWc0SW1rQ0ZLeUQ4a21DOHkxWjlWMEpSQ0NRbjVsaUtWaTV1UTZiRHY3b1lNamFOQmNPS2duV29aQnpsUUlwNHB3MGFWcVBBYktQTFhlX3BvZ2dCOG9xT2c4bnpBa2dLTks2QV9aLUN0TnlUekxodw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3RUU3dpbTZFbkhfajFYMkJMRFNIR3gzbG9ITi1INjBPNWtDZlNqQVpWTXFzX0ZJSTgzZ1VpRWFnMndUdUItTU1NRnVQTXFIX1hLOE5SNjJKS25KTEJnTnlpSHBiLTRmOUlfb01HV0ZjV25TUTFHMHNpbnM5WWs1eEdfb0tfTTNFSVAzZmk1UksySmJUYVYyR0FjejlPblhOUm1ITHV3bVg2OUVhTGdUaU9QMVRkTGVybElVbUtZUElsQXZQcXZWQQ?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -3654,14 +3635,14 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHo3WXJGY0o1anh2OFlHUGJIVHR3MUVzeW9tTV96Vk9NNmZsX2pKaDFYSmt0S01TXzZMMUJpYWdfWkRucXZaWUtNVjBQSFhwY0Ntcmlqc1Z3SWFsZGtQeVVPNllVNkRDSXc4ZEhVem9SRWljdVNQTHZmbTcxVUxpNHc4c1VYcU1GUmZlN2VuTFBGOEt0RHc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG5TSVFMZG5Kd1BsanFBeVNJdWpHX0NTcEVOME5mMzFhWV9VMmJFbzlUSlZXQ28tTUNhbjBUczV4dm9TMEpvbGtqWEpZYm9ETklKSnlodmJZUE5yZk95SHNKN09XYm50anJZckRITnRKLWhaOGliTFFjeDl2VF9wQXU5VEhvSGxZZ3o0Rm9n?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1JPS21jdm0wWkFZRzM3X2sxN29MWmpsZmZ5a0ttQTlJaTVldTQtWkY2b1pFOTlkUEhLUXhHLTdFRGFSLU9ZdG9VU3JBcWdCMzZqbGdsRXM3S2JWemtoNTZSTjduenpWX0tKb1F0dktDTzlRSm9YRTlUZTUwSnpNeTBpSWdzZHVOR1VxMmdQNVBiUGtBQjNmQ2VQZkM2YzF3bVRjUXFtQTZUUWVLbUJEcG5Paw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.080469Z",
-      "_word_count": 72,
+      "scraped_at": "2026-12-02T22:27:04.907474Z",
+      "_word_count": 64,
       "_fallback_used": false
     },
     {
@@ -3704,7 +3685,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lSFJkbDNxaklUTFk1eGpuWkhvQXNsOTRmdUxUYTY4NTJvdXVQSmU0bHpKLWIzOXFSYl95bHpnRURua2dwaVlIWlV2eHYtYXZwQjJ5RWRVaUNaR1E?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.082148Z",
+      "scraped_at": "2026-12-02T22:27:04.910863Z",
       "_word_count": 72,
       "_fallback_used": false
     },
@@ -3713,8 +3694,8 @@
       "source": "google_news",
       "category": "Entertainment",
       "title": "Trump condemns decision to strip John Wayne's name from California airport - BBC",
-      "caption": "Trump condemns decision to strip John Wayne's name from California airport &nbsp;&nbsp; BBC Orange County's John Wayne Airport renamed in fight over actor's troubled legacy &nbsp;&nbsp; LAist John Wayne was known as America’s cowboy. His legacy is complicated &nbsp;&nbsp; USA Today John Wayne’s Name to Be Removed From California Airport &nbsp;&nbsp; WSJ Trump criticizes vote to",
-      "content": "Trump condemns decision to strip John Wayne's name from California airport &nbsp;&nbsp; BBC    Orange County's John Wayne Airport renamed in fight over actor's troubled legacy &nbsp;&nbsp; LAist    John Wayne was known as America’s cowboy. His legacy is complicated &nbsp;&nbsp; USA Today    John Wayne’s Name to Be Removed From California Airport &nbsp;&nbsp; WSJ    Trump criticizes vote to rename John Wayne Airport in Orange County &nbsp;&nbsp; KTLA",
+      "caption": "Trump condemns decision to strip John Wayne's name from California airport &nbsp;&nbsp; BBC Orange County's John Wayne Airport renamed in fight over actor's troubled legacy &nbsp;&nbsp; LAist John Wayne was known as America’s cowboy. His legacy is complicated &nbsp;&nbsp; USA Today John Wayne’s Name to Be Removed From California Airport &nbsp;&nbsp; WSJ John Wayne’s name to be ",
+      "content": "Trump condemns decision to strip John Wayne's name from California airport &nbsp;&nbsp; BBC    Orange County's John Wayne Airport renamed in fight over actor's troubled legacy &nbsp;&nbsp; LAist    John Wayne was known as America’s cowboy. His legacy is complicated &nbsp;&nbsp; USA Today    John Wayne’s Name to Be Removed From California Airport &nbsp;&nbsp; WSJ    John Wayne’s name to be stripped from Orange County’s airport &nbsp;&nbsp; Los Angeles Times",
       "content_from": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5",
       "published_at_iso": "2026-12-02T17:59:24Z",
       "published_gregorian": "2026-12-02 17:59 UTC",
@@ -3742,14 +3723,14 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTMybmtPVzg3NGdrbTg5clZlcGZhSVVmbkkwOU5Xa01WSDdLMEVlQUxpRTFwdFZyUHF5dEF3NTJzSUJHX0pERmkxTm9zYnM4clA4UmhWMlRldEd5Vy12c2dXemQxQkVlczNQVXJtYkxoLUlhb3FzcENtM1NLb0dseGJnTzLSAYoBQVVfeXFMTTA2OV92dDI5MVg2MlRoeUYxeUkwODRPVlEwVUFpYjVQeW4yMVEteXIyMldUcGdwbFJSQ3RiM2xVbjR6UjNjdXpBdVJtZlp3aXYySWZLd1U1ekg1TnRmeHhkS1dHVFVCYXVZSXFvamZEamtteVpZY211clREUjJEbkJhZ0xZVmtZdERB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXZuMVNxU1BNOFlQSEZXV2oyaGN1T0ZWNGh1U2ZKREh4Z2lINmxxZ2JyWFMwZHdfdTlzLW4zNkNDOXZsZFVRRlh3NlZTZDVhOENveTVhQ01paDA0QXhIRU9neW95ZmEyMlNONjlybC00b09qME9PdjlTQ2o1ckt5M3BxWS1FS2l0Vlpfc1ktRGNyRWlJQVpDeWgteUdHME96cHJ0SDcycHUwM1I5cW16WA?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRmFlbjNsMDk0T0pGMnpKZl9EMFFhY2owNFEzcVNKb01iM2hjTllaOXl3QTRnMFlHQnNpZ0pkM2FadzhGYTZ0TGdBZGNMRUVrNVVvTFpsQVFqTHM?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.082517Z",
-      "_word_count": 65,
+      "scraped_at": "2026-12-02T22:27:04.911669Z",
+      "_word_count": 66,
       "_fallback_used": false
     },
     {
@@ -3792,7 +3773,7 @@
         }
       ],
       "primary_link": "https://www.ft.com/content/4dc5cdb3-395c-4554-ac7e-4d2df6467f5a?",
-      "scraped_at": "2026-12-02T22:23:26.064303Z",
+      "scraped_at": "2026-12-02T22:27:04.874600Z",
       "_word_count": 57,
       "_fallback_used": false
     },
@@ -3836,7 +3817,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVk3dmhvZkVCRVVrSnVWVTU2REJBdHN3VXRwUXVDVk5lRlY0VFRhQnozSFA0Uk5pakprUm5IRC1zY25EdjlaeFJOOG41Wm90WkR5TGowNW83S1JzRFo3Z0xoNzl4ZFA0QnpwRGtpeWZ3eHhuTEpfcmYtd1NGdy1mSWtRNkNGZEtBd1FHLWlhRlRWR2Z6cldpbjlCeHZqVjhpV2FVRllKQ0ZHejBvYnhkeEVObWpkdjVtalVsYUcweFRtVjNhRXpucmNDVk1aZXc?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.081601Z",
+      "scraped_at": "2026-12-02T22:27:04.909724Z",
       "_word_count": 65,
       "_fallback_used": false
     },
@@ -3880,7 +3861,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sSUdHZkFIVDV0NXNraVVPQkZ5MzBRU3NYYWN0Mnh5ejZ2NGZYb3FYTnhaeElHdFZWdXU0VHoyQjVKekNJLXpTMmRVZDFZaklKZlBnMXlvSEdPbkplWmhwdTlCbVYxZzVDVFJNSQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.071254Z",
+      "scraped_at": "2026-12-02T22:27:04.888587Z",
       "_word_count": 74,
       "_fallback_used": false
     },
@@ -3924,7 +3905,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbjJwVmhjLUhwZ2g2YmUyT3RWb055d3FFLU1Kdk1EbGlGVGowY0dURmtWUHR6c3lmUDkzLTdMMlVONTZiMjRUbjZjWV9MRXphelQtWGVzUGRGVlNzajZacWFLeUJWSDY1d01wVG9hWDZxUFR0QjZCWUZPekJpRGllQVc5MXBlRk5PS2E1OGxGQ2o3b2o3VFEybGFtdUFWcGNZeG1WRw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.081211Z",
+      "scraped_at": "2026-12-02T22:27:04.908911Z",
       "_word_count": 90,
       "_fallback_used": false
     },
@@ -3934,7 +3915,7 @@
       "category": "Entertainment",
       "title": "Disney star Halle Bailey and ex DDG’s extraordinary salaries exposed in pricey custody battle settlement - Page Six",
       "caption": "Disney star Halle Bailey and ex DDG’s extraordinary salaries exposed in pricey custody battle settlement &nbsp;&nbsp; Page Six Halle Bailey & DDG Settle Custody Battle After He Agrees To Pay $11K Per Month Child Support &nbsp;&nbsp; Yahoo DDG Ordered to Pay $11K in Child Support Monthly for Their 2-Year-Old Son &nbsp;&nbsp; People.com Halle Bailey, DDG's Staggering Monthly Inco",
-      "content": "Disney star Halle Bailey and ex DDG’s extraordinary salaries exposed in pricey custody battle settlement &nbsp;&nbsp; Page Six    Halle Bailey & DDG Settle Custody Battle After He Agrees To Pay $11K Per Month Child Support &nbsp;&nbsp; Yahoo    DDG Ordered to Pay $11K in Child Support Monthly for Their 2-Year-Old Son &nbsp;&nbsp; People.com    Halle Bailey, DDG's Staggering Monthly Incomes Revealed in Custody Case &nbsp;&nbsp; E! News    Halle Bailey and DDG's Massive Monthly Incomes Revealed in Court &nbsp;&nbsp; TMZ",
+      "content": "Disney star Halle Bailey and ex DDG’s extraordinary salaries exposed in pricey custody battle settlement &nbsp;&nbsp; Page Six    Halle Bailey & DDG Settle Custody Battle After He Agrees To Pay $11K Per Month Child Support &nbsp;&nbsp; Yahoo    DDG Ordered to Pay $11K in Child Support Monthly for Their 2-Year-Old Son &nbsp;&nbsp; People.com    Halle Bailey, DDG's Staggering Monthly Incomes Revealed in Custody Case &nbsp;&nbsp; E! News    #TSRReactionz: Oop!!! #DDG comin thru with a tweet as fans continue to discuss the custody agreement between he and ex #HalleBailey. (Swipe) (📸: @gettyimages)",
       "content_from": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNl81VVBQbGRLaEVrMFNZek5GQWxoOUxydXpOLUozYnl5Y1hHS1VxNFladzhSZ0lxdy1KMHY2bGZaNWdUSEFobjcyb2JDSjg4T1pheW40UFpxOFFzMWVYQ0R0ZXJ2OVBhR2pKUE1GeGxib0Y0LTNGWC1TNEZaRG9TNXhKdWNnTEFFQy1rdGdoQ2N5ZVRXcGVOYlNBd0Vhbm9GSDI2dWpnRW93ZHZRWlZxT0hHeWh2bFB1a0c0N0hB?oc=5",
       "published_at_iso": "2026-12-02T17:53:00Z",
       "published_gregorian": "2026-12-02 17:53 UTC",
@@ -3962,14 +3943,14 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wRVNCN05SbFI0WW5keWJrdGxyMVRQSkhwaHVJVmZZYVZoaGU2RVRmNXhXMXptZ1U4NTJUeXNldjVoWmF3bXVWcU5EbTYzUG1Ma2JiYlJ6VzZwVHpVeDl5dVFZeVdLQWZvUzVGZklHWENSeFJhVU1EcmxxbExndw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rQklfLThtakxKVGstYWFGNjl6T0U0NXIwWmhPVFV5OGpydDlwVVNieXV0RUVpOHJNU0RlcHlES3pMNjVYblpQN28weF9oQk5wUWc?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNl81VVBQbGRLaEVrMFNZek5GQWxoOUxydXpOLUozYnl5Y1hHS1VxNFladzhSZ0lxdy1KMHY2bGZaNWdUSEFobjcyb2JDSjg4T1pheW40UFpxOFFzMWVYQ0R0ZXJ2OVBhR2pKUE1GeGxib0Y0LTNGWC1TNEZaRG9TNXhKdWNnTEFFQy1rdGdoQ2N5ZVRXcGVOYlNBd0Vhbm9GSDI2dWpnRW93ZHZRWlZxT0hHeWh2bFB1a0c0N0hB?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.082466Z",
-      "_word_count": 77,
+      "scraped_at": "2026-12-02T22:27:04.911553Z",
+      "_word_count": 89,
       "_fallback_used": false
     },
     {
@@ -3977,8 +3958,8 @@
       "source": "google_news",
       "category": "Business",
       "title": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny - MS NOW",
-      "caption": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny &nbsp;&nbsp; MS NOW Trump serious about Nvidia stake as White House monitors Huang &nbsp;&nbsp; Semafor USA Inc. could become Nvidia's next big shareholder &nbsp;&nbsp; Axios Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst &nbsp;&nbsp; Y",
-      "content": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny &nbsp;&nbsp; MS NOW    Trump serious about Nvidia stake as White House monitors Huang &nbsp;&nbsp; Semafor    USA Inc. could become Nvidia's next big shareholder &nbsp;&nbsp; Axios    Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst &nbsp;&nbsp; Yahoo Finance    Trump Says Congress Must Let Jensen Huang Get ‘Back to Business’ &nbsp;&nbsp; Bloomberg.com",
+      "caption": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny &nbsp;&nbsp; MS NOW Sean Duffy Senate hearing: Key takeaways on FAA ground stop testimony &nbsp;&nbsp; MS NOW Trump Says Congress Must Let Jensen Huang Get ‘Back to Business’ &nbsp;&nbsp; Bloomberg.com Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according t",
+      "content": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny &nbsp;&nbsp; MS NOW    Sean Duffy Senate hearing: Key takeaways on FAA ground stop testimony &nbsp;&nbsp; MS NOW    Trump Says Congress Must Let Jensen Huang Get ‘Back to Business’ &nbsp;&nbsp; Bloomberg.com    Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst &nbsp;&nbsp; Yahoo Finance    Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’ &nbsp;&nbsp; The Guardian",
       "content_from": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5",
       "published_at_iso": "2026-12-02T17:49:17Z",
       "published_gregorian": "2026-12-02 17:49 UTC",
@@ -3991,12 +3972,12 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWnFYTnltd2ZkU3NSLWxJdnVDeXF4ZkV5RTJHeGVmNEZSbGhtMjY1SDBEWE15bU55bkhzd3QySUJmRXRMN2tTdm1yRXlSQy10YjBfaU5NYzFSUHlaVzVKbmRTMXAwYTN2cEczUElMOVo0TjdHUWZwbmNGOXBWZXVvVVVDTWxrbHVRNkR4RDQzQXczVEFtWjVSUzhOSWtjNDczdktlMGUtVHk?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S0RfeUljTzdXZDI1M3o1STZMNEt1YkVyUlB5Mk41bFRiUG5iTGxsWk9iWTBuQ2R0Zm9Qb0JMOFlYRWk5Y2dlU0hSYmtUMGpxdy1yZmJUVlVBV1dJeFczQ0Q0aGd2QUNoOENVc01BYzllbDZGaWU5aEJNYw?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBOHdfdVRMOXFhWkpKSjBkU3FOVW5laGRUQXN4M3E0bHVlb0s2YWNKS0pHVnRpWENNenY2dS1UVzlvWnVnd2R4OWk4MmY4YXNvYlJDMGlHTEYySFVWcDRwZ2V1ekhURDl3MmhnMFU5ZmdSZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUJaZTNoUFNBZjRDMnRWM21RX1ZaYjlrWVhkWFFjLVlqcEJ6VFlMSjRoeE9xdTgySS1SU1lZY1pRenRQVWlmZnpYY2w3Zmh2czBwR0JRLUNHd2lPSjZydzNNUkJib0VTc1N3T3c2MGFMaTJJSGxHZ0hmeEEzdFR1eGtRdVlkekplWE1uenc3RTBIbzhMdXcyNzRXOEd5eDNkUUtvT24xUkN1Y0J4dF9v?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
@@ -4006,14 +3987,14 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUJaZTNoUFNBZjRDMnRWM21RX1ZaYjlrWVhkWFFjLVlqcEJ6VFlMSjRoeE9xdTgySS1SU1lZY1pRenRQVWlmZnpYY2w3Zmh2czBwR0JRLUNHd2lPSjZydzNNUkJib0VTc1N3T3c2MGFMaTJJSGxHZ0hmeEEzdFR1eGtRdVlkekplWE1uenc3RTBIbzhMdXcyNzRXOEd5eDNkUUtvT24xUkN1Y0J4dF9v?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFNDOFVpVnFtbmNJVTRGai1wUjI0ZVZ5ZjRyM29DNFVtcjh1bG0yWElOX1o3T2RtTzJvcnNDR2Y1eUdkUnFFX3VseHRONlM4b0tOWXR1cXo0VlNoMmJwMEh2UjdSUGNlWTd2TDBjT18ybHp5eE1RUkl2V0phZTFtSk4zSmgzLThBX1FxNEdn?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.068907Z",
-      "_word_count": 69,
+      "scraped_at": "2026-12-02T22:27:04.883640Z",
+      "_word_count": 78,
       "_fallback_used": false
     },
     {
@@ -4056,7 +4037,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjkxTnpUR181bDNCSG5ONGRXTnRia1hXVFBTandjTjdwSDdJS2N4VVRtenRGUEo4TWdsUldFQjkzVmE0cnpXaEdNOXJIeGRjMnVUSDN6alBReWpYd21Jb1FXellkTXJoTTJ1M3NLLWcteDJKMFBGdGdhUlkxTWZ4V043c05GOGJhWDUzY09lVnRpb19zc3FEM3Btc3lxNVprYmt2c3dXcm0zV2tKM1F6bnptT19hc05KeEsyLS10S3JibE0?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085562Z",
+      "scraped_at": "2026-12-02T22:27:04.918037Z",
       "_word_count": 85,
       "_fallback_used": false
     },
@@ -4080,7 +4061,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0NUcmVoOUlhTGlXaWxKb2hGODNXSklWSUJIdkczcHJfUzRIQmo5QlZ5QW40eV9yS1NpUW5lWEM5TXg1eHIxNGdMY09WWlBNYk83VXR3ZUFsbkU5VE1CTW5FVHFYUERlVEpJdWc0eTFoYlZZMFVBZVRUOTVaUjRXMHlTQQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.070199Z",
+      "scraped_at": "2026-12-02T22:27:04.886279Z",
       "_word_count": 23,
       "_fallback_used": false
     },
@@ -4124,7 +4105,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeGRFRzJlcktKN1ZBcXhDV1JqV25ZSjlxTUZnSzlCdjdaNnA1YzRBMzc3MHNBSnE5RXl3bTV6ZDNPenZXY3ZXeXBlWkw4MGRiT21NNHp2Y1JHV1lsT25wRnFJeG9RWEtTakJud0ZXMnJ3d1dkM0lEU3JtR1ZpX3NZd0ZZNGVaSm9hQ25sUFFGWEVHcTd1VVg2YmNrdER6NzJnVUcwNUwwWnhWa1ZkMWV3bkVhSEdnYmk2aGE2R0d5OFdKeGpyMmRDRHp3SjU?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.075384Z",
+      "scraped_at": "2026-12-02T22:27:04.896791Z",
       "_word_count": 60,
       "_fallback_used": false
     },
@@ -4133,8 +4114,8 @@
       "source": "google_news",
       "category": "Technology",
       "title": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game - Game Informer",
-      "caption": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game &nbsp;&nbsp; Game Informer Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate &nbsp;&nbsp; GamesIndustry.biz Rockstar Co-Founder Announces New Satirical Open-World Adventure Game &nbsp;&nbsp; Polygon.com 'You Will Meet Plenty of Un",
-      "content": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game &nbsp;&nbsp; Game Informer    Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate &nbsp;&nbsp; GamesIndustry.biz    Rockstar Co-Founder Announces New Satirical Open-World Adventure Game &nbsp;&nbsp; Polygon.com    'You Will Meet Plenty of Unusual and Unhinged Weirdos' — Rockstar Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for New AAA Open-World 'Satirical' Action Adventure &nbsp;&nbsp; IGN    GTA 5 And Red Dead Redemption 2 Writer D",
+      "caption": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game &nbsp;&nbsp; Game Informer Rockstar co-founder Dan Houser's new GTA-like game is 'in full-scale development' &nbsp;&nbsp; PC Gamer Dan Houser and Lazlow Reunite on an Open-World Satire &nbsp;&nbsp; Brave New Coin Rockstar Co-Founder Dan Houser Now Working On Satirical AAA TI",
+      "content": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game &nbsp;&nbsp; Game Informer    Rockstar co-founder Dan Houser's new GTA-like game is 'in full-scale development' &nbsp;&nbsp; PC Gamer    Dan Houser and Lazlow Reunite on an Open-World Satire &nbsp;&nbsp; Brave New Coin    Rockstar Co-Founder Dan Houser Now Working On Satirical AAA TItle &nbsp;&nbsp; Tech4Gamers    Smilegate to Publish Untitled Open-World Game by GTA and Red Dead Redemption Head Writer Dan Houser &nbsp;&nbsp; Netto's Game Room",
       "content_from": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFR6NFRpZjJtanJqXzNWWlhhV1g5S29aWmNFSWowRUl6NTdwR1BYakJCckNIaktFN1RmenBFS2VvWTFCbWdrTW9EbnlCZXZLUzk2d2JhYVRuZ1dVam1mdHVuajlGOEdKWXdrVk1rSE56ZFdfdVJKZUxtRndxamxnbkVOMG5HemJDU2lSYlRPdndQbVBkTnVlTndWbnI5M1lscjRsd0QtSm5QS1pDalFhb0hYQVoyamdWN0pCbElUZ04?oc=5",
       "published_at_iso": "2026-12-02T17:43:00Z",
       "published_gregorian": "2026-12-02 17:43 UTC",
@@ -4147,29 +4128,29 @@
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXlmX1RpMjk1eUtCREkxSGlhNWg0MENhWmEyZjBtdFZpaG1PYTg0Zlo2bXNiZVZKaDJfODhtY0doWWpXYTV3b05zMTZVRVZYMGdZTms4cGdTMzZRZmd3LURMUi04MDU0LS1UOWNVdmM4UDR2Z1RnSWUxWWZoUUpfVnNlYzJMcEI2VURDUmVaMlBZVHIyUWpmd3ZzT0g3c3RCQjRtOElheEF5X2JocXZIemhsYXhlalM5RU1uT3ItWmc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkRNNjdoOXJyNVJfUGJodnhDdHowV2JPUjJGRWtaazg1aU5oOVJnTG8xZm92WVJKYW84Yy0tWlFydC05Q3pVc2lIQTFETm83Yjd3dVM5YXVyV1Y0eHhuRmJGcFhmSlgzb21OOUVrT2M3LWJxYTZ1OU5XM0ZzeE5sTk0tOHdsS1F1WGl2OV9PSnNzc3lvWU5oSXl4ak5KSWx6OXRvLWV6MExUMUF6YlRfUWlwTGJDaHM?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFBYNzFxeEVQY3FsTERXazB1YndkOUhRQlpPei0wclpiVXo3cTVoWjFwN25xdC1jY0N3Y2JzZnNZdkdQMXRqVzhveTl2WnBiUnJSOUxnckhnTDlCajhQMmFfWGRVOVV0LWhQUmM1RnRUcURLZDFsZm9FREV2QkhZc1JfODlDYWo2cFFr?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc3phenl6a21RUzRlQWZxQ0dhZVdrU0UxRHYxaGtsd2szekd0aG16UlJ0aFZWRUZDR2podEFCOU1DR0VuVHYySXR5N25HbTZhS2tPLTJoUnZMUjVFdVFyMFpRR3BMZm9memF1aktuWUl6RGRaZUdNUldkSFFJTXZmZnZfNHF4MXM?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdFhjcG9vRHJSMzBhU2V3UDhvY3BHQTBsX2dEeHRUZUNWX0FOckFTQmt5ZzhNYUpsQmMwU0xCVm5fTzBLeld5N1IxVFZ4cjYwaTRrOEhBZU1pd0ZpNG1oaVcxMUNta1hCOThfNnZOVmZYVTJKUHpta19DWGgtX282ckNGUVI3THdtbjNYUVROTW1XcU9NSFdrT0pPQzBLczlSSWhjNy1xV1dWU0tnVHUxYUJzeXpDdUkxbVNYNnZzaDFfWXVVSm53NS1yWVNpdTVBWVhyUHMzQlcybjJKTXF5aVZDZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeHhzblZtSENSbXRPZUNTVHpFQ0pwVURBczVHS0xLcGJ1dWJQb3ZYYWxLTVcwRjg3b2I2UGxaa0RMWVEzY1cyeFBYSnpaWnpUTktldy1UemNLMmZ0dFFUTjdCSHRGMU83UTBSMm42dFFVMXFvZzZSalFiY3R5VDlVMmhZQUQ5Tm4way1yWXZJNWNVZkl1?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGliX1ZMY0dOMnZ5Y3MxcWpEbkFFWGxnNzF5VVg1ckJ2aTJqREhqZ1NTZHAtb05jTFRxRU5tUjRRQ0VUMVdCYk1lX25qRGhiZE9MeUpmYzlEOWVLNkVQWjFYWU54TEpaM2lxYlIxT2QxTmxhbDF0S2RVbUQ5czZhOGthR2ZwLXZ1QzFoaE42STJ6LW0tdjI0NW1JTjJzWFF3VTF6RlhwUjQ3c0NOMFVMZmRZZ3lsZDA2Uk5UYmhELVB6dEVqbXdsYzMtSmlBbjB1ODd3NWVTel8wbms?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUm9yV2lWV0hHalFsdEhUa3JVZC1sV3V5MHdPNFl2RjV0THA0Z2s0ejFqTXVjMFlGZXpiVjlqb1BVbDZJd25HTjNITWpQZU5WcGV2MEJMVy1qSm14eEhZd0hkU1U3YUEwZHZkU0I0WFBkNXRKX0lsSlh6SW0wVUZBQmhkZVQ?oc=5",
           "publisher": "news.google.com",
           "has_full_text": false
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUFR6NFRpZjJtanJqXzNWWlhhV1g5S29aWmNFSWowRUl6NTdwR1BYakJCckNIaktFN1RmenBFS2VvWTFCbWdrTW9EbnlCZXZLUzk2d2JhYVRuZ1dVam1mdHVuajlGOEdKWXdrVk1rSE56ZFdfdVJKZUxtRndxamxnbkVOMG5HemJDU2lSYlRPdndQbVBkTnVlTndWbnI5M1lscjRsd0QtSm5QS1pDalFhb0hYQVoyamdWN0pCbElUZ04?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.070738Z",
-      "_word_count": 80,
+      "scraped_at": "2026-12-02T22:27:04.887496Z",
+      "_word_count": 75,
       "_fallback_used": false
     },
     {
@@ -4212,7 +4193,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWlJPT1R5OXBaRzM2QlNXaWpLbDVwSFVaRUcxaVplcDlIVnFFYXVVel9KcTRHMEJ2WFdaZ2d3OVFXbEpGMHJmbm1zQlAtRWVYbHlYcllnV1FMdmJlalZGSzVsVkRDSU5wRy1Ya2wzdEZ5aVdTdDlzaGgxVTF2OEF1VHN6dVVxeXpPTU91OXg4dTYwc3RVOXFDRTcxTWl5RFFzd0g1X0kxVk1GRGluWWlBZUFQcUR6cXFfSVBHc19PTGVocUNCMG1FQ2lVQS0yWUVlRTFN?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.083721Z",
+      "scraped_at": "2026-12-02T22:27:04.914276Z",
       "_word_count": 66,
       "_fallback_used": false
     },
@@ -4246,7 +4227,7 @@
         }
       ],
       "primary_link": "https://www.dw.com/en/nato-no-con",
-      "scraped_at": "2026-12-02T22:23:26.063415Z",
+      "scraped_at": "2026-12-02T22:27:04.872869Z",
       "_word_count": 58,
       "_fallback_used": false
     },
@@ -4290,7 +4271,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWs1SVVlN3pNMmNVcjhEeXl6TThfa3RGc2V4UkZEaDlqcUktTjlKYUNSbWZYWGhXa3h4eVdFZy0wdUJpYUNudWY3LTVPblhEVlhPT1BGckI5UWpiSFQ2ZlR5cUlEQXBiQ2g0Y1AtRkhPZ1cyd2VCSmNWT3poTlhXbUoxbDRkNXNyZUo5c0tYWW9CaVNhdkE?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.075861Z",
+      "scraped_at": "2026-12-02T22:27:04.897778Z",
       "_word_count": 71,
       "_fallback_used": false
     },
@@ -4334,7 +4315,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUi04Mzk2ZUMxZ1RGZHRtVXJtaXV5RFNVZE9yS0kwRjRPWEpqYmR1YjN6NGsyU1F0a2RPV1RkXzNlMW50aGRqR0dWUXktakw2WHV5Rm5vT3h5WVJHdXQ2TGdhbV9DQjdDYTBiVXlsM1ZhTm1GMUtlZU9mRUhnamxCTElUZW5QM1c3b0VaekM1SXV1UER5?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.070684Z",
+      "scraped_at": "2026-12-02T22:27:04.887395Z",
       "_word_count": 74,
       "_fallback_used": false
     },
@@ -4378,7 +4359,7 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.068096Z",
+      "scraped_at": "2026-12-02T22:27:04.881973Z",
       "_word_count": 60,
       "_fallback_used": false
     },
@@ -4386,9 +4367,9 @@
       "id": "30af98f0aeebcbda",
       "source": "google_news",
       "category": "Other",
-      "title": "Lead azide detonation in Iowa shows no toxic plume, says independent research team - AP News",
-      "caption": "Lead azide detonation in Iowa shows no toxic plume, says independent research team &nbsp;&nbsp; AP News Independent Scientists Find No Lead Contamination After Iowa Army Blast &nbsp;&nbsp; The New York Times Iowa scientists back up EPA findings of little-to-no lead from Army detonation &nbsp;&nbsp; Ars Technica Lead azide detonation in Iowa left no toxic dust, says independent ",
-      "content": "Lead azide detonation in Iowa shows no toxic plume, says independent research team &nbsp;&nbsp; AP News    Independent Scientists Find No Lead Contamination After Iowa Army Blast &nbsp;&nbsp; The New York Times    Iowa scientists back up EPA findings of little-to-no lead from Army detonation &nbsp;&nbsp; Ars Technica    Lead azide detonation in Iowa left no toxic dust, says independent testing team &nbsp;&nbsp; The Guardian    Lawmakers ask Army to investigate ‘outrageous failure’ in handling of Iowa detonation &nbsp;&nbsp; NBC News",
+      "title": "Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team - AP News",
+      "caption": "Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team &nbsp;&nbsp; AP News Independent Scientists Find No Lead Contamination After Iowa Army Blast &nbsp;&nbsp; The New York Times Iowa scientists back up EPA findings of little-to-no lead from Army detonation &nbsp;&nbsp; Ars Technica Lead azide detonation in Iowa left no toxic dust, says in",
+      "content": "Lead azide detonation in Iowa shows no toxic plume, says independent University of Iowa team &nbsp;&nbsp; AP News    Independent Scientists Find No Lead Contamination After Iowa Army Blast &nbsp;&nbsp; The New York Times    Iowa scientists back up EPA findings of little-to-no lead from Army detonation &nbsp;&nbsp; Ars Technica    Lead azide detonation in Iowa left no toxic dust, says independent testing team &nbsp;&nbsp; The Guardian    Lawmakers ask Army to investigate ‘outrageous failure’ in handling of Iowa detonation &nbsp;&nbsp; NBC News",
       "content_from": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2Y3XzZYQzc1WjBvdzZqd0ktNC1NNTBTVlIyZ3VEdU5Vc21rRGZaeFNFbS1kd2dXcGt5S0otWS1BMTdPRVlCbllEbGJmNmxCejVtSU1oaTNMLXVRUktSbzZQTlpueERMYkh5RER0dVVJdDVOTjR0NUdTeDlNbEdnbllzcnExci13SHAwV3dmR0VBck5oVUVVUQ?oc=5",
       "published_at_iso": "2026-12-02T17:19:00Z",
       "published_gregorian": "2026-12-02 17:19 UTC",
@@ -4422,8 +4403,8 @@
         }
       ],
       "primary_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2Y3XzZYQzc1WjBvdzZqd0ktNC1NNTBTVlIyZ3VEdU5Vc21rRGZaeFNFbS1kd2dXcGt5S0otWS1BMTdPRVlCbllEbGJmNmxCejVtSU1oaTNMLXVRUktSbzZQTlpueERMYkh5RER0dVVJdDVOTjR0NUdTeDlNbEdnbllzcnExci13SHAwV3dmR0VBck5oVUVVUQ?oc=5",
-      "scraped_at": "2026-12-02T22:23:26.085665Z",
-      "_word_count": 77,
+      "scraped_at": "2026-12-02T22:27:04.918384Z",
+      "_word_count": 79,
       "_fallback_used": false
     }
   ]
