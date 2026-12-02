@@ -123,8 +123,6 @@ def extract_for_link(client: httpx.Client, url: str, timeout: int = 12) -> dict 
         return None
 
 
-enrich_story._debug_samples: list = []  # type: ignore
-
 def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
     """
     For a story with multiple publisher links, try each and pick best text/image.
@@ -177,8 +175,13 @@ def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
                 debug_log.append(f"  FAIL {cand['url'][:70]}")
             time.sleep(0.35)
         # stash debug for pipeline summary
-        if debug_log and len(enrich_story._debug_samples) < 8:  # type: ignore
-            enrich_story._debug_samples.append((story.get("title","")[:50], debug_log))  # type: ignore
+        try:
+            if debug_log and len(getattr(enrich_story, "_debug_samples", [])) < 8:
+                if not hasattr(enrich_story, "_debug_samples"):
+                    enrich_story._debug_samples = []  # type: ignore
+                enrich_story._debug_samples.append((story.get("title","")[:50], debug_log))  # type: ignore
+        except Exception:
+            pass
 
     if not results:
         # No extraction succeeded — keep story with what we had, but preserve rss_image
@@ -725,9 +728,10 @@ def run_pipeline(no_extract: bool = False, demo: bool = False) -> dict:
         # Enrich stats
         stats["enriched"] = sum(1 for s in enriched if s.get("_extract_results") or s.get("content_collected"))
         # Print debug samples
-        if hasattr(enrich_story, "_debug_samples") and enrich_story._debug_samples:  # type: ignore
+        samples = getattr(enrich_story, "_debug_samples", None)
+        if samples:
             print("[WirTech] extraction debug (first 8):")
-            for title, logs in enrich_story._debug_samples[:8]:  # type: ignore
+            for title, logs in samples[:8]:
                 print(f"  Story: {title}")
                 for line in logs:
                     print(f"    {line}")
