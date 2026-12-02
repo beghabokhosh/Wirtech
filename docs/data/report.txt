@@ -1,9 +1,9 @@
-WirTech scrape report — 2026-12-02T22:15:40.920874Z
+WirTech scrape report — 2026-12-02T22:23:26.543496Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 0 (0%)
 With full text: 70 (70%)
 Fallback used: 0
 By source: {'perplexity': 20, 'google_news': 80}
-By category: {'Other': 29, 'Entertainment': 14, 'Sports': 15, 'Health': 3, 'Business': 15, 'World': 10, 'Science': 5, 'Technology': 9}
+By category: {'Other': 34, 'Entertainment': 14, 'Sports': 15, 'Business': 8, 'Health': 4, 'Technology': 12, 'World': 8, 'Science': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
