@@ -100,10 +100,13 @@ def extract_for_link(client: httpx.Client, url: str, timeout: int = 12) -> dict 
         if resp.status_code in (403, 404, 410, 429):
             return None
         ctype = resp.headers.get("content-type", "")
+        # Some publishers return wrong ctype (e.g. text/plain) but valid HTML — keep
         if "text/html" not in ctype and "application/xhtml" not in ctype and len(resp.text) < 500:
-            return None
+            # allow if looks like html
+            if "<html" not in resp.text.lower() and "<article" not in resp.text.lower():
+                return None
         html = resp.text
-        if len(html) < 800:
+        if len(html) < 600:
             return None
         # quick paywall detection — don't waste extraction
         low = html.lower()
@@ -119,6 +122,8 @@ def extract_for_link(client: httpx.Client, url: str, timeout: int = 12) -> dict 
         # print(f"  extract failed {url[:80]}: {e}")
         return None
 
+
+enrich_story._debug_samples: list = []  # type: ignore
 
 def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
     """
@@ -159,14 +164,21 @@ def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
     if not candidates:
         return story
 
-    # Fetch each candidate
-    results: list[dict] = []
-    for cand in candidates:
-        res = extract_for_link(client, cand["url"])
-        if res:
-            res["publisher_hint"] = cand.get("publisher", "")
-            results.append(res)
-        time.sleep(0.35)  # per-domain politeness (simplified)
+        # Fetch each candidate with detailed debug for first 5 stories
+        results: list[dict] = []
+        debug_log = []
+        for cand in candidates:
+            res = extract_for_link(client, cand["url"])
+            if res:
+                res["publisher_hint"] = cand.get("publisher", "")
+                results.append(res)
+                debug_log.append(f"  OK {cand['url'][:70]} -> {len(res.get('content',''))} chars img={len(res.get('images',[]))}")
+            else:
+                debug_log.append(f"  FAIL {cand['url'][:70]}")
+            time.sleep(0.35)
+        # stash debug for pipeline summary
+        if debug_log and len(enrich_story._debug_samples) < 8:  # type: ignore
+            enrich_story._debug_samples.append((story.get("title","")[:50], debug_log))  # type: ignore
 
     if not results:
         # No extraction succeeded — keep story with what we had, but preserve rss_image
@@ -709,6 +721,16 @@ def run_pipeline(no_extract: bool = False, demo: bool = False) -> dict:
                 s["content_collected"] = s.get("description") or s.get("summary") or ""
                 s["images_collected"] = []
                 enriched.append(s)
+
+        # Enrich stats
+        stats["enriched"] = sum(1 for s in enriched if s.get("_extract_results") or s.get("content_collected"))
+        # Print debug samples
+        if hasattr(enrich_story, "_debug_samples") and enrich_story._debug_samples:  # type: ignore
+            print("[WirTech] extraction debug (first 8):")
+            for title, logs in enrich_story._debug_samples[:8]:  # type: ignore
+                print(f"  Story: {title}")
+                for line in logs:
+                    print(f"    {line}")
 
         # Transform to final items
         items = []

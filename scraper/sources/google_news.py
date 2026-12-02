@@ -1,11 +1,15 @@
 """
 Google News fetcher — uses stable RSS endpoints.
-Resolves CBM redirect to real publisher URL via multiple strategies.
+Resolves CBM redirect to real publisher URL via:
+  1) batchexecute RPC (current 2024+ format, data-n-a-sg/ts/id)
+  2) direct redirect / HTML interstitial
+  3) legacy base64 protobuf fallback
 """
 from __future__ import annotations
 
 import base64
 import hashlib
+import json
 import re
 import time
 import urllib.parse
@@ -22,32 +26,27 @@ _CBM_RE = re.compile(r"/rss/articles/(CBM[^?&#]+)")
 _GOOGLE_NEWS_HOST_RE = re.compile(r"news\.google\.com", re.I)
 _SLEEP_BETWEEN_RSS = 0.4
 
-# --- helpers to parse RSS images ---
+# --- RSS image helper (most GN RSS items have no image, but some do) ---
 def _extract_rss_image(item: ET.Element) -> str | None:
-    """Try to find image URL in RSS item (media:content, enclosure, etc)."""
-    # Try namespaced tags: media:content, media:thumbnail, enclosure
-    # ET handles namespaces via {uri}tag, but we can search by string
     for child in item:
         tag = child.tag.lower()
         attrib = {k.lower(): v for k, v in child.attrib.items()}
-        # media:content or media:thumbnail or enclosure
         if "content" in tag or "thumbnail" in tag or "enclosure" in tag:
             url = attrib.get("url") or attrib.get("src") or child.text
             if url and url.startswith("http"):
                 return url.strip()
-        # Also check <image> or <media:group> children
         if "image" in tag:
             url = child.text or attrib.get("url")
             if url and url.startswith("http"):
                 return url.strip()
-    # Check description for <img src>
     desc = item.findtext("description") or ""
     m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc)
     if m and m.group(1).startswith("http"):
         return m.group(1)
     return None
 
-def _decode_google_news_url(google_url: str) -> str | None:
+def _decode_google_news_url_legacy(google_url: str) -> str | None:
+    """Legacy base64 protobuf decode — works pre-2024, now rarely."""
     m = _CBM_RE.search(google_url)
     if not m:
         return None
@@ -70,48 +69,162 @@ def _decode_google_news_url(google_url: str) -> str | None:
     return None
 
 def _extract_redirect_from_html(html: str) -> str | None:
-    """Parse Google News interstitial HTML for redirect URL."""
     if not html:
         return None
-    # 1) meta refresh
     m = re.search(r'<meta[^>]+http-equiv=["\']refresh["\'][^>]*content=["\'][^"\']*url\s*=\s*([^"\']+)["\']', html, re.I)
     if m:
-        url = m.group(1).strip().strip("'\"")
-        url = url.replace("&amp;", "&")
+        url = m.group(1).strip().replace("&amp;", "&")
         if url.startswith("http") and "google.com" not in url:
             return url
-    # 2) meta refresh with nested content
     m = re.search(r'content=["\']0;\s*url=([^"\']+)["\']', html, re.I)
     if m:
-        url = m.group(1).strip()
-        url = url.replace("&amp;", "&")
+        url = m.group(1).strip().replace("&amp;", "&")
         if url.startswith("http") and "google.com" not in url:
             return url
-    # 3) data-n-a or data-url attribute
     m = re.search(r'data-n-a=["\']([^"\']+)["\']', html)
     if m and m.group(1).startswith("http"):
         return m.group(1).replace("&amp;", "&")
-    # 4) window.location or location.href = "url"
     m = re.search(r'window\.location(?:\.href)?\s*=\s*["\'](https?://[^"\']+)["\']', html)
     if m and "google.com" not in m.group(1):
         return m.group(1).replace("&amp;", "&")
-    # 5) <a href> to publisher (often the first non-google link)
+    # First non-google href often is publisher
     for href in re.findall(r'href=["\'](https?://[^"\']+)["\']', html):
         href = href.replace("&amp;", "&")
-        if "google.com" not in href and "gstatic.com" not in href:
-            # Validate it's a publisher link (has dot, not too short)
-            if "." in href and len(href) > 20 and not href.endswith(".ico"):
-                return href
-    # 6) <link rel="canonical" href="...">
+        if "google.com" not in href and "gstatic.com" not in href and "." in href and len(href) > 20 and not href.endswith(".ico"):
+            return href
     m = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)["\']', html, re.I)
     if m and "google.com" not in m.group(1):
         return m.group(1).replace("&amp;", "&")
     return None
 
-def resolve_google_news_url(client: httpx.Client, google_url: str, timeout: int = 12) -> str:
+# --- New batchexecute resolver (2024+) ---
+def _extract_batchexecute_params(html: str) -> tuple[str, str, str] | None:
+    """
+    Extract data-n-a-id, ts, sg from interstitial HTML.
+    These are near byte 590k offset, so we must have full HTML (up to 1MB).
+    Returns (id, ts, sg) or None.
+    """
+    try:
+        # The attributes are data-n-a-sg, data-n-a-ts, data-n-a-id
+        # They may appear as data-n-a-sg="..." etc
+        sg = None
+        ts = None
+        nid = None
+        m = re.search(r'data-n-a-sg=["\']([^"\']+)["\']', html)
+        if m:
+            sg = m.group(1)
+        m = re.search(r'data-n-a-ts=["\'](\d+)["\']', html)
+        if m:
+            ts = m.group(1)
+        m = re.search(r'data-n-a-id=["\']([^"\']+)["\']', html)
+        if m:
+            nid = m.group(1)
+        if sg and ts and nid:
+            return (nid, ts, sg)
+        # Fallback: try to find inside JSON-like string for garturlreq
+        # Sometimes encoded differently
+        if not sg:
+            # Try alternative encoding: sg may be inside jsdata
+            pass
+    except Exception:
+        pass
+    return None
+
+def _batchexecute_decode(client: httpx.Client, html: str, google_url: str) -> str | None:
+    """
+    Given interstitial HTML, call Google batchexecute to get real URL.
+    Batches single token (can be extended to batch 5).
+    """
+    params = _extract_batchexecute_params(html)
+    if not params:
+        return None
+    nid, ts, sg = params
+    # Extract CBM token id from URL for fallback? Use nid directly
+    # The RPC expects: garturlreq + [nested structure] + id, ts, sg
+    # Minimal inner payload that still works per dev.to guide:
+    try:
+        # Build inner as per wonderpick/dev.to
+        inner = json.dumps([
+            'garturlreq',
+            [['X','X',['X','X'],None,None,1,1,'US:en',None,1,None,None,None,None,None,0,1],'X','X',1,[1,1,1],1,1,None,0,0,None,0],
+            nid, int(ts), sg,
+        ])
+        body = 'f.req=' + urllib.parse.quote(json.dumps([[['Fbv4je', inner, None, 'generic']]]))
+        headers = {
+            "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
+            "Accept": "*/*",
+            "Origin": "https://news.google.com",
+            "Referer": google_url,
+            "X-Same-Domain": "1",
+        }
+        resp = client.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute?rpcids=Fbv4je&source-path=%2F&hl=en-US&gl=US&ceid=US%3Aen&bl=boq_dotssplashui_20241202.12_p0&soc-app=1&soc-platform=1&soc-device=1&rt=c",
+            content=body,
+            headers=headers,
+            timeout=12,
+        )
+        if resp.status_code != 200:
+            # Try alternative endpoint variant
+            resp2 = client.post(
+                "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+                content=body,
+                headers=headers,
+                timeout=12,
+            )
+            if resp2.status_code == 200:
+                resp = resp2
+            else:
+                return None
+        txt = resp.text
+        # Response is )]}'\n then JSON with url inside
+        # Look for publisher URL
+        # Extract first https://... not google.com
+        candidates = re.findall(r"https://[^\"'\\s<>]+", txt)
+        for c in candidates:
+            # Unescape
+            c = c.replace("\\u003d", "=").replace("\\u0026", "&").replace("\\/", "/").replace("\\u003c", "<").replace("\\u003e", ">")
+            # Remove trailing escaping
+            c = c.rstrip('"').rstrip("'").rstrip("\\")
+            if "google.com" not in c and "gstatic.com" not in c and "." in c and len(c) > 15:
+                # Must look like publisher URL
+                if re.match(r"https://[a-z0-9.-]+\.[a-z]{2,}/", c) or "://" in c:
+                    return c
+        # Alternative: parse JSON structure
+        try:
+            # Strip XSSI prefix
+            if txt.startswith(")]}'"):
+                txt = txt[4:].strip()
+            data = json.loads(txt)
+            # Walk to find URL
+            def walk(o):
+                if isinstance(o, str) and o.startswith("http") and "google.com" not in o:
+                    return o
+                if isinstance(o, list):
+                    for x in o:
+                        r = walk(x)
+                        if r:
+                            return r
+                elif isinstance(o, dict):
+                    for v in o.values():
+                        r = walk(v)
+                        if r:
+                            return r
+                return None
+            found = walk(data)
+            if found:
+                return found
+        except Exception:
+            pass
+    except Exception as e:
+        # Debug print but not fail
+        print(f"[google_news] batchexecute exception: {e}")
+    return None
+
+def resolve_google_news_url(client: httpx.Client, google_url: str, timeout: int = 15) -> str:
     if not _GOOGLE_NEWS_HOST_RE.search(google_url):
         return google_url
-    # 1) Try HEAD with redirect follow
+    # 1) Try HEAD redirect
     try:
         resp = client.head(google_url, follow_redirects=True, timeout=timeout)
         final = str(resp.url)
@@ -119,41 +232,48 @@ def resolve_google_news_url(client: httpx.Client, google_url: str, timeout: int 
             return final
     except Exception:
         pass
-    # 2) GET with redirect follow (real browser headers)
+    # 2) GET interstitial (need full HTML up to 1MB for data-n-a)
+    html = ""
     try:
         resp = client.get(google_url, follow_redirects=True, timeout=timeout, headers={
             "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36",
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9",
             "Referer": "https://news.google.com/",
         })
         final = str(resp.url)
         if "news.google.com" not in final and final.startswith("http"):
             return final
-        # Try to parse HTML interstitial
-        html = resp.text
-        if html and len(html) < 50000:  # avoid huge publisher pages
-            # Check if it's still a google interstitial (contains google.com)
-            if "news.google.com" in html or "accounts.google" in html or len(html) < 15000:
-                extracted = _extract_redirect_from_html(html)
-                if extracted:
-                    return extracted
-    except Exception:
-        pass
-    # 3) Manual GET without follow to check Location
+        html = resp.text or ""
+        # If response is direct publisher page (rare, no google.com in html), already resolved
+        # Try batchexecute first if we have params
+        if len(html) > 1000:
+            be = _batchexecute_decode(client, html, google_url)
+            if be:
+                return be
+            # Fallback html redirect extraction
+            extracted = _extract_redirect_from_html(html)
+            if extracted:
+                return extracted
+    except Exception as e:
+        print(f"[google_news] GET interstitial failed: {e}")
+    # 3) Manual no-redirect check
     try:
         resp = client.get(google_url, follow_redirects=False, timeout=timeout)
         loc = resp.headers.get("Location") or resp.headers.get("location")
         if loc and "news.google.com" not in loc and loc.startswith("http"):
             return loc
-        # Also check HTML even without redirect
         if resp.text:
+            be = _batchexecute_decode(client, resp.text, google_url)
+            if be:
+                return be
             extracted = _extract_redirect_from_html(resp.text)
             if extracted:
                 return extracted
     except Exception:
         pass
-    # 4) Decode protobuf
-    decoded = _decode_google_news_url(google_url)
+    # 4) Legacy decode
+    decoded = _decode_google_news_url_legacy(google_url)
     if decoded:
         return decoded
     return google_url
@@ -241,7 +361,6 @@ def fetch_google_news(client: httpx.Client | None = None) -> list[dict]:
                         title = maybe_title.strip()
                 pub_date = _parse_pubdate(pub_raw) if pub_raw else datetime.now(timezone.utc)
                 sublinks = _extract_sublinks(desc_raw)
-                # Extract RSS image if present
                 rss_image = _extract_rss_image(item)
                 stories.append(
                     {
@@ -269,23 +388,33 @@ def fetch_google_news(client: httpx.Client | None = None) -> list[dict]:
     to_resolve = stories[:max_resolve]
     cache: dict[str, str] = {}
     resolved_count = 0
+    legacy_count = 0
+    failed_count = 0
     for s in to_resolve:
         gurl = s["link_google"]
         if gurl in cache:
             s["link_resolved"] = cache[gurl]
+            if "news.google.com" not in cache[gurl]:
+                resolved_count += 1
             continue
         try:
-            resolved = resolve_google_news_url(client, gurl, timeout=12)
+            resolved = resolve_google_news_url(client, gurl, timeout=15)
             s["link_resolved"] = resolved
             cache[gurl] = resolved
             if "news.google.com" not in resolved:
                 resolved_count += 1
+                if _decode_google_news_url_legacy(gurl) == resolved:
+                    legacy_count += 1
             else:
-                print(f"[google_news] still google after resolve: {gurl[:80]} -> {resolved[:80]}")
+                failed_count += 1
+                # Log first few failures for debugging
+                if failed_count <= 3:
+                    print(f"[google_news] still google after resolve: {gurl[:90]}")
         except Exception as e:
             print(f"[google_news] resolve failed for {gurl}: {e}")
             s["link_resolved"] = gurl
             cache[gurl] = gurl
+            failed_count += 1
         resolved_subs = []
         for sub in s.get("sublinks_google", []):
             if sub in cache:
@@ -295,20 +424,20 @@ def fetch_google_news(client: httpx.Client | None = None) -> list[dict]:
                     r = resolve_google_news_url(client, sub, timeout=10)
                     cache[sub] = r
                     resolved_subs.append(r)
+                    if "news.google.com" not in r:
+                        resolved_count += 1
                 except Exception:
                     resolved_subs.append(sub)
         s["sublinks_resolved"] = resolved_subs
         if len(cache) % 10 == 0:
-            time.sleep(0.5)
+            time.sleep(0.6)
 
-    print(f"[google_news] resolved {resolved_count}/{len(to_resolve)} to publisher URLs")
+    print(f"[google_news] resolved {resolved_count}/{len(to_resolve)} to publisher URLs (legacy={legacy_count} failed={failed_count})")
 
     for s in stories[max_resolve:]:
-        decoded = _decode_google_news_url(s["link_google"])
+        decoded = _decode_google_news_url_legacy(s["link_google"])
         s["link_resolved"] = decoded or s["link_google"]
-        s["sublinks_resolved"] = [_decode_google_news_url(x) or x for x in s.get("sublinks_google", [])]
-        if s.get("rss_image") and not s.get("sublinks_resolved"):
-            s["sublinks_resolved"] = []
+        s["sublinks_resolved"] = [_decode_google_news_url_legacy(x) or x for x in s.get("sublinks_google", [])]
 
     if close_client:
         client.close()

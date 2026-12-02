@@ -327,6 +327,12 @@ def fetch_perplexity(client: httpx.Client | None = None) -> list[dict]:
             seen_title.add(key)
             uniq.append(s)
     # Log image/link stats
+    # Debug: log first item keys to understand image/source shape
+    if uniq:
+        sample = uniq[0]
+        raw_keys = list(sample.keys())
+        print(f"[perplexity] sample keys={raw_keys} image={sample.get('image')!r} links={len(sample.get('links') or [])} summary_len={len(sample.get('summary') or '')}")
+        # Also log raw REST example first story keys from API (if available)
     with_img = sum(1 for s in uniq if s.get("image"))
     with_links = sum(1 for s in uniq if len(s.get("links") or []) > 0)
     with_text = sum(1 for s in uniq if len(s.get("content_hint") or "") > 100)
