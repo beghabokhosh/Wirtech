@@ -1,0 +1,28 @@
+# WirTech — Cloudflare Worker config
+# This file is an example; adjust name/routes as needed.
+# worker.js contains full deploy instructions in its header comment.
+
+name = "wirtech"
+main = "worker.js"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Region/language — change to fetch another Google News edition
+# e.g. German: hl="de" gl="DE" ceid="DE:de"
+[vars]
+WIRTECH_HL = "en-US"
+WIRTECH_GL = "US"
+WIRTECH_CEID = "US:en"
+
+# Optional KV namespace for persistent cache (recommended)
+# Create: wrangler kv:namespace create WIRTECH_KV
+# Then uncomment and fill id:
+# [[kv_namespaces]]
+# binding = "WIRTECH_KV"
+# id = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+# Optional route (if using Cloudflare DNS):
+# route = { pattern = "wirtech.example.com/*", zone_name = "example.com" }

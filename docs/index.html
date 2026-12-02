@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WirTech — World News, Curated</title>
+  <meta name="description" content="WirTech aggregates Google News and Perplexity Discover into one fast, elegant feed — with Gregorian & Jalali dates, full-text reader and source attribution." />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2300d1ff'/><text x='16' y='21' text-anchor='middle' font-family='monospace' font-size='14' font-weight='800' fill='white'>W</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Fragment+Mono&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/main.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#" aria-label="WirTech home">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="var(--accent)"/>
+          <path d="M9 11.5 14.2 24.5 18 16.2 21.8 24.5 27 11.5 24.2 11.5 21.8 18.6 18 10.2 14.2 18.6 11.8 11.5Z" fill="white"/>
+        </svg>
+        <span class="logo-text"><b>Wir</b>Tech</span>
+        <span class="logo-tag">NEWS</span>
+      </a>
+
+      <div class="topbar-center">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20 15.5 15.5"/></svg>
+          <input id="searchInput" type="search" placeholder="Search headlines, topics, publishers…" autocomplete="off" />
+          <kbd>/</kbd>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="source-filter" role="group" aria-label="Source filter">
+          <button data-source="all" class="chip active">All</button>
+          <button data-source="google_news" class="chip"><span class="dot google"></span> Google News</button>
+          <button data-source="perplexity" class="chip"><span class="dot perplexity"></span> Perplexity</button>
+        </div>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4 19.8 19.8M1 12h2M21 12h2M4.2 19.8 5.6 18.4M18.4 5.6 19.8 4.2"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subheader meta -->
+  <div class="subheader">
+    <div class="subheader-inner">
+      <div class="meta-left">
+        <span id="generatedAt" class="meta-pill">Loading…</span>
+        <span id="statsPill" class="meta-pill muted"></span>
+      </div>
+      <div class="meta-right">
+        <span class="live-dot"></span> Live — updates every 30 min
+        <span class="sep">·</span>
+        <span id="jalaliNow"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <!-- Sidebar categories -->
+    <aside class="sidebar">
+      <div class="sidebar-title">Categories</div>
+      <nav id="categoryNav" class="cat-nav"></nav>
+      <div class="sidebar-foot">
+        <div class="foot-title">How it works</div>
+        <p>WirTech merges <b>Google News</b> (RSS per topic) + <b>Perplexity Discover</b> (REST feed) into one feed. Full text & images are fetched from original publishers, with fallback across sibling links.</p>
+        <a href="https://github.com/beghabokhosh/Wirtech" target="_blank" rel="noopener">View source →</a>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <!-- Hero -->
+      <section id="hero" class="hero"></section>
+
+      <!-- Category sections will be injected here -->
+      <div id="feed"></div>
+
+      <!-- Empty state -->
+      <div id="emptyState" class="empty hidden">
+        <div class="empty-icon">∅</div>
+        <h3>No stories match</h3>
+        <p>Try another category, source or search term.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Reader modal -->
+  <div id="reader" class="reader" aria-hidden="true">
+    <div class="reader-backdrop" data-close></div>
+    <article class="reader-panel" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <button class="reader-close icon-btn" data-close aria-label="Close reader">✕</button>
+      <div class="reader-head">
+        <div class="reader-badges">
+          <span id="readerSource" class="badge"></span>
+          <span id="readerCategory" class="badge category"></span>
+        </div>
+        <h1 id="readerTitle"></h1>
+        <div id="readerMeta" class="reader-meta"></div>
+      </div>
+      <figure id="readerFigure" class="reader-figure"></figure>
+      <div id="readerGallery" class="reader-gallery"></div>
+      <div id="readerContent" class="reader-content"></div>
+      <div id="readerLinks" class="reader-links"></div>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-text"><b>Wir</b>Tech</span> — independent news curation. All stories link to original publishers.
+      </div>
+      <div class="footer-links">
+        <span id="footerStats"></span>
+        <a href="./data/news.json" target="_blank">API: news.json</a>
+        <a href="./data/report.txt" target="_blank">Report</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/app.js" type="module"></script>
+</body>
+</html>

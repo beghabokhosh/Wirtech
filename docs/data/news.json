@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "generated_at": "2026-12-02T21:15:41.567908Z",
+    "generated_at_gregorian": "2026-12-02 21:15 UTC",
+    "generated_at_jalali": "1405/09/12 - 00:45",
+    "version": "1.0.0",
+    "brand": "WirTech",
+    "sources": [
+      "google_news",
+      "perplexity"
+    ],
+    "is_demo": true,
+    "config": {
+      "google_news": {
+        "hl": "en-US — change in scraper/config.py GOOGLE_NEWS_CONFIG",
+        "gl": "US",
+        "ceid": "US:en"
+      },
+      "jalali_tz": "Asia/Tehran"
+    },
+    "stats": {
+      "google_raw": 6,
+      "perplexity_raw": 5,
+      "enriched": 0,
+      "with_image": 10,
+      "with_text": 10,
+      "fallback_used": 0,
+      "total": 10,
+      "by_source": {
+        "google_news": 6,
+        "perplexity": 4
+      },
+      "by_category": {
+        "Technology": 2,
+        "Business": 1,
+        "Science": 1,
+        "Sports": 1,
+        "World": 1,
+        "Entertainment": 1,
+        "Health": 1,
+        "Politics": 1,
+        "Other": 1
+      }
+    },
+    "jalali_checks": [
+      {
+        "gregorian": "2026-03-21",
+        "expected": "1405/01/01",
+        "got": "1405/01/01",
+        "ok": true
+      },
+      {
+        "gregorian": "2026-12-03",
+        "expected": "1405/09/12",
+        "got": "1405/09/12",
+        "ok": true
+      },
+      {
+        "gregorian": "2024-03-20",
+        "expected": "1403/01/01",
+        "got": "1403/01/01",
+        "ok": true
+      }
+    ],
+    "elapsed_sec": 0.0
+  },
+  "categories": [
+    "World",
+    "Business",
+    "Technology",
+    "Science",
+    "Health",
+    "Sports",
+    "Entertainment",
+    "Politics",
+    "Other"
+  ],
+  "items": [
+    {
+      "id": "d3ee288a4c6d129e",
+      "source": "google_news",
+      "category": "Technology",
+      "title": "WirTech unveils new open-source AI accelerator for edge devices",
+      "caption": "The new WirTech EdgeCore chip promises 4× efficiency gains for on-device inference, targeting developers and makers.",
+      "content": "WirTech today announced EdgeCore, a fully open-source AI accelerator designed for edge computing. The chip, built on a 5-nanometer process, delivers up to 12 TOPS while consuming just 3 watts. Early benchmarks show a 4× improvement over previous generation hardware on common vision models. The company is releasing schematics, firmware and a PyTorch backend under MIT license. Developers can preorder the devkit for $79, with shipments starting in January.\n\nEdgeCore supports quantized INT8 and FP16 inference, and WirTech claims it can run Llama-3-8B at 18 tokens per second on-device. The launch was praised by researchers for its focus on openness and reproducibility.",
+      "content_from": "https://example.com/wirtech-edgecore-launch",
+      "published_at_iso": "2026-12-02T20:26:41Z",
+      "published_gregorian": "2026-12-02 20:26 UTC",
+      "published_jalali": "1405/09/11 - 23:56",
+      "images": [
+        "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80",
+        "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://example.com/wirtech-edgecore-launch",
+          "publisher": "WirTech Blog",
+          "has_full_text": true
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/03/wirtech-edgecore",
+          "publisher": "TechCrunch",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.theverge.com/2026/12/03/wirtech-ai-chip",
+          "publisher": "The Verge",
+          "has_full_text": false
+        },
+        {
+          "url": "https://www.perplexity.ai/discover/article/wirtech-edgecore",
+          "publisher": "Perplexity",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://example.com/wirtech-edgecore-launch",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 102,
+      "_fallback_used": false
+    },
+    {
+      "id": "afdd5601bf08a989",
+      "source": "google_news",
+      "category": "Business",
+      "title": "Global markets rally as inflation cools to 2.1% in November",
+      "caption": "S&P 500 gains 2.3% after softer CPI print; European indices follow.",
+      "content": "Global equity markets rallied sharply on Wednesday after U.S. inflation eased to 2.1% year-over-year in November, the lowest since early 2021. The S&P 500 rose 2.3%, while the Nasdaq added 3.1%. Bonds also rallied, with the 10-year Treasury yield falling to 3.9%.\n\nEconomists said the print increases the odds of a rate cut in January. In Europe, the Stoxx 600 gained 1.8% and the DAX hit a record high. Emerging markets outperformed, led by Taiwan and South Korea tech shares.",
+      "content_from": "https://www.reuters.com/markets-rally-inflation-2026-12-03",
+      "published_at_iso": "2026-12-02T19:17:41Z",
+      "published_gregorian": "2026-12-02 19:17 UTC",
+      "published_jalali": "1405/09/11 - 22:47",
+      "images": [
+        "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.reuters.com/markets-rally-inflation-2026-12-03",
+          "publisher": "Reuters",
+          "has_full_text": true
+        },
+        {
+          "url": "https://www.bloomberg.com/news/markets-inflation-cools",
+          "publisher": "Bloomberg",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://www.reuters.com/markets-rally-inflation-2026-12-03",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 80,
+      "_fallback_used": false
+    },
+    {
+      "id": "8ade398b28f70312",
+      "source": "perplexity",
+      "category": "Science",
+      "title": "NASA confirms water ice in permanently shadowed lunar crater",
+      "caption": "A new radar study finds up to 30% ice concentration, boosting plans for a lunar base.",
+      "content": "NASA scientists analyzing data from the Lunar Trailblazer mission have confirmed substantial water ice deposits in a permanently shadowed crater near the lunar south pole. The ice concentration reaches 30% by volume in some regions, far higher than previous estimates.\n\nThe discovery strengthens the case for in-situ resource utilization for future Artemis missions. Extracted water could provide drinking water, oxygen and rocket propellant, dramatically reducing launch costs. The team plans follow-up observations with higher-resolution radar next year.",
+      "content_from": "https://www.nasa.gov/moon-ice-discovery-2026",
+      "published_at_iso": "2026-12-02T18:27:41Z",
+      "published_gregorian": "2026-12-02 18:27 UTC",
+      "published_jalali": "1405/09/11 - 21:57",
+      "images": [
+        "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.nasa.gov/moon-ice-discovery-2026",
+          "publisher": "NASA",
+          "has_full_text": true
+        },
+        {
+          "url": "https://www.space.com/moon-water-ice-crater",
+          "publisher": "Space.com",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://www.nasa.gov/moon-ice-discovery-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 77,
+      "_fallback_used": false
+    },
+    {
+      "id": "d230a0bc5c3c6a91",
+      "source": "google_news",
+      "category": "Sports",
+      "title": "Underdog team clinches championship in overtime thriller",
+      "caption": "A last-second three-pointer seals a historic win before 18,000 fans.",
+      "content": "In one of the most dramatic finals in recent memory, the underdog Riverside Ravens defeated the defending champions 98–96 in overtime. Rookie guard Maya Chen sank a contested three-pointer with 0.8 seconds left, capping a 22-point comeback.\n\nThe Ravens, who finished seventh in the regular season, became the lowest seed ever to win the title. Chen was named MVP after averaging 28 points in the series. Celebrations continued late into the night in downtown Riverside.",
+      "content_from": "https://www.espn.com/nba/ravens-championship-overtime-2026",
+      "published_at_iso": "2026-12-02T17:56:41Z",
+      "published_gregorian": "2026-12-02 17:56 UTC",
+      "published_jalali": "1405/09/11 - 21:26",
+      "images": [
+        "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.espn.com/nba/ravens-championship-overtime-2026",
+          "publisher": "ESPN",
+          "has_full_text": true
+        }
+      ],
+      "primary_link": "https://www.espn.com/nba/ravens-championship-overtime-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 75,
+      "_fallback_used": false
+    },
+    {
+      "id": "1a808a7771d33916",
+      "source": "google_news",
+      "category": "World",
+      "title": "Historic climate accord sets 2040 net-zero target for shipping",
+      "caption": "175 nations agree to halve maritime emissions by 2035 and reach net-zero by 2040.",
+      "content": "Delegates from 175 nations have agreed on the first binding global targets for shipping emissions, committing to cut greenhouse gases from the sector by 50% by 2035 and to net-zero by 2040. The agreement, reached after two weeks of negotiations at the IMO in London, includes a carbon levy starting at $45 per ton.\n\nShipping accounts for nearly 3% of global emissions. Environmental groups called the deal a breakthrough, while industry groups warned of higher freight costs. The levy will fund green shipping corridors and port upgrades in developing nations.",
+      "content_from": "https://www.theguardian.com/environment/shipping-climate-accord-2026",
+      "published_at_iso": "2026-12-02T16:23:41Z",
+      "published_gregorian": "2026-12-02 16:23 UTC",
+      "published_jalali": "1405/09/11 - 19:53",
+      "images": [
+        "https://images.unsplash.com/photo-1494412651409-8963ce7935b4?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.theguardian.com/environment/shipping-climate-accord-2026",
+          "publisher": "The Guardian",
+          "has_full_text": true
+        },
+        {
+          "url": "https://apnews.com/shipping-emissions-deal-2026",
+          "publisher": "AP News",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://www.theguardian.com/environment/shipping-climate-accord-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 90,
+      "_fallback_used": false
+    },
+    {
+      "id": "5dee88fe5be1bebf",
+      "source": "perplexity",
+      "category": "Entertainment",
+      "title": "Studio announces practical-effects epic filmed without green screens",
+      "caption": "Director pledges 90% in-camera effects for upcoming sci-fi saga.",
+      "content": "A major studio has announced an ambitious sci-fi epic that will be shot with 90% practical effects and no green screens. The film, shooting in Iceland and New Zealand, will rely on large-scale miniatures, prosthetics and in-camera compositing.\n\nThe director said the choice was about actor performance and tangible realism. The production has built a 1:4 scale city spanning two sound stages. Release is slated for December 2027.",
+      "content_from": "https://variety.com/film/practical-effects-epic-no-greenscreen-2026",
+      "published_at_iso": "2026-12-02T15:40:41Z",
+      "published_gregorian": "2026-12-02 15:40 UTC",
+      "published_jalali": "1405/09/11 - 19:10",
+      "images": [
+        "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://variety.com/film/practical-effects-epic-no-greenscreen-2026",
+          "publisher": "Variety",
+          "has_full_text": true
+        }
+      ],
+      "primary_link": "https://variety.com/film/practical-effects-epic-no-greenscreen-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 68,
+      "_fallback_used": false
+    },
+    {
+      "id": "86cd4f5a0d7dcf79",
+      "source": "perplexity",
+      "category": "Health",
+      "title": "New CRISPR therapy restores vision in 12 patients with rare blindness",
+      "caption": "Phase 2 trial reports 92% improvement; FDA review expected next year.",
+      "content": "A CRISPR-based gene-editing therapy has restored functional vision in 12 patients with Leber congenital amaurosis, a rare inherited blindness. In the Phase 2 trial, 11 of 12 participants showed measurable improvement in light sensitivity and navigation after a single injection.\n\nThe treatment targets a mutation in the CEP290 gene. Researchers said the effect has lasted over 18 months with no serious side effects. The biotech behind the therapy plans to seek accelerated FDA approval in late 2027.",
+      "content_from": "https://www.nature.com/articles/crispr-vision-therapy-2026",
+      "published_at_iso": "2026-12-02T14:39:41Z",
+      "published_gregorian": "2026-12-02 14:39 UTC",
+      "published_jalali": "1405/09/11 - 18:09",
+      "images": [
+        "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.nature.com/articles/crispr-vision-therapy-2026",
+          "publisher": "Nature",
+          "has_full_text": true
+        },
+        {
+          "url": "https://www.statnews.com/crispr-blindness-trial-results",
+          "publisher": "STAT News",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://www.nature.com/articles/crispr-vision-therapy-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 77,
+      "_fallback_used": false
+    },
+    {
+      "id": "90742046c72fa93f",
+      "source": "google_news",
+      "category": "Politics",
+      "title": "Senate passes sweeping data-privacy bill with bipartisan support",
+      "caption": "New law sets opt-in consent and limits on algorithmic targeting.",
+      "content": "The Senate passed a comprehensive data-privacy bill late Tuesday by a 68–32 vote, establishing a national standard for consent, data minimization and curbs on targeted advertising to minors. The bill requires opt-in consent for sensitive data and gives consumers a right to delete.\n\nTech trade groups expressed mixed reactions, while privacy advocates hailed it as overdue. The House is expected to take up the measure next week. If enacted, enforcement would begin in late 2027.",
+      "content_from": "https://www.washingtonpost.com/politics/senate-privacy-bill-2026",
+      "published_at_iso": "2026-12-02T13:52:41Z",
+      "published_gregorian": "2026-12-02 13:52 UTC",
+      "published_jalali": "1405/09/11 - 17:22",
+      "images": [
+        "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.washingtonpost.com/politics/senate-privacy-bill-2026",
+          "publisher": "Washington Post",
+          "has_full_text": true
+        },
+        {
+          "url": "https://www.nytimes.com/politics/data-privacy-bill-senate",
+          "publisher": "NYT",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://www.washingtonpost.com/politics/senate-privacy-bill-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 75,
+      "_fallback_used": false
+    },
+    {
+      "id": "ef69adaaebee026b",
+      "source": "perplexity",
+      "category": "Technology",
+      "title": "Open model matches GPT-4 on reasoning at 10% of the compute",
+      "caption": "Researchers credit new training curriculum and synthetic data filtering.",
+      "content": "A new open-weights model with 27 billion parameters has matched GPT-4 on reasoning benchmarks while using a tenth of the training compute, according to a paper from researchers in Zurich and Toronto. The key innovations are a curriculum that orders problems by proof complexity and aggressive filtering of synthetic data.\n\nThe model scores 84.2% on MMLU and 72% on HumanEval. All weights and training data are being released. The team says the approach could make frontier-level reasoning accessible to academic labs.",
+      "content_from": "https://arxiv.org/abs/2612.00001",
+      "published_at_iso": "2026-12-02T12:27:41Z",
+      "published_gregorian": "2026-12-02 12:27 UTC",
+      "published_jalali": "1405/09/11 - 15:57",
+      "images": [
+        "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2612.00001",
+          "publisher": "arXiv",
+          "has_full_text": true
+        },
+        {
+          "url": "https://www.wired.com/open-model-gpt4-reasoning",
+          "publisher": "Wired",
+          "has_full_text": false
+        }
+      ],
+      "primary_link": "https://arxiv.org/abs/2612.00001",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 81,
+      "_fallback_used": false
+    },
+    {
+      "id": "27c3269ea9847a33",
+      "source": "google_news",
+      "category": "Other",
+      "title": "City opens first fully autonomous public library",
+      "caption": "Robots shelve books and AI librarians answer questions in 12 languages.",
+      "content": "The city of Aarhus has opened the world's first fully autonomous public library, where robots handle shelving and an AI assistant answers reference questions in 12 languages. Visitors check out books with facial recognition or a library card, and the building adjusts lighting and temperature based on occupancy.\n\nLibrarians have been retrained as curators and literacy coaches. Early visitors praised the 24-hour access. Critics raised privacy concerns about the biometric entry system, which the city says is opt-in only.",
+      "content_from": "https://www.bbc.com/news/autonomous-library-aarhus-2026",
+      "published_at_iso": "2026-12-02T09:51:41Z",
+      "published_gregorian": "2026-12-02 09:51 UTC",
+      "published_jalali": "1405/09/11 - 13:21",
+      "images": [
+        "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&q=80"
+      ],
+      "links": [
+        {
+          "url": "https://www.bbc.com/news/autonomous-library-aarhus-2026",
+          "publisher": "BBC",
+          "has_full_text": true
+        }
+      ],
+      "primary_link": "https://www.bbc.com/news/autonomous-library-aarhus-2026",
+      "scraped_at": "2026-12-02T21:15:41.566869Z",
+      "_word_count": 79,
+      "_fallback_used": false
+    }
+  ]
+}

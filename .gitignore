@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+.dev.vars
+worker/.wrangler/
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Scrapling / Playwright cache (large)
+playwright_cache/
+scrapling_cache/

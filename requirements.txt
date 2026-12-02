@@ -1,0 +1,10 @@
+# WirTech scraper dependencies
+# Core (lightweight, no browser needed for RSS/REST)
+httpx>=0.27.0
+beautifulsoup4>=4.12
+lxml>=5.0
+# Scrapling — used for its stealth fetchers on JS-heavy pages (optional, fallback to httpx)
+scrapling>=0.5.0
+# For article extraction polish (optional — pure python fallback exists)
+readability-lxml>=0.3.1
+python-dateutil>=2.9
