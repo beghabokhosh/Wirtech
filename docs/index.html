@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>WirTech — World News, Curated</title>
   <meta name="description" content="WirTech aggregates Google News and Perplexity Discover into one fast, elegant feed — with Gregorian & Jalali dates, full-text reader and source attribution." />
   <meta name="theme-color" content="#0a0a0f" />
@@ -28,14 +28,14 @@
         <div class="search-wrap">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20 15.5 15.5"/></svg>
           <input id="searchInput" type="search" placeholder="Search headlines, topics, publishers…" autocomplete="off" />
-          <kbd>/</kbd>
+          <kbd class="kbd-shortcut">/</kbd>
         </div>
       </div>
 
       <div class="topbar-actions">
         <div class="source-filter" role="group" aria-label="Source filter">
           <button data-source="all" class="chip active">All</button>
-          <button data-source="google_news" class="chip"><span class="dot google"></span> Google News</button>
+          <button data-source="google_news" class="chip"><span class="dot google"></span> Google</button>
           <button data-source="perplexity" class="chip"><span class="dot perplexity"></span> Perplexity</button>
         </div>
         <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">
@@ -51,7 +51,7 @@
     <div class="subheader-inner">
       <div class="meta-left">
         <span id="generatedAt" class="meta-pill">Loading…</span>
-        <span id="statsPill" class="meta-pill muted"></span>
+        <span id="statsPill" class="meta-pill muted hide-mobile"></span>
       </div>
       <div class="meta-right">
         <span class="live-dot"></span> Live — updates every 30 min
@@ -61,34 +61,39 @@
     </div>
   </div>
 
-  <div class="layout">
-    <!-- Sidebar categories -->
-    <aside class="sidebar">
-      <div class="sidebar-title">Categories</div>
-      <nav id="categoryNav" class="cat-nav"></nav>
-      <div class="sidebar-foot">
-        <div class="foot-title">How it works</div>
-        <p>WirTech merges <b>Google News</b> (RSS per topic) + <b>Perplexity Discover</b> (REST feed) into one feed. Full text & images are fetched from original publishers, with fallback across sibling links.</p>
-        <a href="https://github.com/beghabokhosh/Wirtech" target="_blank" rel="noopener">View source →</a>
+  <!-- Horizontal category bar (responsive) -->
+  <nav class="category-bar" aria-label="Categories">
+    <div class="category-bar-inner">
+      <div class="category-bar-label">Browse:</div>
+      <div id="categoryNav" class="cat-nav-horizontal" role="tablist"></div>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <!-- Hero -->
+    <section id="hero" class="hero"></section>
+
+    <!-- Feed -->
+    <div id="feed"></div>
+
+    <!-- Empty state -->
+    <div id="emptyState" class="empty hidden">
+      <div class="empty-icon">∅</div>
+      <h3>No stories match</h3>
+      <p>Try another category, source or search term.</p>
+    </div>
+
+    <!-- Info footer inside main (replaces old sidebar) -->
+    <aside class="info-bar">
+      <div class="info-bar-inner">
+        <div>
+          <div class="foot-title">How WirTech works</div>
+          <p>WirTech merges <b>Google News</b> (RSS per topic) + <b>Perplexity Discover</b> (REST feed) into one feed. Full text & images are fetched from original publishers with fallback across sibling links — for <b>both sources you get the complete article text</b> in the reader.</p>
+        </div>
+        <a class="info-link" href="https://github.com/beghabokhosh/Wirtech" target="_blank" rel="noopener">View source on GitHub →</a>
       </div>
     </aside>
-
-    <!-- Main content -->
-    <main class="main">
-      <!-- Hero -->
-      <section id="hero" class="hero"></section>
-
-      <!-- Category sections will be injected here -->
-      <div id="feed"></div>
-
-      <!-- Empty state -->
-      <div id="emptyState" class="empty hidden">
-        <div class="empty-icon">∅</div>
-        <h3>No stories match</h3>
-        <p>Try another category, source or search term.</p>
-      </div>
-    </main>
-  </div>
+  </main>
 
   <!-- Reader modal -->
   <div id="reader" class="reader" aria-hidden="true">

@@ -1,4 +1,4 @@
-/* WirTech frontend — vanilla JS, no framework */
+/* WirTech frontend — vanilla JS, no framework — fully responsive + full-text for both sources */
 const DATA_URL = "./data/news.json";
 
 const $ = (s, r=document) => r.querySelector(s);
@@ -27,11 +27,10 @@ function initTheme(){
   });
 }
 
-/* Jalali now (client-side, mirrors Python logic for display) */
+/* Jalali now */
 function jalaliNowText(){
   try{
     const now = new Date();
-    // Use Intl with Persian calendar if available
     const fmt = new Intl.DateTimeFormat("en-GB-u-ca-persian", {day:"2-digit", month:"2-digit", year:"numeric", timeZone:"Asia/Tehran"});
     const parts = fmt.formatToParts(now);
     const y = parts.find(p=>p.type==="year")?.value;
@@ -39,9 +38,7 @@ function jalaliNowText(){
     const d = parts.find(p=>p.type==="day")?.value;
     const t = new Intl.DateTimeFormat("en-GB", {hour:"2-digit", minute:"2-digit", timeZone:"Asia/Tehran", hour12:false}).format(now);
     return `${y}/${m}/${d} — ${t} Tehran`;
-  }catch{
-    return "";
-  }
+  }catch{ return ""; }
 }
 
 /* Time buckets */
@@ -55,13 +52,11 @@ function bucketFor(iso){
 }
 const BUCKET_ORDER = ["Last hour","Today","Yesterday","Earlier"];
 
-/* Render helpers */
 function sourceBadge(source){
   if (source === "google_news") return `<span class="badge google">● Google News</span>`;
   if (source === "perplexity") return `<span class="badge perplexity">◆ Perplexity</span>`;
   return `<span class="badge">${source}</span>`;
 }
-
 function escapeHtml(s){
   return (s||"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 }
@@ -69,13 +64,15 @@ function escapeHtml(s){
 function cardHTML(item){
   const img = item.images && item.images[0];
   const imgHTML = img
-    ? `<img loading="lazy" src="${escapeHtml(img)}" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'" />
-       <div class="img-fallback" style="display:none">WirTech</div>`
+    ? `<img loading="lazy" src="${escapeHtml(img)}" alt="" onerror="this.style.display='none'" />`
     : `<div class="img-fallback">WirTech</div>`;
-
   const linksCount = item.links ? item.links.length : 0;
   const publisher = item.links?.[0]?.publisher || item.source;
-
+  // Full-text preview — show first 180 chars of content for BOTH sources in card
+  const excerpt = item.content ? item.content.slice(0, 220).replace(/\n/g, " ").trim() + (item.content.length>220 ? "…" : "") : "";
+  const excerptHTML = excerpt
+    ? `<div class="card-excerpt"><div class="card-excerpt-label">Full text preview — click Reader for complete</div>${escapeHtml(excerpt)}</div>`
+    : "";
   return `
     <article class="card" data-id="${escapeHtml(item.id)}">
       <div class="card-media">
@@ -88,12 +85,13 @@ function cardHTML(item){
       <div class="card-body">
         <h3 class="card-title">${escapeHtml(item.title)}</h3>
         <p class="card-caption">${escapeHtml(item.caption || "")}</p>
+        ${excerptHTML}
         <div class="card-meta">
           <div>🕒 ${escapeHtml(item.published_gregorian || "")} · <span dir="rtl" lang="fa">${escapeHtml(item.published_jalali || "")}</span></div>
           <div class="card-links">${escapeHtml(publisher)} · ${linksCount} source${linksCount!==1?"s":""} · ${item._word_count||""} words</div>
           <div class="card-actions">
-            <button class="btn-small primary" data-read>Read full text</button>
-            <a class="btn-small" href="${escapeHtml(item.primary_link)}" target="_blank" rel="noopener" style="text-align:center; text-decoration:none">Open original ↗</a>
+            <button class="btn-small primary" data-read>📖 Full report</button>
+            <a class="btn-small" href="${escapeHtml(item.primary_link)}" target="_blank" rel="noopener">Open original ↗</a>
           </div>
         </div>
       </div>
@@ -106,7 +104,6 @@ function renderCategories(){
   const counts = {};
   for (const it of state.items){
     counts[it.category] = (counts[it.category]||0)+1;
-    // also count _also_in
     for (const extra of (it._also_in||[])){
       counts[extra] = (counts[extra]||0)+1;
     }
@@ -116,13 +113,16 @@ function renderCategories(){
   nav.innerHTML = cats.map(cat=>{
     const c = cat==="All" ? allCount : (counts[cat]||0);
     const active = state.activeCategory===cat ? " active" : "";
-    return `<button class="cat-btn${active}" data-cat="${escapeHtml(cat)}"><span>${escapeHtml(cat)}</span><span class="count">${c}</span></button>`;
+    const aria = state.activeCategory===cat ? ` aria-selected="true"` : "";
+    return `<button class="cat-btn${active}" data-cat="${escapeHtml(cat)}" role="tab"${aria}><span>${escapeHtml(cat)}</span><span class="count">${c}</span></button>`;
   }).join("");
 
   nav.querySelectorAll(".cat-btn").forEach(btn=>{
     btn.addEventListener("click", ()=>{
       state.activeCategory = btn.dataset.cat;
       render();
+      // scroll into view on mobile
+      btn.scrollIntoView({behavior:"smooth", inline:"center", block:"nearest"});
     });
   });
 }
@@ -140,6 +140,7 @@ function applyFilters(){
     out = out.filter(it =>
       it.title.toLowerCase().includes(q) ||
       (it.caption||"").toLowerCase().includes(q) ||
+      (it.content||"").toLowerCase().includes(q) ||
       (it.category||"").toLowerCase().includes(q) ||
       (it.links||[]).some(l => (l.publisher||"").toLowerCase().includes(q))
     );
@@ -172,7 +173,7 @@ function renderHero(){
         <span dir="rtl">${escapeHtml(top.published_jalali||"")}</span>
         <span>· ${escapeHtml(top.links?.[0]?.publisher||"")}</span>
       </div>
-      <button class="hero-cta" data-id="${escapeHtml(top.id)}">Read story →</button>
+      <button class="hero-cta" data-id="${escapeHtml(top.id)}">📖 Read full report →</button>
     </div>
   `;
   hero.querySelector(".hero-cta").addEventListener("click", ()=> openReader(top.id));
@@ -190,23 +191,19 @@ function renderFeed(){
   }
   empty.classList.add("hidden");
 
-  // group by bucket, but also by category if All else single category sections
   if (state.activeCategory === "All"){
-    // Group by category sections
     const byCat = {};
     for (const it of state.filtered){
       const c = it.category;
       if (!byCat[c]) byCat[c]=[];
       byCat[c].push(it);
     }
-    // order by shared categories list
     const order = state.data.categories;
     const catsOrdered = Object.keys(byCat).sort((a,b)=> order.indexOf(a)-order.indexOf(b));
 
     let html="";
     for (const cat of catsOrdered){
       const items = byCat[cat];
-      // inside each category, group by time bucket
       const byBucket = {};
       for (const it of items){
         const b = bucketFor(it.published_at_iso);
@@ -223,7 +220,6 @@ function renderFeed(){
     }
     feed.innerHTML = html;
   } else {
-    // Single category view: just buckets
     const byBucket={};
     for (const it of state.filtered){
       const b=bucketFor(it.published_at_iso);
@@ -240,7 +236,6 @@ function renderFeed(){
     feed.innerHTML = html;
   }
 
-  // bind card clicks
   feed.querySelectorAll(".card").forEach(card=>{
     const id=card.dataset.id;
     card.addEventListener("click", (e)=>{
@@ -259,11 +254,11 @@ function render(){
   renderFeed();
 }
 
-/* Reader */
+/* Reader — full report for BOTH sources */
 function openReader(id){
   const item = state.items.find(x=>x.id===id) || state.filtered.find(x=>x.id===id);
   if(!item) return;
-  $("#readerSource").innerHTML = item.source==="google_news" ? "● Google News" : item.source==="perplexity" ? "◆ Perplexity" : escapeHtml(item.source);
+  $("#readerSource").innerHTML = item.source==="google_news" ? "● Google News — Full report" : item.source==="perplexity" ? "◆ Perplexity — Full report" : escapeHtml(item.source);
   $("#readerSource").className = "badge " + (item.source==="google_news" ? "google" : item.source==="perplexity" ? "perplexity" : "");
   $("#readerCategory").textContent = item.category;
   $("#readerTitle").textContent = item.title;
@@ -271,7 +266,7 @@ function openReader(id){
     <span>${escapeHtml(item.published_gregorian||"")}</span>
     <span dir="rtl">${escapeHtml(item.published_jalali||"")}</span>
     <span>· ${item._word_count||""} words</span>
-    ${item.content_from ? `<span>· via <a href="${escapeHtml(item.content_from)}" target="_blank" rel="noopener">source</a></span>` : ""}
+    ${item.content_from ? `<span>· full text via <a href="${escapeHtml(item.content_from)}" target="_blank" rel="noopener">original publisher</a></span>` : ""}
     ${item._also_in ? `<span>· also in ${(item._also_in||[]).join(", ")}</span>` : ""}
   `;
   const fig = $("#readerFigure");
@@ -288,18 +283,23 @@ function openReader(id){
   } else {
     gal.style.display="none";
   }
-  $("#readerContent").textContent = item.content || item.caption || "No full text available. Open original sources below.";
+  // Full report content — for BOTH google_news & perplexity we have complete text
+  const fullText = item.content || item.caption || "No full text available. Open original sources below.";
+  $("#readerContent").innerHTML = `
+    <div class="reader-content-full-label"><span></span> Full report — complete article text</div>
+    ${escapeHtml(fullText).replaceAll("\n", "<br>")}
+  `;
   const links = $("#readerLinks");
   const linksHTML = (item.links||[]).map(l=>`
     <a class="source-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener">
-      <span><b>${escapeHtml(l.publisher|| new URL(l.url).hostname)}</b><br><small>${escapeHtml(l.url.slice(0,80))}</small></span>
+      <span><b>${escapeHtml(l.publisher|| new URL(l.url).hostname)}</b><br><small>${escapeHtml(l.url.slice(0,90))}</small></span>
       <span style="display:flex; gap:6px; align-items:center">
         ${l.has_full_text ? `<span class="has-text">Full text</span>` : ""}
         <span>↗</span>
       </span>
     </a>
   `).join("");
-  links.innerHTML = `<h3>Sources & attribution — ${item.links?.length||0} link${(item.links?.length||0)!==1?"s":""}</h3>${linksHTML}<p style="font-size:12px; color:var(--muted); margin:8px 0 0">WirTech shows source attribution + link to the original for every story. If a publisher blocks extraction, we fall back to sibling links in the same cluster.</p>`;
+  links.innerHTML = `<h3>Sources & attribution — ${item.links?.length||0} link${(item.links?.length||0)!==1?"s":""}</h3>${linksHTML}<p style="font-size:12px; color:var(--muted); margin:8px 0 0">WirTech shows <b>full report text</b> for both Google News and Perplexity stories. If a publisher blocks extraction, we fall back to sibling links in the same cluster. All sources are attributed with direct links.</p>`;
 
   $("#reader").classList.add("open");
   $("#reader").setAttribute("aria-hidden","false");
@@ -317,14 +317,10 @@ function initReader(){
   $$("[data-close]").forEach(el=> el.addEventListener("click", closeReader));
   document.addEventListener("keydown", e=>{ if(e.key==="Escape") closeReader(); });
   window.addEventListener("popstate", closeReader);
-  $("#reader").addEventListener("click", e=>{
-    if(e.target.id==="reader") closeReader();
-  });
+  $("#reader").addEventListener("click", e=>{ if(e.target.id==="reader") closeReader(); });
 }
 
-/* Search & filters */
 function initFilters(){
-  // source chips
   $$(".chip").forEach(chip=>{
     chip.addEventListener("click", ()=>{
       $$(".chip").forEach(c=>c.classList.remove("active"));
@@ -333,7 +329,6 @@ function initFilters(){
       render();
     });
   });
-  // search
   const input=$("#searchInput");
   let t;
   input.addEventListener("input", ()=>{
@@ -347,7 +342,6 @@ function initFilters(){
   });
 }
 
-/* Load data */
 async function load(){
   try{
     const res = await fetch(DATA_URL, {cache:"no-store"});
@@ -355,15 +349,12 @@ async function load(){
     const data = await res.json();
     state.data = data;
     state.items = data.items || [];
-    // sort already sorted, but ensure
     state.items.sort((a,b)=> new Date(b.published_at_iso) - new Date(a.published_at_iso));
   }catch(e){
     console.error("Failed to load news.json", e);
     $("#feed").innerHTML = `<div class="empty"><h3>Could not load news data</h3><p>${escapeHtml(e.message)} — try refreshing or check <a href="./data/news.json">news.json</a></p></div>`;
     return;
   }
-
-  // meta pills
   if(state.data.meta){
     const m=state.data.meta;
     const total=m.stats?.total ?? state.items.length;
@@ -374,7 +365,6 @@ async function load(){
   }
   $("#jalaliNow").textContent = jalaliNowText();
   setInterval(()=>{ $("#jalaliNow").textContent = jalaliNowText(); }, 60000);
-
   render();
 }
 
