@@ -727,14 +727,29 @@ def run_pipeline(no_extract: bool = False, demo: bool = False) -> dict:
 
         # Enrich stats
         stats["enriched"] = sum(1 for s in enriched if s.get("_extract_results") or s.get("content_collected"))
-        # Print debug samples
+        # Print debug samples (also persist to report for GH logs EOF issue)
         samples = getattr(enrich_story, "_debug_samples", None)
+        debug_txt = ""
         if samples:
             print("[WirTech] extraction debug (first 8):")
             for title, logs in samples[:8]:
                 print(f"  Story: {title}")
+                debug_txt += f"Story: {title}\n"
                 for line in logs:
                     print(f"    {line}")
+                    debug_txt += f"  {line}\n"
+            debug_txt += "\n"
+        # Also collect image debug: check why images 0
+        if enriched:
+            img_dbg = []
+            for s in enriched[:3]:
+                img_dbg.append(f"  {s.get('title','')[:50]} images_collected={s.get('images_collected')} content_len={len(s.get('content_collected',''))} best={bool(s.get('_best_extract'))} results={len(s.get('_extract_results',[]))}")
+            print("[WirTech] image debug:")
+            for l in img_dbg:
+                print(l)
+                debug_txt += l + "\n"
+        # save for report
+        stats["_debug"] = debug_txt[:4000]
 
         # Transform to final items
         items = []
@@ -835,6 +850,9 @@ def main():
         f.write(f"By source: {doc['meta']['stats']['by_source']}\n")
         f.write(f"By category: {doc['meta']['stats']['by_category']}\n")
         f.write(f"Jalali: {doc['meta']['jalali_checks']}\n")
+        f.write(f"Elapsed: {doc['meta']['elapsed_sec']}s\n")
+        if doc["meta"]["stats"].get("_debug"):
+            f.write(f"\n--- Debug ---\n{doc['meta']['stats']['_debug']}\n")
     print(f"[WirTech] Report written to {report_path}")
 
 
