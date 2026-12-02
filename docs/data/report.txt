@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-02T22:33:44.011348Z
+WirTech scrape report — 2026-12-02T22:39:47.438514Z
 Brand: WirTech | is_demo=False
 Total items: 100
-With image: 2 (2%)
-With full text: 63 (63%)
+With image: 100 (100%)
+With full text: 76 (76%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 8, 'World': 14, 'Other': 31, 'Technology': 11, 'Entertainment': 15, 'Sports': 13, 'Health': 2, 'Science': 6}
+By category: {'World': 16, 'Other': 31, 'Technology': 11, 'Entertainment': 14, 'Sports': 14, 'Health': 2, 'Business': 6, 'Science': 6}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 305.41s
+Elapsed: 245.99s
 
 --- Debug ---
 Story: Rubio warns of a growing risk of Ukraine war sprea
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
-Story: NATO: 'No consensus' on shooting down Russian miss
-    FAIL https://www.dw.com/en/nato-no-con
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: German embassy in Kyiv damaged as eight killed in 
+Story: Germany embassy damaged as Russia pounds Ukraine, 
+    FAIL https://www.reuter
     FAIL https://www.bbc.com/new
-    FAIL https://www.theguardian.com/world/2026/dec/02/germany-reject
+Story: BBC
+    FAIL https://www.bbc.com/new
+    OK https://www.iranintl.com/en/202612026150 -> 250 chars img=2
 Story: 14 runners arrested after sponsor posts video near
     FAIL https://www.cleveland.com/new
     FAIL https://www.bbc.com/new
-Story: Lebanon’s Push to Disarm Hezbollah Spills Into Bei
-    FAIL https://www.nytime
-    FAIL https://www.reuter
-Story: 41 elephants found dead in Botswana, apparently fr
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.france24.com/en/live-new
+Story: A bigger Parliament, redrawn districts: What Modi'
+    FAIL https://www.npr.org/2026/12/02/g-
+    OK https://www.aljazeera.com/opinion -> 841 chars img=1
 Story: Two Elderly Israeli Rabbis May Decide if Netanyahu
     FAIL https://www.nytime
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: 41 elephants found dead in Botswana, apparently fr
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.france24.com/en/live-new
 Story: ‘Look How Smug He Is’: Relatives of Slain Filipino
     FAIL https://www.nytime
     FAIL https://www.icc-cpi.int/new
 
   Rubio warns of a growing risk of Ukraine war sprea images_collected=[] content_len=268 best=True results=1
-  NATO: 'No consensus' on shooting down Russian miss images_collected=[] content_len=268 best=True results=1
-  German embassy in Kyiv damaged as eight killed in  images_collected=None content_len=505 best=False results=0
+  Germany embassy damaged as Russia pounds Ukraine,  images_collected=None content_len=503 best=False results=0
+  BBC images_collected=['https://i.iranintl.com/images/rdk9umy0/production/d3c9036f3704df3618fe9e48ec4b695d6f1864dd-4433x3074.jpg?rect=0,405,3987,2093&w=1200&h=630&q=66&fit=max&auto=format', 'https://i.iranintl.com/images/rdk9umy0/production/d3c9036f3704df3618fe9e48ec4b695d6f1864dd-4433x3074.jpg?rect=0,405,3987,2093&w=1200&h=630&q=90&fit=max&auto=format'] content_len=250 best=True results=1
 
