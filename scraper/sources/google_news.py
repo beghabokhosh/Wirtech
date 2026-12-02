@@ -142,6 +142,8 @@ def _batchexecute_decode(client: httpx.Client, html: str, google_url: str) -> st
     # Extract CBM token id from URL for fallback? Use nid directly
     # The RPC expects: garturlreq + [nested structure] + id, ts, sg
     # Minimal inner payload that still works per dev.to guide:
+    # Filter out image-proxy URLs that are not publisher articles
+    _IMAGE_PROXY_RE = re.compile(r"googleusercontent|gstatic|ggpht", re.I)
     try:
         # Build inner as per wonderpick/dev.to
         inner = json.dumps([
@@ -186,8 +188,10 @@ def _batchexecute_decode(client: httpx.Client, html: str, google_url: str) -> st
             c = c.replace("\\u003d", "=").replace("\\u0026", "&").replace("\\/", "/").replace("\\u003c", "<").replace("\\u003e", ">")
             # Remove trailing escaping
             c = c.rstrip('"').rstrip("'").rstrip("\\")
-            if "google.com" not in c and "gstatic.com" not in c and "." in c and len(c) > 15:
-                # Must look like publisher URL
+            if "google.com" not in c and "gstatic.com" not in c and "googleusercontent" not in c and "." in c and len(c) > 15:
+                # Filter image-proxy URLs (lh3.googleusercontent) — not articles
+                if "googleusercontent" in c or "/images/" in c and c.endswith((".jpg",".png",".webp")):
+                    continue
                 if re.match(r"https://[a-z0-9.-]+\.[a-z]{2,}/", c) or "://" in c:
                     return c
         # Alternative: parse JSON structure

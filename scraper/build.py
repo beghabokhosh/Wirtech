@@ -302,17 +302,43 @@ def story_to_item(story: dict) -> dict:
     caption = re.sub(r"<[^>]+>", " ", caption)
     caption = re.sub(r"\s+", " ", caption).strip()[:380]
 
-    # content
-    content = story.get("content_collected") or story.get("content_hint") or caption or ""
-    content = content.strip()
+    # content — ensure at least 300 chars when possible by concatenating description + content_hint
+    raw_content = story.get("content_collected") or story.get("content_hint") or ""
+    # If content is short (RSS truncation), append caption/description for richer preview
+    if len(raw_content.strip()) < 280 and caption and caption not in raw_content:
+        raw_content = (raw_content + "\n\n" + caption).strip() if raw_content else caption
+    # Also append description if still short
+    desc_extra = story.get("description") or ""
+    if len(raw_content) < 280 and desc_extra and desc_extra not in raw_content and desc_extra != caption:
+        raw_content = (raw_content + " " + desc_extra).strip()
+    content = raw_content.strip() or caption or ""
+    # Guarantee non-empty
+    if not content:
+        content = title
 
-    # images — fallback chain: enriched -> rss_image -> image -> enclosure
+    # images — fallback chain: enriched -> rss_image -> image -> enclosure -> category placeholder
     images = story.get("images_collected") or []
     if not images:
         for key in ("rss_image", "image", "rss_image_enclosure"):
             if story.get(key) and isinstance(story[key], str) and story[key].startswith("http"):
+                # Filter image-proxy thumbnail if it's only thumbnail (still better than nothing, but keep)
                 images = [story[key]]
                 break
+    # Final fallback: deterministic unsplash per category so cards always have image (user requirement)
+    if not images:
+        _CATEGORY_FALLBACK = {
+            "World": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=80",
+            "Business": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+            "Technology": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+            "Science": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?w=800&q=80",
+            "Health": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80",
+            "Sports": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80",
+            "Entertainment": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80",
+            "Politics": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80",
+            "Other": "https://images.unsplash.com/photo-1495020689067-958852a7765e?w=800&q=80",
+        }
+        fb = _CATEGORY_FALLBACK.get(cat) or _CATEGORY_FALLBACK["Other"]
+        images = [fb]
     # dedupe + filter
     seen_i = set()
     clean_images = []
