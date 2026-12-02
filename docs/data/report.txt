@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-02T22:45:10.425882Z
+WirTech scrape report — 2026-12-02T23:26:54.599345Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 95 (95%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 8, 'World': 15, 'Other': 30, 'Technology': 12, 'Entertainment': 13, 'Sports': 14, 'Health': 2, 'Science': 6}
+By category: {'World': 16, 'Other': 30, 'Technology': 10, 'Business': 8, 'Entertainment': 15, 'Sports': 15, 'Science': 6}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 256.29s
+Elapsed: 322.91s
 
 --- Debug ---
 Story: German embassy in Kyiv damaged as 25 killed in Rus
     FAIL https://www.bbc.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.aljazeera.com/new
 Story: Rubio warns of a growing risk of Ukraine war sprea
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOU
     FAIL https://www.reuter
-Story: A bigger Parliament, redrawn districts: What Modi'
-    FAIL https://www.npr.org/2026/12/02/g-
-    OK https://www.aljazeera.com/opinion -> 841 chars img=1
-Story: Iran International
-    OK https://www.iranintl.com/en/202612026150 -> 250 chars img=2
-    FAIL https://www.bbc.com/new
-Story: 14 runners arrested after sponsor posts video near
-    FAIL https://www.cleveland.com/new
-    FAIL https://www.bbc.com/new
-Story: Pedro Sánchez faces investigation over ‘plot’ to f
-    FAIL https://www.thetime
-    FAIL https://www.nytime
-Story: 41 elephants found dead in Botswana, apparently fr
+Story: 'Every effort' was made to prevent casualties from
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.france24.com/en/live-new
+Story: Chile fines French runners over damage to ancient 
+    FAIL https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSG04RFltcjEtWXZ3V
+    FAIL https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tRTZ6U1RQZU1WM3dDW
+Story: NATO: 'No consensus' on shooting down Russian miss
+    FAIL https://www.dw.com/en/nato-no-con
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Two Elderly Israeli Rabbis May Decide if Netanyahu
     FAIL https://www.nytime
     FAIL https://www.time
+Story: A bigger Parliament, redrawn districts: What Modi'
+    FAIL https://www.npr.org/2026/12/02/g-
+    OK https://www.aljazeera.com/opinion -> 841 chars img=1
+Story: Zelenskiy, visiting troops, says Ukraine halted Ru
+    FAIL https://www.reuter
+    FAIL https://united24media.com/war-in-ukraine/ukraine-goe
 
-  German embassy in Kyiv damaged as 25 killed in Rus images_collected=[] content_len=268 best=True results=1
-  Rubio warns of a growing risk of Ukraine war sprea images_collected=[] content_len=268 best=True results=1
-  A bigger Parliament, redrawn districts: What Modi' images_collected=['https://www.aljazeera.com/wp-content/uploads/2026/07/getty_6a547fcfad-1783922639.jpg?resize=770%2C513&quality=80'] content_len=841 best=True results=1
+  German embassy in Kyiv damaged as 25 killed in Rus images_collected=None content_len=510 best=False results=0
+  Rubio warns of a growing risk of Ukraine war sprea images_collected=None content_len=521 best=False results=0
+  'Every effort' was made to prevent casualties from images_collected=[] content_len=268 best=True results=1
 
