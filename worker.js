@@ -270,19 +270,47 @@ function decodeGoogleNewsUrl(googleUrl){
   }
   return null;
 }
+function extractRedirectFromHtml(html){
+  if(!html) return null;
+  let m = html.match(/<meta[^>]+http-equiv=["']refresh["'][^>]*content=["'][^"']*url\s*=\s*([^"']+)["']/i);
+  if(m){ let u=m[1].replace(/&amp;/g,"&").trim(); if(u.startsWith("http") && !u.includes("google.com")) return u; }
+  m = html.match(/content=["']0;\s*url=([^"']+)["']/i);
+  if(m){ let u=m[1].replace(/&amp;/g,"&").trim(); if(u.startsWith("http") && !u.includes("google.com")) return u; }
+  m = html.match(/data-n-a=["']([^"']+)["']/);
+  if(m && m[1].startsWith("http")) return m[1].replace(/&amp;/g,"&");
+  m = html.match(/window\.location(?:\.href)?\s*=\s*["'](https?:\/\/[^"']+)["']/);
+  if(m && !m[1].includes("google.com")) return m[1].replace(/&amp;/g,"&");
+  for(const href of [...html.matchAll(/href=["'](https?:\/\/[^"']+)["']/g)].map(x=>x[1].replace(/&amp;/g,"&"))){
+    if(!href.includes("google.com") && !href.includes("gstatic.com") && href.length>20 && href.includes(".")) return href;
+  }
+  m = html.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i);
+  if(m && !m[1].includes("google.com")) return m[1].replace(/&amp;/g,"&");
+  return null;
+}
 async function resolveGoogleNewsUrl(googleUrl){
   if(!googleUrl.includes("news.google.com")) return googleUrl;
-  // Try fetch redirect (HEAD-like via fetch with manual redirect)
   try{
     const res=await fetchWithRetry(googleUrl, {redirect:"manual", accept:"*/*", headers:{Accept:"*/*"}}, 0);
     const loc=res.headers.get("location")||res.headers.get("Location");
-    if(loc && !loc.includes("news.google.com")) return loc;
-    // If we followed, check url
+    if(loc && !loc.includes("news.google.com") && loc.startsWith("http")) return loc;
     if(res.url && !res.url.includes("news.google.com") && res.url!==googleUrl) return res.url;
   }catch{}
   try{
-    const res=await fetchWithRetry(googleUrl, {redirect:"follow", accept:"text/html"}, 0);
-    if(res.url && !res.url.includes("news.google.com")) return res.url;
+    const res=await fetchWithRetry(googleUrl, {redirect:"follow", accept:"text/html", headers:{Accept:"text/html","Referer":"https://news.google.com/"}}, 0);
+    if(res.url && !res.url.includes("news.google.com") && res.url.startsWith("http")) return res.url;
+    const html=await res.text();
+    if(html && html.length<50000){
+      const extracted=extractRedirectFromHtml(html);
+      if(extracted) return extracted;
+    }
+  }catch{}
+  try{
+    const res=await fetchWithRetry(googleUrl, {redirect:"manual", accept:"text/html"}, 0);
+    const html=await res.text();
+    if(html){
+      const extracted=extractRedirectFromHtml(html);
+      if(extracted) return extracted;
+    }
   }catch{}
   const decoded=decodeGoogleNewsUrl(googleUrl);
   return decoded||googleUrl;
@@ -333,6 +361,14 @@ function parseRssXml(xml, categoryLabel){
     const pubDate=parsePubDate(pubRaw);
     const sublinks=extractSublinks(descRaw);
     const caption=descRaw.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim().slice(0,500);
+    // Try to extract RSS image (media:content, enclosure, img in description)
+    let rssImage=null;
+    let mImg=block.match(/url=["'](https?:\/\/[^"']+\.(?:jpg|jpeg|png|webp|avif)[^"']*)["']/i);
+    if(mImg) rssImage=mImg[1];
+    else {
+      const imgM=descRaw.match(/<img[^>]+src=["']([^"']+)["']/i);
+      if(imgM && imgM[1].startsWith("http")) rssImage=imgM[1];
+    }
     items.push({
       title, titleRaw,
       linkGoogle: linkRaw,
@@ -343,6 +379,7 @@ function parseRssXml(xml, categoryLabel){
       categoryNormalized: normalizeCategory(categoryLabel),
       description: caption,
       sublinksGoogle: sublinks,
+      rssImage,
       source:"google_news",
     });
   }
@@ -477,8 +514,15 @@ function normalizePplxStory(raw, category){
         if(url) links.push({url:url.trim(), publisher:(src.publisher||src.source||src.title||"").trim(), has_full_text:false});
       }
     }
-    let image=raw.imageUrl||raw.image||raw.thumbnail||"";
-    if(image && typeof image==="object" && image.url) image=image.url;
+    // Try many image keys
+    let image="";
+    for(const k of ["imageUrl","image_url","image","thumbnail","thumbnailUrl","thumbnail_url","banner","bannerImage","coverImage","heroImage","ogImage","photo","img"]){
+      const v=raw[k];
+      if(typeof v==="string" && v.startsWith("http")){ image=v; break; }
+      if(v && typeof v==="object" && v.url && v.url.startsWith("http")){ image=v.url; break; }
+      if(Array.isArray(v) && v[0] && typeof v[0]==="string" && v[0].startsWith("http")){ image=v[0]; break; }
+    }
+    if(!image && raw._detail_image) image=raw._detail_image;
     let internalUrl="";
     const slug=raw.slug||raw.id;
     if(slug) internalUrl=`https://www.perplexity.ai/discover/article/${slug}`;

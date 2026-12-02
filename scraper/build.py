@@ -169,9 +169,20 @@ def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
         time.sleep(0.35)  # per-domain politeness (simplified)
 
     if not results:
-        # No extraction succeeded — keep story with what we had
+        # No extraction succeeded — keep story with what we had, but preserve rss_image
         story["_extract_results"] = []
         story["_fallback_used"] = False
+        # Preserve images from feed (google rss_image or perplexity image) so UI still shows image
+        fallback_imgs = []
+        if story.get("rss_image"):
+            fallback_imgs.append(story["rss_image"])
+        if story.get("image"):
+            fallback_imgs.append(story["image"])
+        if fallback_imgs:
+            story["images_collected"] = fallback_imgs
+        # Also ensure content fallback to description/summary so card has full text preview
+        if not story.get("content_collected") and not story.get("content_hint"):
+            story["content_collected"] = story.get("description") or story.get("summary") or ""
         return story
 
     # Pick best text
@@ -203,9 +214,10 @@ def enrich_story(client: httpx.Client, story: dict, max_links: int = 3) -> dict:
                     seen_i.add(img)
                     all_imgs.append(img)
         best_images = all_imgs
-    # prepend story's own image (e.g., Perplexity card image) if exists
-    if story.get("image") and story["image"] not in best_images:
-        best_images.insert(0, story["image"])
+    # prepend story's own images (Perplexity card image, Google RSS image) if exists
+    for key in ("rss_image", "image"):
+        if story.get(key) and story[key] not in best_images and story[key].startswith("http"):
+            best_images.insert(0, story[key])
     story["images_collected"] = best_images
 
     # Text
@@ -267,10 +279,13 @@ def story_to_item(story: dict) -> dict:
     content = story.get("content_collected") or story.get("content_hint") or caption or ""
     content = content.strip()
 
-    # images
+    # images — fallback chain: enriched -> rss_image -> image -> enclosure
     images = story.get("images_collected") or []
-    if not images and story.get("image"):
-        images = [story["image"]]
+    if not images:
+        for key in ("rss_image", "image", "rss_image_enclosure"):
+            if story.get(key) and isinstance(story[key], str) and story[key].startswith("http"):
+                images = [story[key]]
+                break
     # dedupe + filter
     seen_i = set()
     clean_images = []
