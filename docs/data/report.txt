@@ -1,17 +1,18 @@
-WirTech scrape report — 2026-12-03T09:50:48.192580Z
+WirTech scrape report — 2026-12-03T12:21:16.795942Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 11, 'World': 14, 'Other': 30, 'Health': 8, 'Technology': 7, 'Entertainment': 13, 'Sports': 16, 'Science': 1}
+By category: {'Business': 17, 'World': 16, 'Other': 27, 'Health': 8, 'Technology': 5, 'Entertainment': 12, 'Sports': 14, 'Science': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 304.41s
+Elapsed: 315.22s
 
 --- Debug ---
-Story: Strike in Kyiv kills 10, damages another European 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Russia urges foreign diplomats to leave Kyiv after
+    FAIL https://www.cnbc.com/2026/12/03/ru
+    FAIL https://www.bloomberg.com/new
 Story: Kim Jong Un gets a look at China’s urban developme
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
@@ -20,19 +21,20 @@ Story: Army investigation defends handling of deadly Iran
 Story: Rubio warns against widening the Ukraine war as Po
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
-Story: European Leaders See New Dangers in U.S.-Owned Soc
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Eisenkot ally threatens bid to oust Netanyahu over
-    FAIL https://www.france24.com/en/middle-ea
+Story: Six Israeli MPs defect from Bennett’s party, enter
+    FAIL https://www.aljazeera.com/new
     FAIL https://www.reuter
-Story: Shipwreck provides unexpected windfall for crisis-
-    FAIL https://www.yahoo.com/new
+Story: Cubans brave the sea to scavenge goods from a sunk
     FAIL https://www.npr.org/2026/12/03/nx-
-Story: 41 elephants found dead in Botswana, apparently fr
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Iran says tanker catches fire after hitting sea mi
+    FAIL https://www.reuter
+    FAIL https://www.cnbc.com/2026/11/30/u
+Story: France 24
     FAIL https://www.france24.com/en/live-new
+    FAIL https://www.bbc.com/new
 
-  Strike in Kyiv kills 10, damages another European  images_collected=[] content_len=268 best=True results=1
+  Russia urges foreign diplomats to leave Kyiv after images_collected=None content_len=531 best=False results=0
   Kim Jong Un gets a look at China’s urban developme images_collected=[] content_len=268 best=True results=1
   Army investigation defends handling of deadly Iran images_collected=[] content_len=268 best=True results=1
 
