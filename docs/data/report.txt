@@ -1,16 +1,18 @@
-WirTech scrape report — 2026-12-03T07:03:17.666003Z
+WirTech scrape report — 2026-12-03T09:50:48.192580Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 10, 'World': 11, 'Other': 32, 'Entertainment': 13, 'Sports': 18, 'Health': 8, 'Technology': 4, 'Science': 4}
+By category: {'Business': 11, 'World': 14, 'Other': 30, 'Health': 8, 'Technology': 7, 'Entertainment': 13, 'Sports': 16, 'Science': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 233.13s
+Elapsed: 304.41s
 
 --- Debug ---
-Story: What to know about North Korean leader Kim’s summi
+Story: Strike in Kyiv kills 10, damages another European 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Kim Jong Un gets a look at China’s urban developme
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
 Story: Army investigation defends handling of deadly Iran
@@ -18,22 +20,19 @@ Story: Army investigation defends handling of deadly Iran
 Story: Rubio warns against widening the Ukraine war as Po
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
-Story: Strike in Kyiv kills 10, damages another European 
+Story: European Leaders See New Dangers in U.S.-Owned Soc
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Eisenkot ally threatens bid to oust Netanyahu over
+    FAIL https://www.france24.com/en/middle-ea
     FAIL https://www.reuter
 Story: Shipwreck provides unexpected windfall for crisis-
     FAIL https://www.yahoo.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: European Leaders See New Dangers in U.S.-Owned Soc
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Bennett boxes Eisenkot in: rules out Joint List-ba
-    FAIL https://www.time
-    FAIL https://www.reuter
+    FAIL https://www.npr.org/2026/12/03/nx-
 Story: 41 elephants found dead in Botswana, apparently fr
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.france24.com/en/live-new
 
-  What to know about North Korean leader Kim’s summi images_collected=[] content_len=268 best=True results=1
+  Strike in Kyiv kills 10, damages another European  images_collected=[] content_len=268 best=True results=1
+  Kim Jong Un gets a look at China’s urban developme images_collected=[] content_len=268 best=True results=1
   Army investigation defends handling of deadly Iran images_collected=[] content_len=268 best=True results=1
-  Rubio warns against widening the Ukraine war as Po images_collected=[] content_len=268 best=True results=1
 
