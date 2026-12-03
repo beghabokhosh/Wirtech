@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-02T23:26:54.599345Z
+WirTech scrape report — 2026-12-03T01:32:36.984057Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 97 (97%)
+With full text: 96 (96%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 16, 'Other': 30, 'Technology': 10, 'Business': 8, 'Entertainment': 15, 'Sports': 15, 'Science': 6}
+By category: {'Business': 9, 'World': 7, 'Other': 30, 'Entertainment': 13, 'Health': 7, 'Sports': 19, 'Technology': 10, 'Science': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 322.91s
+Elapsed: 303.32s
 
 --- Debug ---
-Story: German embassy in Kyiv damaged as 25 killed in Rus
+Story: Army investigation defends handling of deadly Iran
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Strike in Kyiv kills 10, damages another European 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
-    FAIL https://www.aljazeera.com/new
-Story: Rubio warns of a growing risk of Ukraine war sprea
-    FAIL https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOU
+Story: Rubio warns Ukraine war risks spreading into other
+    FAIL https://www.bbc.com/new
     FAIL https://www.reuter
-Story: 'Every effort' was made to prevent casualties from
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Chile fines French runners over damage to ancient 
-    FAIL https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSG04RFltcjEtWXZ3V
-    FAIL https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tRTZ6U1RQZU1WM3dDW
-Story: NATO: 'No consensus' on shooting down Russian miss
-    FAIL https://www.dw.com/en/nato-no-con
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Two Elderly Israeli Rabbis May Decide if Netanyahu
+Story: The New York Times
     FAIL https://www.nytime
-    FAIL https://www.time
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: ‘Look How Smug He Is’: Relatives of Slain Filipino
+    FAIL https://www.nytime
+    FAIL https://www.theguardian.com/commenti
+Story: NATO’s fear of escalation divides allies on respon
+    FAIL https://www.politico.eu/article/nato-allie
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Eisenkot and Netanyahu trade accusations as clock 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.reuter
 Story: A bigger Parliament, redrawn districts: What Modi'
     FAIL https://www.npr.org/2026/12/02/g-
-    OK https://www.aljazeera.com/opinion -> 841 chars img=1
-Story: Zelenskiy, visiting troops, says Ukraine halted Ru
-    FAIL https://www.reuter
-    FAIL https://united24media.com/war-in-ukraine/ukraine-goe
+    FAIL https://www.nytime
 
-  German embassy in Kyiv damaged as 25 killed in Rus images_collected=None content_len=510 best=False results=0
-  Rubio warns of a growing risk of Ukraine war sprea images_collected=None content_len=521 best=False results=0
-  'Every effort' was made to prevent casualties from images_collected=[] content_len=268 best=True results=1
+  Army investigation defends handling of deadly Iran images_collected=[] content_len=268 best=True results=1
+  Strike in Kyiv kills 10, damages another European  images_collected=[] content_len=268 best=True results=1
+  Rubio warns Ukraine war risks spreading into other images_collected=None content_len=494 best=False results=0
 
