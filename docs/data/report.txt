@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-03T01:32:36.984057Z
+WirTech scrape report — 2026-12-03T04:13:00.231603Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 99 (99%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 9, 'World': 7, 'Other': 30, 'Entertainment': 13, 'Health': 7, 'Sports': 19, 'Technology': 10, 'Science': 5}
+By category: {'Business': 10, 'World': 10, 'Other': 34, 'Entertainment': 10, 'Sports': 19, 'Health': 9, 'Technology': 6, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 303.32s
+Elapsed: 272.24s
 
 --- Debug ---
+Story: North Korean leader Kim tours Tianjin before headi
+    FAIL https://www.reuter
+    FAIL https://www.economi
 Story: Army investigation defends handling of deadly Iran
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Rubio warns against widening the Ukraine war as Po
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.bbc.com/new
 Story: Strike in Kyiv kills 10, damages another European 
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
-Story: Rubio warns Ukraine war risks spreading into other
-    FAIL https://www.bbc.com/new
-    FAIL https://www.reuter
 Story: The New York Times
     FAIL https://www.nytime
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: ‘Look How Smug He Is’: Relatives of Slain Filipino
-    FAIL https://www.nytime
-    FAIL https://www.theguardian.com/commenti
-Story: NATO’s fear of escalation divides allies on respon
-    FAIL https://www.politico.eu/article/nato-allie
+Story: France 24
+    FAIL https://www.france24.com/en/live-new
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Eisenkot and Netanyahu trade accusations as clock 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.reuter
 Story: A bigger Parliament, redrawn districts: What Modi'
     FAIL https://www.npr.org/2026/12/02/g-
+    FAIL https://www.reuter
+Story: ‘Look How Smug He Is’: Relatives of Slain Filipino
     FAIL https://www.nytime
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
+  North Korean leader Kim tours Tianjin before headi images_collected=None content_len=488 best=False results=0
   Army investigation defends handling of deadly Iran images_collected=[] content_len=268 best=True results=1
-  Strike in Kyiv kills 10, damages another European  images_collected=[] content_len=268 best=True results=1
-  Rubio warns Ukraine war risks spreading into other images_collected=None content_len=494 best=False results=0
+  Rubio warns against widening the Ukraine war as Po images_collected=[] content_len=268 best=True results=1
 
