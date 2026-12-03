@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-03T12:21:16.795942Z
+WirTech scrape report — 2026-12-03T14:59:43.187413Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 98 (98%)
-Fallback used: 0
+With full text: 93 (93%)
+Fallback used: 1
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 17, 'World': 16, 'Other': 27, 'Health': 8, 'Technology': 5, 'Entertainment': 12, 'Sports': 14, 'Science': 1}
+By category: {'Business': 16, 'World': 22, 'Other': 26, 'Health': 9, 'Sports': 8, 'Technology': 7, 'Entertainment': 12}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 315.22s
+Elapsed: 253.2s
 
 --- Debug ---
-Story: Russia urges foreign diplomats to leave Kyiv after
-    FAIL https://www.cnbc.com/2026/12/03/ru
-    FAIL https://www.bloomberg.com/new
+Story: Eisenkot Overcomes Political Snag in Israel in Eff
+    FAIL https://www.nytime
+    FAIL https://www.nbcnew
+Story: Five-year-old boy drowns in Gaza as winter storm f
+    FAIL https://www.aljazeera.com/new
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: India's parliament approves landmark bills to expa
+    FAIL https://www.reuter
+    FAIL https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expan
+Story: Moscow Accuses Europe of Possible Plan to ‘Annex’ 
+    FAIL https://www.themo
+    FAIL https://www.pravda.com.ua/eng/new
+Story: Live Updates: Iran claims more tankers hitting sea
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.aljazeera.com/new
+Story: Ukraine: Germany summons Russian ambassador over a
+    FAIL https://www.dw.com/en/ukraine-germany-
+    FAIL https://www.theguardian.com/world/live/2026/dec/03/ru
+Story: Mummified body wearing gold ring found trapped in 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.theguardian.com/world/2026/dec/03/
 Story: Kim Jong Un gets a look at China’s urban developme
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.reuter
-Story: Army investigation defends handling of deadly Iran
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Rubio warns against widening the Ukraine war as Po
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
-Story: Six Israeli MPs defect from Bennett’s party, enter
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.reuter
-Story: Cubans brave the sea to scavenge goods from a sunk
-    FAIL https://www.npr.org/2026/12/03/nx-
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Iran says tanker catches fire after hitting sea mi
-    FAIL https://www.reuter
-    FAIL https://www.cnbc.com/2026/11/30/u
-Story: France 24
-    FAIL https://www.france24.com/en/live-new
-    FAIL https://www.bbc.com/new
 
-  Russia urges foreign diplomats to leave Kyiv after images_collected=None content_len=531 best=False results=0
-  Kim Jong Un gets a look at China’s urban developme images_collected=[] content_len=268 best=True results=1
-  Army investigation defends handling of deadly Iran images_collected=[] content_len=268 best=True results=1
+  Eisenkot Overcomes Political Snag in Israel in Eff images_collected=None content_len=530 best=False results=0
+  Five-year-old boy drowns in Gaza as winter storm f images_collected=[] content_len=268 best=True results=1
+  India's parliament approves landmark bills to expa images_collected=None content_len=565 best=False results=0
 
