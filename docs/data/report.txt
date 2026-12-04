@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-04T06:34:56.184522Z
+WirTech scrape report — 2026-12-04T08:35:55.612404Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 97 (97%)
-Fallback used: 0
+With full text: 99 (99%)
+Fallback used: 1
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Sports': 31, 'Health': 20, 'Other': 20, 'Entertainment': 29}
+By category: {'World': 19, 'Other': 31, 'Health': 6, 'Business': 13, 'Sports': 17, 'Technology': 3, 'Entertainment': 11}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 251.16s
+Elapsed: 319.85s
 
 --- Debug ---
-Story: New COVID-19 variant found in Utah; officials urge
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://news.google.com/rss/articles/CBMicEFVX3lxTE0xeWI0SU1PYkxoYjRVe
-Story: CDC director says U.S. may need years to regain me
+Story: Russia summons UK and French ambassadors over alle
+    FAIL https://www.reuter
+    OK https://www.lemonde.fr/en/international/article/2026/12/04/france- -> 722 chars img=0
+Story: Head of Nobel Peace Prize committee won't get seco
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.nytime
-Story: Wisconsin newborn dies of measles after contractin
-    FAIL https://www.accuweather.com/en/health-wellne
-    FAIL https://www.nbcnew
-Story: Man dies after eating cheesesteak, deepening myste
+Story: Reuters
+    FAIL https://www.reuter
+Story: Eisenkot’s bloc meets sans Bennett, agrees on next
+    FAIL https://www.time
+    FAIL https://www.nytime
+Story: Russia strikes Ukraine’s cities because of front-l
+    FAIL https://www.economi
+    FAIL https://www.nytime
+Story: Vatican finds that many nuns and friars in religio
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://fox4kc.com/new
-Story: ABC News - Breaking News, Latest News and Videos
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://news.google.com/rss/articles/CBMif0FVX3lxTE9YNDhSdk5fX2RIeUo0d
-Story: Doctors warn flu, COVID cases are on the rise; loc
-    FAIL https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWVYa3c1WC1xTlBCa
-    FAIL https://news.google.com/rss/articles/CBMiggFBVV95cUxPV2ZKOUoyeGVjRlpSa
-Story: PBS
-    FAIL https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE51Mmd2Q01LaUVrL
-    FAIL https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZUWk3bGdFdnpxeU5FR
-Story: Penn Medicine issues masking mandate as flu, COVID
-    FAIL https://news.google.com/rss/articles/CBMitwFBVV95cUxNRms0d08teXhySGJfV
-    FAIL https://6abc.com/po
+    FAIL https://www.nytime
+Story: Haiti and El Salvador forces secure base near Port
+    FAIL https://www.reuter
+    FAIL https://www.france24.com/en/america
+Story: Russia threatens Poland over proposal to shoot dow
+    FAIL https://www.politico.eu/article/ru
+    FAIL https://www.reuter
 
-  New COVID-19 variant found in Utah; officials urge images_collected=[] content_len=268 best=True results=1
-  CDC director says U.S. may need years to regain me images_collected=[] content_len=268 best=True results=1
-  Wisconsin newborn dies of measles after contractin images_collected=None content_len=527 best=False results=0
+  Russia summons UK and French ambassadors over alle images_collected=[] content_len=722 best=True results=1
+  Head of Nobel Peace Prize committee won't get seco images_collected=[] content_len=268 best=True results=1
+  Reuters images_collected=None content_len=486 best=False results=0
 
