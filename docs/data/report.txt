@@ -1,40 +1,39 @@
-WirTech scrape report — 2026-12-04T17:01:08.804413Z
+WirTech scrape report — 2026-12-04T18:03:05.444297Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 17, 'World': 13, 'Other': 30, 'Sports': 13, 'Health': 6, 'Entertainment': 10, 'Technology': 8, 'Science': 3}
+By category: {'Business': 16, 'World': 8, 'Other': 32, 'Health': 8, 'Entertainment': 13, 'Sports': 13, 'Technology': 7, 'Science': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 247.43s
+Elapsed: 247.55s
 
 --- Debug ---
-Story: Blast at Russia’s main nuclear arms research cente
+Story: WSJ
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjlua
+    FAIL https://www.reuter
 Story: How an Omani smugglers' cove became front line in 
     FAIL https://www.reuter
+    FAIL https://www.aljazeera.com/new
+Story: Russia summons UK and French ambassadors over alle
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Euronews.com
-    FAIL https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDNYRVBQQUNxVG9DM
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Russia strikes Ukraine’s cities because of front-l
+Story: German minister warns Putin after drone strike nea
+    FAIL https://www.euronew
     FAIL https://www.economi
+Story: Insane videos show hero pulling unconscious friend
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.abc.net.au/new
 Story: Benjamin Day sentenced to 25 years for murdering M
     FAIL https://www.bbc.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Russia threatens Poland over proposal to shoot dow
     FAIL https://www.politico.eu/article/ru
-    FAIL https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1hLTHRVWmtpcWhuR
-Story: Head of Nobel Peace Prize committee won't get seco
-    FAIL https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU
-    FAIL https://www.npr.org/2026/12/04/nx-
-Story: Trump will bring his brand of 'peace through stren
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.france24.com/en/europe/20261204-
+Story: Trump to make a rare SoCal visit Friday for speech
     FAIL https://abc7.com/po
+    FAIL https://www.politico.com/new
 
-  Blast at Russia’s main nuclear arms research cente images_collected=[] content_len=268 best=True results=1
-  How an Omani smugglers' cove became front line in  images_collected=[] content_len=268 best=True results=1
-  Euronews.com images_collected=[] content_len=268 best=True results=1
+  WSJ images_collected=[] content_len=268 best=True results=1
+  How an Omani smugglers' cove became front line in  images_collected=None content_len=514 best=False results=0
+  Russia summons UK and French ambassadors over alle images_collected=[] content_len=268 best=True results=1
 
