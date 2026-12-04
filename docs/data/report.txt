@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-04T20:27:22.011462Z
+WirTech scrape report — 2026-12-04T21:27:22.477833Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 98 (98%)
-Fallback used: 1
+With full text: 96 (96%)
+Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 17, 'World': 9, 'Other': 30, 'Health': 8, 'Entertainment': 12, 'Science': 2, 'Technology': 6, 'Sports': 16}
+By category: {'Business': 16, 'World': 7, 'Other': 33, 'Sports': 13, 'Health': 10, 'Technology': 3, 'Science': 4, 'Entertainment': 14}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 235.93s
+Elapsed: 266.12s
 
 --- Debug ---
-Story: Blast at Russia’s main nuclear arms research cente
+Story: Russia complains to UK and France over alleged Mac
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
-Story: Russia threatens Britain, France with ‘retaliatory
-    FAIL https://www.theguardian.com/world/live/2026/dec/04/mo
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: How an Omani smugglers' cove became front line in 
     FAIL https://www.reuter
     FAIL https://www.aljazeera.com/new
-Story: He Saved a Man Lying on the Train Tracks, Then Rea
-    FAIL https://www.nytime
-    FAIL https://www.abc.net.au/new
+Story: WSJ
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    OK https://www.bbc.com/audio/play/w1730c6rdkwjwzz -> 1065 chars img=4
 Story: Eisenkot promises new Israel government next week,
     FAIL https://www.france24.com/en/live-new
+    FAIL https://www.nytime
+Story: Russia Suffers Record Military Losses as Ukraine R
+    FAIL https://www.bloomberg.com/new
+    FAIL https://www.aljazeera.com/new
+Story: German military chief says Russian missile incursi
+    FAIL https://www.reuter
+    FAIL https://www.defen
+Story: Insane videos show hero pulling unconscious friend
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.nytime
 Story: Shooting down Russian drones and missiles: Poland 
     FAIL https://www.france24.com/en/europe/20261204-
     FAIL https://www.reuter
-Story: The Iranian Regime Actually Got Close to Falling D
-    FAIL https://www.yahoo.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Russia strikes a mall and other sites across Ukrai
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.economi
 
-  Blast at Russia’s main nuclear arms research cente images_collected=[] content_len=268 best=True results=1
-  Russia threatens Britain, France with ‘retaliatory images_collected=[] content_len=268 best=True results=1
+  Russia complains to UK and France over alleged Mac images_collected=[] content_len=268 best=True results=1
   How an Omani smugglers' cove became front line in  images_collected=None content_len=477 best=False results=0
+  WSJ images_collected=['https://ichef.bbci.co.uk/images/ic/1024x576/p0prj693.jpg', 'https://static.files.bbci.co.uk/bbcdotcom/web/20261203-114827-c15061d47f-web-3.31.1-1/grey-placeholder.png', 'https://ichef.bbci.co.uk/images/ic/480x270/p0prj693.jpg.webp', 'https://ichef.bbci.co.uk/images/ic/480x270/p0prjpdp.jpg.webp'] content_len=1065 best=True results=2
 
