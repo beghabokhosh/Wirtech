@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-03T23:16:39.802595Z
+WirTech scrape report — 2026-12-04T01:42:10.344264Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 99 (99%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 14, 'World': 13, 'Other': 29, 'Sports': 13, 'Health': 10, 'Science': 3, 'Entertainment': 9, 'Technology': 9}
+By category: {'Business': 19, 'World': 11, 'Other': 29, 'Sports': 18, 'Health': 7, 'Entertainment': 9, 'Technology': 5, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 284.64s
+Elapsed: 240.78s
 
 --- Debug ---
-Story: Exclusive | Rubio Told NATO Officials Russia Isn’t
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Kim Jong Un gets a look at China’s urban developme
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
+Story: Exclusive | Rubio Told NATO Officials Russia Isn’t
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Vatican finds ‘many’ nuns, friars abused by Cathol
     FAIL https://www.aljazeera.com/new
     FAIL https://www.nytime
-Story: Israeli bid to oust Netanyahu pushes past last-min
-    FAIL https://www.nbcnew
-    FAIL https://www.nytime
 Story: Fake call between Macron and Burnham feeds Putin’s
-    FAIL https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Mummified body wearing gold ring found trapped in 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.theguardian.com/world/2026/dec/03/
+    FAIL https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjFHRzlsX0NWQ0d0N
+    FAIL https://www.reuter
+Story: Eisenkot Overcomes Political Snag in Israel in Eff
+    FAIL https://www.nytime
+    FAIL https://www.time
+Story: Russia strikes Ukraine’s cities because of front-l
+    FAIL https://www.economi
+    FAIL https://www.nytime
+Story: ‘Very discouraging’: Immigrants in Spain worry aft
+    FAIL https://www.nbcnew
+    FAIL https://www.newyorker.com/new
 Story: Thousands missing after Nepal’s catastrophic Augus
     FAIL https://www.cnn.com/2026/12/03/a
-    FAIL https://www.theguardian.com/world/2026/dec/03/thou
-Story: Russia strikes a mall and other sites across Ukrai
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.economi
+    FAIL https://www.foxnew
 
-  Exclusive | Rubio Told NATO Officials Russia Isn’t images_collected=[] content_len=268 best=True results=1
   Kim Jong Un gets a look at China’s urban developme images_collected=[] content_len=268 best=True results=1
-  Vatican finds ‘many’ nuns, friars abused by Cathol images_collected=None content_len=472 best=False results=0
+  Exclusive | Rubio Told NATO Officials Russia Isn’t images_collected=[] content_len=268 best=True results=1
+  Vatican finds ‘many’ nuns, friars abused by Cathol images_collected=None content_len=514 best=False results=0
 
