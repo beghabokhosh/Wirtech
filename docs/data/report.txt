@@ -1,40 +1,41 @@
-WirTech scrape report — 2026-12-04T03:42:44.442196Z
+WirTech scrape report — 2026-12-04T05:10:59.235894Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 99 (99%)
+With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 18, 'World': 15, 'Other': 30, 'Health': 8, 'Sports': 17, 'Entertainment': 7, 'Technology': 4, 'Science': 1}
+By category: {'Business': 9, 'World': 20, 'Other': 27, 'Health': 9, 'Sports': 20, 'Technology': 3, 'Entertainment': 10, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 244.41s
+Elapsed: 229.95s
 
 --- Debug ---
-Story: Takeaways from North Korean leader Kim's second an
+Story: Kim Jong Un gets a look at China’s urban developme
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
-Story: Vatican finds ‘many’ nuns, friars abused by Cathol
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.nytime
 Story: Russia threatens Poland over proposal to shoot dow
-    FAIL https://www.politico.eu/article/ru
+    FAIL https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUlKd2wyRzRZV1lrQ
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Trump's 'Ironclad' Blockade Has Cost Iran Over $33
     FAIL https://www.yahoo.com/new
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Russia summons UK and French ambassadors over dubi
-    FAIL https://www.theguardian.com/world/2026/dec/03/ru
-    FAIL https://www.reuter
+Story: Vatican finds that many nuns and friars in religio
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nytime
+Story: Russia strikes Ukraine’s cities because of front-l
+    FAIL https://www.economi
+    FAIL https://www.bbc.com/new
 Story: Eisenkot Overcomes Political Snag in Israel in Eff
     FAIL https://www.nytime
-    FAIL https://www.axio
-Story: Russia strikes a mall and other sites across Ukrai
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.economi
+    FAIL https://www.aljazeera.com/new
 Story: ‘Very discouraging’: Immigrants in Spain worry aft
     FAIL https://www.nbcnew
     FAIL https://www.newyorker.com/new
+Story: Haiti and El Salvador forces secure base near Port
+    FAIL https://www.reuter
+    FAIL https://www.france24.com/en/america
 
-  Takeaways from North Korean leader Kim's second an images_collected=None content_len=495 best=False results=0
-  Vatican finds ‘many’ nuns, friars abused by Cathol images_collected=None content_len=512 best=False results=0
+  Kim Jong Un gets a look at China’s urban developme images_collected=[] content_len=268 best=True results=1
   Russia threatens Poland over proposal to shoot dow images_collected=[] content_len=268 best=True results=1
+  Trump's 'Ironclad' Blockade Has Cost Iran Over $33 images_collected=[] content_len=268 best=True results=1
 
