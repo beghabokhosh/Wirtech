@@ -1,33 +1,40 @@
-WirTech scrape report — 2026-12-04T15:37:49.666372Z
+WirTech scrape report — 2026-12-04T17:01:08.804413Z
 Brand: WirTech | is_demo=False
-Total items: 20
-With image: 20 (100%)
-With full text: 20 (100%)
+Total items: 100
+With image: 100 (100%)
+With full text: 97 (97%)
 Fallback used: 0
-By source: {'perplexity': 20}
-By category: {'Other': 20}
+By source: {'google_news': 80, 'perplexity': 20}
+By category: {'Business': 17, 'World': 13, 'Other': 30, 'Sports': 13, 'Health': 6, 'Entertainment': 10, 'Technology': 8, 'Science': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 78.34s
+Elapsed: 247.43s
 
 --- Debug ---
-Story: US economy unexpectedly sheds 6,000 jobs in Novemb
-    FAIL https://www.perplexity.ai/discover/article/us-economy-unexpectedly-she
-Story: Trump sees nothing criminal in Huang Senate testim
-    FAIL https://www.perplexity.ai/discover/article/trump-sees-nothing-criminal
-Story: Johnson wins Minnesota recount, giving Democrats 2
-    FAIL https://www.perplexity.ai/discover/article/johnson-wins-minnesota-reco
-Story: US workers' share of income dips below 50% as prof
-    FAIL https://www.perplexity.ai/discover/article/us-workers-share-of-income-
-Story: Nvidia's Huang had nuclear clearance revoked, CNN 
-    FAIL https://www.perplexity.ai/discover/article/nvidia-s-huang-had-nuclear-
-Story: Trump's MAGA Inc. spent $471M as GOP lost midterms
-    FAIL https://www.perplexity.ai/discover/article/trump-s-maga-inc-spent-471m
-Story: Rubio privately tells NATO Russia isn't serious on
-    FAIL https://www.perplexity.ai/discover/article/rubio-privately-tells-nato-
-Story: Bitcoin hits two-year low on Big Tech encryption w
-    FAIL https://www.perplexity.ai/discover/article/bitcoin-hits-two-year-low-o
+Story: Blast at Russia’s main nuclear arms research cente
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjlua
+Story: How an Omani smugglers' cove became front line in 
+    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Euronews.com
+    FAIL https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDNYRVBQQUNxVG9DM
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Russia strikes Ukraine’s cities because of front-l
+    FAIL https://www.economi
+Story: Benjamin Day sentenced to 25 years for murdering M
+    FAIL https://www.bbc.com/new
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Russia threatens Poland over proposal to shoot dow
+    FAIL https://www.politico.eu/article/ru
+    FAIL https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1hLTHRVWmtpcWhuR
+Story: Head of Nobel Peace Prize committee won't get seco
+    FAIL https://news.google.com/rss/articles/CBMimgFBVV95cUxNS29WRExubVBVb3UwU
+    FAIL https://www.npr.org/2026/12/04/nx-
+Story: Trump will bring his brand of 'peace through stren
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://abc7.com/po
 
-  US economy unexpectedly sheds 6,000 jobs in Novemb images_collected=None content_len=129 best=False results=0
-  Trump sees nothing criminal in Huang Senate testim images_collected=None content_len=120 best=False results=0
-  Johnson wins Minnesota recount, giving Democrats 2 images_collected=None content_len=137 best=False results=0
+  Blast at Russia’s main nuclear arms research cente images_collected=[] content_len=268 best=True results=1
+  How an Omani smugglers' cove became front line in  images_collected=[] content_len=268 best=True results=1
+  Euronews.com images_collected=[] content_len=268 best=True results=1
 
