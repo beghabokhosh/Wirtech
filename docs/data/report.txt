@@ -1,41 +1,33 @@
-WirTech scrape report — 2026-12-04T14:20:18.957610Z
+WirTech scrape report — 2026-12-04T15:37:49.666372Z
 Brand: WirTech | is_demo=False
-Total items: 100
-With image: 100 (100%)
-With full text: 99 (99%)
-Fallback used: 1
-By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 10, 'World': 14, 'Other': 31, 'Health': 7, 'Technology': 7, 'Sports': 15, 'Entertainment': 13, 'Science': 3}
+Total items: 20
+With image: 20 (100%)
+With full text: 20 (100%)
+Fallback used: 0
+By source: {'perplexity': 20}
+By category: {'Other': 20}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 317.74s
+Elapsed: 78.34s
 
 --- Debug ---
-Story: Blast at a Top Russian Nuclear Weapons Center Kill
-    FAIL https://www.nytime
-    FAIL https://www.reuter
-Story: How an Omani smugglers' cove became front line in 
-    FAIL https://www.reuter
-    FAIL https://www.aljazeera.com/new
-Story: Euronews.com
-    FAIL https://www.euronew
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Ex-husband, 2 former in-laws convicted of murderin
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    OK https://www.cnn.com/2026/12/03/china/hong-kong-crime-abby-choi-murder- -> 16465 chars img=15
-Story: Head of Nobel Peace Prize committee won't get seco
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.npr.org/2026/12/04/nx-
-Story: They left Iraq for a better life. They died on the
-    FAIL https://www.npr.org/2026/12/04/nx-
-    OK https://cwibc.co.id/en/iraqi-recruit -> 3734 chars img=11
-Story: Nepal declares nearly 4,000 missing flood victims 
-    FAIL https://www.foxnew
-    FAIL https://www.nytime
-Story: Russia Begins Building Field Roads and Restoring M
-    OK https://militarnyi.com/en/new -> 6457 chars img=3
-    FAIL https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJO
+Story: US economy unexpectedly sheds 6,000 jobs in Novemb
+    FAIL https://www.perplexity.ai/discover/article/us-economy-unexpectedly-she
+Story: Trump sees nothing criminal in Huang Senate testim
+    FAIL https://www.perplexity.ai/discover/article/trump-sees-nothing-criminal
+Story: Johnson wins Minnesota recount, giving Democrats 2
+    FAIL https://www.perplexity.ai/discover/article/johnson-wins-minnesota-reco
+Story: US workers' share of income dips below 50% as prof
+    FAIL https://www.perplexity.ai/discover/article/us-workers-share-of-income-
+Story: Nvidia's Huang had nuclear clearance revoked, CNN 
+    FAIL https://www.perplexity.ai/discover/article/nvidia-s-huang-had-nuclear-
+Story: Trump's MAGA Inc. spent $471M as GOP lost midterms
+    FAIL https://www.perplexity.ai/discover/article/trump-s-maga-inc-spent-471m
+Story: Rubio privately tells NATO Russia isn't serious on
+    FAIL https://www.perplexity.ai/discover/article/rubio-privately-tells-nato-
+Story: Bitcoin hits two-year low on Big Tech encryption w
+    FAIL https://www.perplexity.ai/discover/article/bitcoin-hits-two-year-low-o
 
-  Blast at a Top Russian Nuclear Weapons Center Kill images_collected=None content_len=506 best=False results=0
-  How an Omani smugglers' cove became front line in  images_collected=None content_len=482 best=False results=0
-  Euronews.com images_collected=[] content_len=268 best=True results=1
+  US economy unexpectedly sheds 6,000 jobs in Novemb images_collected=None content_len=129 best=False results=0
+  Trump sees nothing criminal in Huang Senate testim images_collected=None content_len=120 best=False results=0
+  Johnson wins Minnesota recount, giving Democrats 2 images_collected=None content_len=137 best=False results=0
 
