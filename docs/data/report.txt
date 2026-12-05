@@ -1,23 +1,27 @@
-WirTech scrape report — 2026-12-05T11:53:10.731598Z
+WirTech scrape report — 2026-12-05T13:00:27.870164Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 93 (93%)
+With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 10, 'World': 21, 'Other': 30, 'Science': 3, 'Technology': 9, 'Entertainment': 12, 'Sports': 13, 'Health': 2}
+By category: {'Business': 9, 'World': 18, 'Other': 30, 'Sports': 15, 'Science': 3, 'Health': 4, 'Technology': 6, 'Entertainment': 15}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 229.89s
+Elapsed: 286.47s
 
 --- Debug ---
 Story: At least 5 killed as fighters take hostages at Pak
     FAIL https://www.aljazeera.com/new
     FAIL https://www.reuter
-Story: AP News
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Truck fire in China kills 26 in Fujian highway tun
+    FAIL https://www.reuter
+    FAIL https://www.dw.com/en/china-dozen
 Story: Russian ballistic missiles slam homes in Kyiv, kil
     FAIL https://kyivindependent.com/balli
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.economi
+Story: Trump says it's up to Poland whether to shoot down
+    FAIL https://www.euronew
+    FAIL https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-
 Story: Russia: At least 5 killed in nuclear research cent
     FAIL https://www.dw.com/en/ru
     FAIL https://www.bbc.com/new
@@ -30,11 +34,8 @@ Story: Hezbollah supporters block Beirut roads as tension
 Story: Eisenkot promises new Israel government next week,
     FAIL https://www.france24.com/en/live-new
     FAIL https://www.nytime
-Story: The New York Times
-    FAIL https://www.nytime
-    FAIL https://www.economi
 
-  At least 5 killed as fighters take hostages at Pak images_collected=None content_len=559 best=False results=0
-  AP News images_collected=[] content_len=268 best=True results=1
-  Russian ballistic missiles slam homes in Kyiv, kil images_collected=[] content_len=268 best=True results=1
+  At least 5 killed as fighters take hostages at Pak images_collected=None content_len=524 best=False results=0
+  Truck fire in China kills 26 in Fujian highway tun images_collected=None content_len=471 best=False results=0
+  Russian ballistic missiles slam homes in Kyiv, kil images_collected=None content_len=515 best=False results=0
 
