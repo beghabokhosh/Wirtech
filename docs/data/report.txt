@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-05T21:22:44.565899Z
+WirTech scrape report — 2026-12-05T22:21:17.528040Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 97 (97%)
-Fallback used: 0
+With full text: 98 (98%)
+Fallback used: 1
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 4, 'World': 20, 'Other': 27, 'Sports': 17, 'Health': 3, 'Technology': 15, 'Entertainment': 14}
+By category: {'Business': 6, 'World': 13, 'Other': 31, 'Sports': 21, 'Technology': 11, 'Entertainment': 14, 'Health': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 257.53s
+Elapsed: 286.84s
 
 --- Debug ---
 Story: Incumbent Barrow seeks third term as Gambia votes 
     FAIL https://www.reuter
-    FAIL https://www.economi
+    FAIL https://www.nytime
 Story: British spy chief warns of AI’s ‘catastrophic risk
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
+Story: Road tunnel fire kills 26 people in China, state m
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nbcnew
 Story: Gunmen attack copper and gold mine in Pakistan, ki
     FAIL https://www.nbcnew
     FAIL https://www.bbc.com/new
 Story: Russia: At least 5 killed in nuclear research cent
     FAIL https://www.dw.com/en/ru
-    FAIL https://www.bbc.com/new
-Story: China tunnel fire kills 26 in world's deadliest su
-    FAIL https://www.euronew
-    FAIL https://www.nbcnew
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Iran says war with U.S. remains volatile as leader
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Hezbollah Chief Casts Showdown With Lebanese Gover
     FAIL https://www.nytime
-    FAIL https://www.aljazeera.com/new
-Story: Fans Block Manchester United Bus in Videos & Photo
-    FAIL https://bleacherreport.com/article
+    FAIL https://www.bbc.com/new
+Story: Over 600,000 Russian troops killed in Ukraine sinc
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.cnn.com/2026/12/05/europe/ru
 
-  Incumbent Barrow seeks third term as Gambia votes  images_collected=None content_len=458 best=False results=0
+  Incumbent Barrow seeks third term as Gambia votes  images_collected=None content_len=445 best=False results=0
   British spy chief warns of AI’s ‘catastrophic risk images_collected=[] content_len=268 best=True results=1
-  Gunmen attack copper and gold mine in Pakistan, ki images_collected=None content_len=600 best=False results=0
+  Road tunnel fire kills 26 people in China, state m images_collected=[] content_len=268 best=True results=1
 
