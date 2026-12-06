@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-06T16:47:52.706782Z
+WirTech scrape report — 2026-12-06T17:46:53.717829Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 91 (91%)
+With full text: 89 (89%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 18, 'World': 15, 'Other': 28, 'Sports': 13, 'Health': 8, 'Entertainment': 11, 'Technology': 6, 'Science': 1}
+By category: {'Business': 11, 'World': 11, 'Other': 31, 'Sports': 17, 'Entertainment': 9, 'Health': 10, 'Technology': 10, 'Science': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 244.88s
+Elapsed: 275.02s
 
 --- Debug ---
-Story: Israel’s Eisenkot Pushes to Form a Government as D
-    FAIL https://www.nytime
-    FAIL https://www.newyorker.com/new
-Story: AP News
+Story: DW.com
+    FAIL https://www.dw.com/en/yemen-
+    FAIL https://www.aljazeera.com/new
+Story: Eisenkot has until midnight to form a new Israeli 
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nytime
+Story: Israel says it killed latest chief of Hamas milita
+    FAIL https://www.time
     FAIL https://www.nbcnew
-Story: A surfer was killed in a suspected shark attack in
+Story: Surfer dies in suspected shark attack in southeast
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
 Story: Canada's Barrick suspends Pakistan mining operatio
     FAIL https://www.npr.org/2026/12/06/g-
-    FAIL https://www.nbcnew
+    FAIL https://www.reuter
 Story: NPR
     FAIL https://www.npr.org/2026/12/06/g-
-    FAIL https://www.bbc.com/new
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Iran's Revolutionary Guards say they hit 5 tankers
     FAIL https://www.dw.com/en/iran-
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: DW.com
-    FAIL https://www.dw.com/en/yemen-
     FAIL https://www.aljazeera.com/new
-Story: WSJ
+Story: British spy chief warns of AI’s ‘catastrophic risk
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.aerotime.aero/article
+    FAIL https://www.bbc.com/new
 
-  Israel’s Eisenkot Pushes to Form a Government as D images_collected=None content_len=461 best=False results=0
-  AP News images_collected=[] content_len=268 best=True results=1
-  A surfer was killed in a suspected shark attack in images_collected=[] content_len=268 best=True results=1
+  DW.com images_collected=None content_len=454 best=False results=0
+  Eisenkot has until midnight to form a new Israeli  images_collected=[] content_len=268 best=True results=1
+  Israel says it killed latest chief of Hamas milita images_collected=None content_len=498 best=False results=0
 
