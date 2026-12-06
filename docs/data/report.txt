@@ -1,40 +1,39 @@
-WirTech scrape report — 2026-12-06T06:02:56.365867Z
+WirTech scrape report — 2026-12-06T07:15:24.710066Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 97 (97%)
-Fallback used: 0
+With full text: 98 (98%)
+Fallback used: 1
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 4, 'World': 16, 'Other': 33, 'Sports': 30, 'Entertainment': 12, 'Technology': 4, 'Health': 1}
+By category: {'Technology': 11, 'Business': 13, 'Other': 32, 'Sports': 28, 'Entertainment': 15, 'Health': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 225.77s
+Elapsed: 247.49s
 
 --- Debug ---
-Story: British spy chief warns of AI’s ‘catastrophic risk
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Iran's Revolutionary Guards say they hit 5 tankers
-    FAIL https://www.dw.com/en/iran-
-    FAIL https://www.aljazeera.com/new
-Story: Blast at Russian nuclear site raises an old questi
-    FAIL https://www.nbcnew
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Hezbollah says it is launching political movement 
+Story: Jensen Huang's Senate grilling may be just a previ
     FAIL https://www.bbc.com/new
-    FAIL https://www.aljazeera.com/new
-Story: Polls close in Gambia, where voters use marbles no
+    FAIL https://www.nytime
+Story: OpenAI and Anthropic Confirm Internet Cryptography
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.reuter
-Story: China tunnel fire kills 26 in world's deadliest su
-    FAIL https://www.euronew
-    FAIL https://www.bbc.com/new
-Story: December 6 deadline looms for Israel’s government:
-    FAIL https://www.aljazeera.com/new
+    FAIL https://openai.com/index/joint-
+Story: Southern California’s famed Roscoe’s House of Chic
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: CIA director: By end of month, Iran will have no m
-    FAIL https://www.nbcnew
+    OK https://abc7.com/ -> 1297 chars img=33
+Story: Wall Street prepares to pull an all-nighter on sto
+    FAIL https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?
+    FAIL https://finance.yahoo.com/per
+Story: Bitcoin Plunges to Nearly Three-Year Low as AI and
+    FAIL https://www.barron
+Story: Nvidia's 10-Q delay adds to investor anxiety over 
+    FAIL https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-inve
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: The fight over the pending hemp ban is morphing in
+    FAIL https://www.politico.com/new
+    FAIL https://www.foodandwine.com/december-11-thc-drink
+Story: Trump backs Nvidia's Jensen Huang despite bipartis
     FAIL https://www.reuter
+    FAIL https://finance.yahoo.com/market
 
-  British spy chief warns of AI’s ‘catastrophic risk images_collected=[] content_len=268 best=True results=1
-  Iran's Revolutionary Guards say they hit 5 tankers images_collected=None content_len=462 best=False results=0
-  Blast at Russian nuclear site raises an old questi images_collected=[] content_len=268 best=True results=1
-
+  Jensen Huang's Senate grilling may be just a previ images_collected=None content_len=498 best=False results=0
+  OpenAI and Anthropic Confirm Internet Cryptography images_collected=[] content_len=268 best=True results=1
+  Southern California’s famed Roscoe’s House of Chic images_collected=['https://cdn.abcotvs.com/dip/images/20123244_120526-kabc-lightning-mcqueen-pursuit-tn-img.jpg', 'https://cdn.abcotvs.com/dip/images/20122763_whittier_crash.jpg', 'https://cdn.abcotvs.com/dip/images/20121345_120526-wls-fort-hood-execution-6avo-vid.jpg', 'https://cdn.abcotvs.com/dip/images/20123351_120526-kabc-hesperia-sinkhole-tn-img.jpg', 'https://cdn.abcotvs.com/dip/images/20007654_110226-cc-ap-mangione-img.jpg', 'https://cdn.abcotvs.com/dip/images/20121993_120526-kabc-8am-drake-kendrick-lawsuit-vid.jpg', 'https://cdn.abcotvs.com/dip/images/20123577_120526-kabc-ucla-loss-tn-img.jpg', 'https://cdn.abcotvs.com/dip/images/20108350_120126-cc-otrc-grammy-nominees-special-graphic-img.jpg', 'https://cdn.abcotvs.com/dip/images/18621286_KGO-ABC7-2026-500X300.png', 'https://cdn.abcotvs.com/dip/images/16711445_LOCALISH_WHITE_500x300.png', 'https://cdn.abcotvs.com/dip/images/20119686_120426-kathryn-krick-longform.jpg', 'https://cdn.abcotvs.com/dip/images/20119667_120426-trump-new-tn.jpg', 'https://cdn.abcotvs.com/dip/images/20114466_disneyhat.png', 'https://cdn.abcotvs.com/dip/images/20104533_givingplant.png', 'https://cdn.abcotvs.com/dip/images/20101546_cybermonday.png', 'https://cdn.abcotvs.com/dip/images/20067009_TARGETBLACKFRIDAY.png', 'https://cdn.abcotvs.com/dip/images/20066635_Oprah.png', 'https://cdn.abcotvs.com/dip/images/20114904_120326-wabc-ap-jensen-huang-img.jpg', 'https://cdn.abcotvs.com/dip/images/20106885_120126-wabc-liang-jie-cai-img.jpg', 'https://cdn.abcotvs.com/dip/images/20119238_120426-cc-otrc-paley-center-harrison-ford-smile-img.jpg', 'https://cdn.abcotvs.com/dip/images/20119161_120426-otrc-criticschoice-newimg.jpg', 'https://cdn.abcotvs.com/dip/images/20118233_measle-vaccine-file-img.png', 'https://cdn.abcotvs.com/dip/images/20118177_120426-wabc-nypd-child-choking-save-img.png', 'https://cdn.abcotvs.com/dip/images/20118353_120326-kabc-6am-tiyt-ronald-mcdonald-house-CC-vid.jpg', 'https://cdn.abcotvs.com/dip/images/18644545_KABC-timirene3.jpg', 'https://cdn.abcotvs.com/dip/images/20077367_6a0ba118-9b5b-46a1-8719-ff9ed8eaa0e8.png', 'https://cdn.abcotvs.com/dip/images/18236244_120125-abcs-of-aging-image.jpg', 'https://cdn.abcotvs.com/dip/images/14040390_111023-wls-spotlight-img.png', 'https://cdn.abcotvs.com/dip/images/20123707_120526-kabc-8pm-pm-forecast-vid.jpg', 'https://a.espncdn.com/photo/2026/1206/r1756211_1296x729_16-9.jpg', 'https://cdn.abcotvs.com/dip/images/20110714_ford
