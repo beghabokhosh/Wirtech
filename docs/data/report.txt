@@ -1,21 +1,21 @@
-WirTech scrape report — 2026-12-06T08:32:22.638937Z
+WirTech scrape report — 2026-12-06T09:30:32.248334Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 99 (99%)
+With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 7, 'World': 14, 'Other': 33, 'Sports': 23, 'Entertainment': 13, 'Technology': 8, 'Health': 2}
+By category: {'World': 12, 'Other': 34, 'Sports': 24, 'Entertainment': 15, 'Business': 7, 'Science': 1, 'Technology': 6, 'Health': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 216.54s
+Elapsed: 228.58s
 
 --- Debug ---
 Story: Gunmen attack copper and gold mine in Pakistan, ki
     FAIL https://www.nbcnew
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.npr.org/2026/12/06/g-
 Story: UK MI6 spy chief warns of AI peril, says conflict 
     FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chie
 Story: New Zealand acting Prime Minister Luxon to be acti
     FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
@@ -27,15 +27,15 @@ Story: A Zimbabwean writer won a prestigious literary awa
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Hezbollah says it is launching political campaign 
     FAIL https://www.bbc.com/new
-    FAIL https://www.aljazeera.com/new
+    FAIL https://www.time
 Story: Polls close in Gambia, where voters use marbles no
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
-Story: IDF, Shin Bet announce strike on senior Hamas terr
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: December 6 deadline looms for Israel’s government:
     FAIL https://www.aljazeera.com/new
+    FAIL https://www.reuter
 
-  Gunmen attack copper and gold mine in Pakistan, ki images_collected=[] content_len=268 best=True results=1
-  UK MI6 spy chief warns of AI peril, says conflict  images_collected=[] content_len=268 best=True results=1
+  Gunmen attack copper and gold mine in Pakistan, ki images_collected=None content_len=588 best=False results=0
+  UK MI6 spy chief warns of AI peril, says conflict  images_collected=None content_len=552 best=False results=0
   New Zealand acting Prime Minister Luxon to be acti images_collected=[] content_len=268 best=True results=1
 
