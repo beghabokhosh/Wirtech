@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-06T09:30:32.248334Z
+WirTech scrape report — 2026-12-06T10:31:45.475751Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 12, 'Other': 34, 'Sports': 24, 'Entertainment': 15, 'Business': 7, 'Science': 1, 'Technology': 6, 'Health': 1}
+By category: {'Business': 7, 'World': 17, 'Other': 31, 'Sports': 21, 'Entertainment': 14, 'Science': 2, 'Technology': 8}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 228.58s
+Elapsed: 237.89s
 
 --- Debug ---
-Story: Gunmen attack copper and gold mine in Pakistan, ki
-    FAIL https://www.nbcnew
+Story: Canadian company suspends operations at Pakistan m
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.npr.org/2026/12/06/g-
+Story: NBC News
+    FAIL https://www.nbcnew
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: UK MI6 spy chief warns of AI peril, says conflict 
     FAIL https://www.reuter
-    FAIL https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chie
+    FAIL https://www.bbc.com/new
 Story: New Zealand acting Prime Minister Luxon to be acti
     FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Iran's Revolutionary Guards say they hit 5 tankers
     FAIL https://www.dw.com/en/iran-
     FAIL https://www.aljazeera.com/new
-Story: A Zimbabwean writer won a prestigious literary awa
-    FAIL https://www.npr.org/2026/12/05/nx-
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Hezbollah says it is launching political campaign 
     FAIL https://www.bbc.com/new
-    FAIL https://www.time
+    FAIL https://www.aljazeera.com/new
 Story: Polls close in Gambia, where voters use marbles no
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
-Story: December 6 deadline looms for Israel’s government:
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.reuter
+Story: Five years into the Ukraine war, Putin’s meat grin
+    FAIL https://www.independent.co.uk/new
+    FAIL https://edition.cnn.com/2026/12/05/europe/ru
 
-  Gunmen attack copper and gold mine in Pakistan, ki images_collected=None content_len=588 best=False results=0
-  UK MI6 spy chief warns of AI peril, says conflict  images_collected=None content_len=552 best=False results=0
-  New Zealand acting Prime Minister Luxon to be acti images_collected=[] content_len=268 best=True results=1
+  Canadian company suspends operations at Pakistan m images_collected=[] content_len=268 best=True results=1
+  NBC News images_collected=[] content_len=268 best=True results=1
+  UK MI6 spy chief warns of AI peril, says conflict  images_collected=None content_len=533 best=False results=0
 
