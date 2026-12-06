@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-06T17:46:53.717829Z
+WirTech scrape report — 2026-12-06T18:49:20.669030Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 89 (89%)
+With full text: 93 (93%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 11, 'World': 11, 'Other': 31, 'Sports': 17, 'Entertainment': 9, 'Health': 10, 'Technology': 10, 'Science': 1}
+By category: {'Business': 15, 'World': 19, 'Other': 25, 'Sports': 20, 'Entertainment': 11, 'Technology': 6, 'Health': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 275.02s
+Elapsed: 241.32s
 
 --- Debug ---
-Story: DW.com
-    FAIL https://www.dw.com/en/yemen-
+Story: Reuters
+    FAIL https://www.reuter
     FAIL https://www.aljazeera.com/new
-Story: Eisenkot has until midnight to form a new Israeli 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Israeli ultra-Orthodox leaders discuss joining Eis
+    FAIL https://www.theguardian.com/world/2026/dec/06/i
     FAIL https://www.nytime
-Story: Israel says it killed latest chief of Hamas milita
-    FAIL https://www.time
-    FAIL https://www.nbcnew
+Story: NPR
+    FAIL https://www.npr.org/2026/12/06/nx-
+    FAIL https://www.reuter
 Story: Surfer dies in suspected shark attack in southeast
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
-Story: Canada's Barrick suspends Pakistan mining operatio
-    FAIL https://www.npr.org/2026/12/06/g-
+    FAIL https://www.yahoo.com/new
+Story: US-registered government plane lands in Moscow wit
     FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Pakistan accuses Indian spy agency of orchestratin
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.reuter
+Story: Iran's Revolutionary Guards say they hit 5 tankers
+    FAIL https://www.dw.com/en/iran-
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: NPR
     FAIL https://www.npr.org/2026/12/06/g-
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Iran's Revolutionary Guards say they hit 5 tankers
-    FAIL https://www.dw.com/en/iran-
-    FAIL https://www.aljazeera.com/new
-Story: British spy chief warns of AI’s ‘catastrophic risk
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
 
-  DW.com images_collected=None content_len=454 best=False results=0
-  Eisenkot has until midnight to form a new Israeli  images_collected=[] content_len=268 best=True results=1
-  Israel says it killed latest chief of Hamas milita images_collected=None content_len=498 best=False results=0
+  Reuters images_collected=None content_len=452 best=False results=0
+  Israeli ultra-Orthodox leaders discuss joining Eis images_collected=None content_len=515 best=False results=0
+  NPR images_collected=None content_len=450 best=False results=0
 
