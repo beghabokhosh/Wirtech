@@ -1,39 +1,41 @@
-WirTech scrape report — 2026-12-06T12:25:32.236316Z
+WirTech scrape report — 2026-12-06T13:41:26.232345Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 98 (98%)
-Fallback used: 1
+With full text: 96 (96%)
+Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Technology': 15, 'Business': 19, 'Other': 36, 'Sports': 30}
+By category: {'Business': 11, 'World': 18, 'Other': 27, 'Sports': 20, 'Health': 4, 'Entertainment': 11, 'Technology': 7, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 248.78s
+Elapsed: 248.43s
 
 --- Debug ---
-Story: Eight New Things We Learned From the Jensen Huang 
-    FAIL https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVVKSXkyOHNJV1l5T
-    FAIL https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUo0RE1leDduZ19GW
-Story: OpenAI and Anthropic say they are speeding up effo
-    FAIL https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-effort
-    FAIL https://openai.com/index/joint-
-Story: Wall Street prepares to pull an all-nighter on sto
-    FAIL https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?
+Story: Canadian company suspends operations at Pakistan m
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Warren Buffett was buried in a small ceremony, his
+    FAIL https://www.bbc.com/new
+Story: Israel’s Eisenkot Makes Last Push to Form a Govern
+    FAIL https://www.nytime
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: “It’s Hard to Be Nvidia Shareholders”: Jim Cramer’
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Roscoe’s House of Chicken ’n Waffles shutting down
-    FAIL https://www.latime
-    OK https://abc7.com/ -> 1268 chars img=35
-Story: The writing is on the wall for Nvidia’s Jensen Hua
-    FAIL https://finance.yahoo.com/technology/ai/article
-    FAIL https://www.cnbc.com/2026/12/04/odd
-Story: US suffers surprise job losses in November, but la
+Story: NPR
+    FAIL https://www.npr.org/2026/12/06/g-
+    FAIL https://www.bbc.com/new
+Story: UK MI6 spy chief warns of AI peril, says conflict 
     FAIL https://www.reuter
-    FAIL https://www.cnn.com/2026/12/04/economy/what-november
+    FAIL https://www.bbc.com/new
+Story: Iran's Revolutionary Guards say they hit 5 tankers
+    FAIL https://www.dw.com/en/iran-
+    FAIL https://www.aljazeera.com/new
+Story: Israel says it killed latest Hamas leader in Gaza 
+    FAIL https://www.nbcnew
+    FAIL https://www.aljazeera.com/new
+Story: Hezbollah vows to continue protests against govern
+    FAIL https://www.euronew
+    FAIL https://www.bbc.com/new
+Story: WSJ
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.aerotime.aero/article
 
-  Eight New Things We Learned From the Jensen Huang  images_collected=None content_len=539 best=False results=0
-  OpenAI and Anthropic say they are speeding up effo images_collected=None content_len=568 best=False results=0
-  Wall Street prepares to pull an all-nighter on sto images_collected=[] content_len=268 best=True results=1
+  Canadian company suspends operations at Pakistan m images_collected=[] content_len=268 best=True results=1
+  Israel’s Eisenkot Makes Last Push to Form a Govern images_collected=[] content_len=268 best=True results=1
+  NPR images_collected=None content_len=506 best=False results=0
 
