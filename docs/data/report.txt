@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-07T21:39:33.180549Z
+WirTech scrape report — 2026-12-07T23:02:58.401229Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 8, 'World': 13, 'Other': 27, 'Health': 8, 'Entertainment': 16, 'Science': 5, 'Sports': 9, 'Technology': 14}
+By category: {'Business': 16, 'World': 15, 'Other': 29, 'Entertainment': 9, 'Sports': 10, 'Health': 7, 'Science': 5, 'Technology': 9}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 294.64s
+Elapsed: 277.7s
 
 --- Debug ---
 Story: Gadi Eisenkot’s incoming Israeli gov’t facing myri
     FAIL https://www.aljazeera.com/new
-    FAIL https://www.npr.org/2026/12/06/nx-
+    FAIL https://www.economi
 Story: As Germany's far-right AfD prepares to govern its 
     FAIL https://www.npr.org/2026/12/07/g-
-    FAIL https://www.reuter
-Story: French billionaire Bollore slapped on entering cou
-    FAIL https://www.reuter
-    FAIL https://www.bloomberg.com/new
-Story: World facing ‘full-scale assault’ on humanitarian 
-    FAIL https://www.aljazeera.com/new
     FAIL https://www.reuter
 Story: AI could break Nato’s encryption sooner than feare
     FAIL https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?
     FAIL https://www.yahoo.com/new
-Story: Legal weddings will be held at Stonehenge for the 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nytime
+Story: World facing ‘full-scale assault’ on humanitarian 
+    FAIL https://www.aljazeera.com/new
+    FAIL https://www.reuter
+Story: French billionaire Bollore slapped on entering cou
+    FAIL https://www.reuter
+    FAIL https://www.bloomberg.com/new
 Story: Malaysia deports 1,450 Myanmar nationals, includin
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Severe weather in Gaza damages more than 100,000 t
+    FAIL https://www.theguardian.com/world/2026/dec/07/gaza-
+    FAIL https://www.nbcnew
 Story: Euronews.com
     FAIL https://www.euronew
     FAIL https://www.bbc.com/new
 
-  Gadi Eisenkot’s incoming Israeli gov’t facing myri images_collected=None content_len=460 best=False results=0
+  Gadi Eisenkot’s incoming Israeli gov’t facing myri images_collected=None content_len=488 best=False results=0
   As Germany's far-right AfD prepares to govern its  images_collected=None content_len=520 best=False results=0
-  French billionaire Bollore slapped on entering cou images_collected=None content_len=511 best=False results=0
+  AI could break Nato’s encryption sooner than feare images_collected=None content_len=543 best=False results=0
 
