@@ -1,17 +1,18 @@
-WirTech scrape report — 2026-12-07T20:33:31.773174Z
+WirTech scrape report — 2026-12-07T21:39:33.180549Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 94 (94%)
-Fallback used: 1
+With full text: 95 (95%)
+Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 12, 'World': 12, 'Other': 28, 'Entertainment': 13, 'Health': 4, 'Science': 4, 'Sports': 10, 'Technology': 17}
+By category: {'Business': 8, 'World': 13, 'Other': 27, 'Health': 8, 'Entertainment': 16, 'Science': 5, 'Sports': 9, 'Technology': 14}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 232.56s
+Elapsed: 294.64s
 
 --- Debug ---
-Story: The New York Times
-    FAIL https://www.nytime
+Story: Gadi Eisenkot’s incoming Israeli gov’t facing myri
+    FAIL https://www.aljazeera.com/new
+    FAIL https://www.npr.org/2026/12/06/nx-
 Story: As Germany's far-right AfD prepares to govern its 
     FAIL https://www.npr.org/2026/12/07/g-
     FAIL https://www.reuter
@@ -21,20 +22,19 @@ Story: French billionaire Bollore slapped on entering cou
 Story: World facing ‘full-scale assault’ on humanitarian 
     FAIL https://www.aljazeera.com/new
     FAIL https://www.reuter
-Story: ICC states adopt resolution for trying to mitigate
-    FAIL https://www.reuter
-    FAIL https://thehill.com/policy/international/6263937-icc-pa
 Story: AI could break Nato’s encryption sooner than feare
     FAIL https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?
     FAIL https://www.yahoo.com/new
 Story: Legal weddings will be held at Stonehenge for the 
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.yahoo.com/new
+    FAIL https://www.nytime
 Story: Malaysia deports 1,450 Myanmar nationals, includin
-    FAIL https://www.npr.org/2026/12/07/g-
-    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Euronews.com
+    FAIL https://www.euronew
+    FAIL https://www.bbc.com/new
 
-  The New York Times images_collected=None content_len=484 best=False results=0
+  Gadi Eisenkot’s incoming Israeli gov’t facing myri images_collected=None content_len=460 best=False results=0
   As Germany's far-right AfD prepares to govern its  images_collected=None content_len=520 best=False results=0
-  French billionaire Bollore slapped on entering cou images_collected=None content_len=493 best=False results=0
+  French billionaire Bollore slapped on entering cou images_collected=None content_len=511 best=False results=0
 
