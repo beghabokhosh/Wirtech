@@ -1,23 +1,25 @@
-WirTech scrape report — 2026-12-07T09:11:56.730885Z
+WirTech scrape report — 2026-12-07T10:50:12.186977Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 15, 'Other': 31, 'Sports': 19, 'Technology': 8, 'Business': 9, 'Entertainment': 12, 'Science': 3, 'Health': 3}
+By category: {'World': 15, 'Other': 28, 'Business': 14, 'Sports': 18, 'Entertainment': 11, 'Technology': 10, 'Science': 2, 'Health': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 254.93s
+Elapsed: 236.05s
 
 --- Debug ---
-Story: Israel's Eisenkot says he's formed a government, v
-    FAIL https://www.axio
+Story: Euronews
+    FAIL https://www.euronew
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Gadi Eisenkot Says He Is Ready to Form New Governm
     FAIL https://www.nytime
+Story: Norway government in last-minute budget talks to a
+    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Al Jazeera
     FAIL https://www.aljazeera.com/new
-    FAIL https://www.bbc.com/new
-Story: Riyadh's iconic Faisaliah Tower struck by drone in
-    FAIL https://www.reuter
     FAIL https://www.theguardian.com/world/2026/dec/07/houthi
 Story: China touts new era of military capability at air 
     FAIL https://www.reuter
@@ -25,17 +27,14 @@ Story: China touts new era of military capability at air
 Story: Pakistan accuses Indian spy agency of orchestratin
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
-Story: NPR
-    FAIL https://www.npr.org/2026/12/06/nx-
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Newser
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nytime
-Story: Human remains found after shark attack on surfer i
-    FAIL https://www.dw.com/en/human-remain
-    FAIL https://www.theguardian.com/au
+    FAIL https://www.reuter
+Story: Hezbollah vows to continue protests against govern
+    FAIL https://www.euronew
+    FAIL https://www.aljazeera.com/feature
 
-  Israel's Eisenkot says he's formed a government, v images_collected=None content_len=479 best=False results=0
-  Al Jazeera images_collected=None content_len=455 best=False results=0
-  Riyadh's iconic Faisaliah Tower struck by drone in images_collected=None content_len=484 best=False results=0
+  Euronews images_collected=[] content_len=268 best=True results=1
+  Gadi Eisenkot Says He Is Ready to Form New Governm images_collected=None content_len=509 best=False results=0
+  Norway government in last-minute budget talks to a images_collected=[] content_len=268 best=True results=1
 
