@@ -1,40 +1,39 @@
-WirTech scrape report — 2026-12-06T23:44:46.920571Z
+WirTech scrape report — 2026-12-07T01:05:38.249024Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 97 (97%)
+With full text: 99 (99%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 8, 'World': 15, 'Other': 28, 'Entertainment': 10, 'Technology': 6, 'Sports': 29, 'Health': 4}
+By category: {'Business': 10, 'World': 14, 'Other': 28, 'Sports': 29, 'Entertainment': 15, 'Technology': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 251.79s
+Elapsed: 288.78s
 
 --- Debug ---
-Story: Eisenkot Tells Israeli President He Has Partners f
-    FAIL https://www.bloomberg.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Gadi Eisenkot Says He Is Ready to Form New Governm
+    FAIL https://www.nytime
 Story: Al Jazeera
     FAIL https://www.aljazeera.com/new
-Story: NPR
-    FAIL https://www.npr.org/2026/12/06/nx-
-    FAIL https://www.bbc.com/new
+Story: Ukraine Army Chief Says Deaths and Missing Troops 
+    FAIL https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENxYTBpbnhqbnpoT
+    FAIL https://www.nytime
 Story: Thousands flood Mexico streets in protest over ele
     FAIL https://www.reuter
     FAIL https://www.bloomberg.com/new
+Story: NPR
+    FAIL https://www.npr.org/2026/12/06/nx-
+    FAIL https://www.bbc.com/new
 Story: U.S.-Registered Government Plane Leaves Moscow Aft
     FAIL https://www.themo
     FAIL https://www.independent.co.uk/new
-Story: Iran claims 5 oil tankers exploded trying to cross
-    FAIL https://www.time
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: CNN
     FAIL https://www.cnn.com/2026/12/06/europe/putin-mi
-    FAIL https://www.reuter
-Story: US military hits tanker trying to evade its blocka
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.foxnew
+    FAIL https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyi
+Story: Tanker struck by unidentified projectile off UAE's
+    FAIL https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUS
+    OK https://gcaptain.com/lng-carrier- -> 5106 chars img=6
 
-  Eisenkot Tells Israeli President He Has Partners f images_collected=[] content_len=268 best=True results=1
-  Al Jazeera images_collected=None content_len=443 best=False results=0
-  NPR images_collected=None content_len=405 best=False results=0
+  Gadi Eisenkot Says He Is Ready to Form New Governm images_collected=None content_len=480 best=False results=0
+  Al Jazeera images_collected=None content_len=440 best=False results=0
+  Ukraine Army Chief Says Deaths and Missing Troops  images_collected=None content_len=526 best=False results=0
 
