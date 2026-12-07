@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-07T17:34:52.590761Z
+WirTech scrape report — 2026-12-07T18:35:57.381588Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 94 (94%)
+With full text: 91 (91%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 15, 'World': 17, 'Other': 26, 'Health': 4, 'Science': 2, 'Technology': 15, 'Entertainment': 12, 'Sports': 9}
+By category: {'Business': 13, 'World': 14, 'Other': 26, 'Entertainment': 17, 'Sports': 10, 'Technology': 17, 'Health': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 291.81s
+Elapsed: 243.51s
 
 --- Debug ---
-Story: Fragile coalition will make or break Eisenkot’s bi
-    FAIL https://www.nbcnew
-    FAIL https://www.nytime
-Story: Far-right AfD on verge of governing first German s
-    FAIL https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-
-    FAIL https://www.npr.org/2026/12/07/g-
-Story: Britain to supply Ukraine with more long-range mis
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
+Story: Why has Israel’s Eisenkot not named members of his
+    FAIL https://www.aljazeera.com/new
+    FAIL https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLThzWTJ5dUZYMjN4Y
 Story: French billionaire Bollore slapped on entering cou
     FAIL https://www.reuter
-    FAIL https://www.france24.com/en/france/20261207-french-media-tycoon-bollor
+    FAIL https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTThycWZLVHVRSndHR
+Story: As Germany's far-right AfD prepares to govern its 
+    FAIL https://www.npr.org/2026/12/07/g-
+    FAIL https://news.google.com/rss/articles/CBMirAFBVV95cUxQODBxelNiN3V2VlRnS
 Story: Legal weddings will be held at Stonehenge for the 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.10tv.com/article/new
-Story: German court sentences ‘White Tiger’ online predat
-    FAIL https://www.aljazeera.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Counterterrorism police investigate suspicious pac
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
+    FAIL https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ1hkRHlsQkpLSVllV
+    FAIL https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGlrTU0yWlUtVXZON
 Story: Malaysia deports 1,450 Myanmar nationals, includin
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Haaretz
+    FAIL https://www.haaretz.com/i
+    FAIL https://www.reuter
+Story: Counterterrorism police investigate suspicious pac
+    FAIL https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95W
+    FAIL https://www.bbc.com/new
+Story: Online predator dubbed "White Tiger" convicted of 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCZ0x4c0hZdHV6enNVS
 
-  Fragile coalition will make or break Eisenkot’s bi images_collected=None content_len=520 best=False results=0
-  Far-right AfD on verge of governing first German s images_collected=None content_len=520 best=False results=0
-  Britain to supply Ukraine with more long-range mis images_collected=[] content_len=268 best=True results=1
+  Why has Israel’s Eisenkot not named members of his images_collected=None content_len=471 best=False results=0
+  French billionaire Bollore slapped on entering cou images_collected=None content_len=496 best=False results=0
+  As Germany's far-right AfD prepares to govern its  images_collected=None content_len=515 best=False results=0
 
