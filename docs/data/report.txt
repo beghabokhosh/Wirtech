@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-07T10:50:12.186977Z
+WirTech scrape report — 2026-12-07T11:58:11.922399Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 15, 'Other': 28, 'Business': 14, 'Sports': 18, 'Entertainment': 11, 'Technology': 10, 'Science': 2, 'Health': 2}
+By category: {'Business': 14, 'World': 15, 'Other': 27, 'Sports': 20, 'Entertainment': 9, 'Science': 3, 'Health': 3, 'Technology': 9}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 236.05s
+Elapsed: 220.8s
 
 --- Debug ---
-Story: Euronews
+Story: Israel's Eisenkot says he's formed a government, v
+    FAIL https://www.axio
+    FAIL https://www.npr.org/2026/12/07/nx-
+Story: 2 years after Assad, Syria faces multiple crises a
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Malaysia says search for missing flight MH370 that
     FAIL https://www.euronew
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Gadi Eisenkot Says He Is Ready to Form New Governm
-    FAIL https://www.nytime
-Story: Norway government in last-minute budget talks to a
+    FAIL https://www.bbc.com/new
+Story: Norway's government limits future Arctic oil drill
     FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.bloomberg.com/new
 Story: Al Jazeera
     FAIL https://www.aljazeera.com/new
-    FAIL https://www.theguardian.com/world/2026/dec/07/houthi
+    FAIL https://www.reuter
+Story: Pakistan says huge car bomb used in mine attack, b
+    FAIL https://www.aljazeera.com/new
+    FAIL https://www.reuter
 Story: China touts new era of military capability at air 
     FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Pakistan accuses Indian spy agency of orchestratin
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Free-market Lisnard gains in French presidential r
     FAIL https://www.reuter
-Story: Newser
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.reuter
-Story: Hezbollah vows to continue protests against govern
-    FAIL https://www.euronew
-    FAIL https://www.aljazeera.com/feature
+    OK https://www.lemonde.fr/en/politic -> 725 chars img=0
 
-  Euronews images_collected=[] content_len=268 best=True results=1
-  Gadi Eisenkot Says He Is Ready to Form New Governm images_collected=None content_len=509 best=False results=0
-  Norway government in last-minute budget talks to a images_collected=[] content_len=268 best=True results=1
+  Israel's Eisenkot says he's formed a government, v images_collected=None content_len=481 best=False results=0
+  2 years after Assad, Syria faces multiple crises a images_collected=[] content_len=268 best=True results=1
+  Malaysia says search for missing flight MH370 that images_collected=None content_len=491 best=False results=0
 
