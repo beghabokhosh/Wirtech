@@ -1,39 +1,40 @@
-WirTech scrape report — 2026-12-07T04:09:40.256056Z
+WirTech scrape report — 2026-12-07T05:50:53.741773Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 100 (100%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 13, 'Other': 29, 'Sports': 32, 'Business': 7, 'Entertainment': 12, 'Technology': 4, 'Health': 2, 'Science': 1}
+By category: {'Business': 7, 'World': 15, 'Other': 31, 'Entertainment': 12, 'Sports': 27, 'Science': 2, 'Health': 2, 'Technology': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 333.16s
+Elapsed: 320.89s
 
 --- Debug ---
 Story: Israel’s Eisenkot says he has formed a new governm
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.cnn.com/2026/12/06/middleea
-Story: Al Jazeera
-    FAIL https://www.aljazeera.com/new
+    FAIL https://www.nytime
+Story: Riyadh's iconic Faisaliah Tower struck by drone in
+    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: India supertanker among vessels attacked off UAE o
+    FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Ukraine’s General Drapatyi Sees “No Reason” for Ta
     FAIL https://www.nytime
-    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Taiwan expects even greater Chinese pressure in Xi
     FAIL https://www.reuter
-    OK https://cwibc.co.id/en/taiwan- -> 4610 chars img=21
+    FAIL https://www.intellinew
 Story: A Wartime Middle East Is Learning the Limits of Am
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.wrmea.org/1993-march/other-voice
 Story: NPR
     FAIL https://www.npr.org/2026/12/06/nx-
-    FAIL https://www.bbc.com/new
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Pakistan accuses Indian spy agency of orchestratin
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Tanker struck by unidentified projectile off UAE's
-    FAIL https://www.reuter
 
   Israel’s Eisenkot says he has formed a new governm images_collected=[] content_len=268 best=True results=1
-  Al Jazeera images_collected=[] content_len=268 best=True results=1
-  Ukraine’s General Drapatyi Sees “No Reason” for Ta images_collected=None content_len=526 best=False results=0
+  Riyadh's iconic Faisaliah Tower struck by drone in images_collected=[] content_len=268 best=True results=1
+  India supertanker among vessels attacked off UAE o images_collected=[] content_len=268 best=True results=1
 
