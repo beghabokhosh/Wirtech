@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-08T09:07:48.109984Z
+WirTech scrape report — 2026-12-08T10:36:38.970744Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 18, 'Other': 31, 'Business': 11, 'Technology': 9, 'Health': 2, 'Entertainment': 12, 'Sports': 15, 'Science': 2}
+By category: {'Business': 11, 'World': 17, 'Other': 29, 'Science': 3, 'Technology': 8, 'Health': 3, 'Entertainment': 12, 'Sports': 17}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 230.42s
+Elapsed: 251.58s
 
 --- Debug ---
 Story: Israel's Eisenkot seeks to expand support after an
     FAIL https://www.reuter
-    FAIL https://www.aljazeera.com/new
-Story: Al Jazeera
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.theguardian.com/uk-new
-Story: Australia charges man who allegedly hired private 
-    FAIL https://www.cnbc.com/2026/12/08/au
+    FAIL https://www.nytime
+Story: Australian Arrested on Suspicion of Collecting Inf
+    FAIL https://www.nytime
+    FAIL https://www.bbc.com/new
+Story: Britain will ban children under 16 from social med
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.theguardian.com/uk-new
 Story: French billionaire Vincent Bollore slapped at open
     FAIL https://www.dw.com/en/vincent-bollore-
     FAIL https://www.reuter
+Story: German parties back unified candidate in state vot
+    FAIL https://www.aljazeera.com/new
+    FAIL https://www.bbc.com/new
 Story: Bodies of foreigners killed in Barrick mine attack
     FAIL https://www.reuter
-    OK https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261207_12074629.html -> 5915 chars img=7
-Story: A far-right party could govern a German state for 
+    FAIL https://www.nytime
+Story: Supreme Court will consider deportations of people
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
 Story: Ukraine war briefing: Zelenskyy claims ‘Russia now
     FAIL https://www.theguardian.com/world/2026/dec/08/ukraine-war-briefing-zel
     FAIL https://www.bbc.com/new
-Story: Supreme Court will consider deportations of people
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
-  Israel's Eisenkot seeks to expand support after an images_collected=None content_len=403 best=False results=0
-  Al Jazeera images_collected=None content_len=455 best=False results=0
-  Australia charges man who allegedly hired private  images_collected=[] content_len=268 best=True results=1
+  Israel's Eisenkot seeks to expand support after an images_collected=None content_len=469 best=False results=0
+  Australian Arrested on Suspicion of Collecting Inf images_collected=None content_len=536 best=False results=0
+  Britain will ban children under 16 from social med images_collected=[] content_len=268 best=True results=1
 
