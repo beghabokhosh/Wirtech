@@ -1,40 +1,39 @@
-WirTech scrape report — 2026-12-08T13:22:51.638767Z
+WirTech scrape report — 2026-12-08T14:45:31.802856Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 93 (93%)
+With full text: 92 (92%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 22, 'Other': 32, 'Business': 9, 'Technology': 5, 'Health': 5, 'Science': 5, 'Sports': 13, 'Entertainment': 9}
+By category: {'Business': 10, 'World': 20, 'Other': 32, 'Technology': 8, 'Science': 7, 'Entertainment': 11, 'Health': 5, 'Sports': 7}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 290.26s
+Elapsed: 239.54s
 
 --- Debug ---
 Story: Germany's AfD becomes first far-right party to lea
     FAIL https://www.dw.com/en/germany
-    FAIL https://www.cnn.com/2026/12/08/europe/afd-leader-win
-Story: Murderer swaps places with daughter to escape Belg
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.cnn.com/2026/12/07/europe/belgium-pri
-Story: British under-16 social media ban could cover 200 
+    FAIL https://www.nytime
+Story: Lawyer urges Belgian fugitive to surrender after s
     FAIL https://www.reuter
-    FAIL https://www.goodmorningamerica.com/new
+    FAIL https://www.cnn.com/2026/12/07/europe/belgium-pri
 Story: Eisenkot moves to form new Israeli government, but
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Britain will ban children under 16 from social med
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.reuter
+Story: French billionaire Vincent Bollore slapped at open
+    FAIL https://www.dw.com/en/vincent-bollore-
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Iranians take increasingly dismal view of their le
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Eisenkot Said to Reach Coalition Deal in Israel Wi
     FAIL https://www.nytime
-Story: Australia charges man who allegedly hired private 
-    FAIL https://www.cnbc.com/2026/12/08/au
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Carlson speaks with Iran’s Araghchi about war, nuc
     FAIL https://thehill.com/homenew
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Bodies of foreigners killed in Barrick mine attack
-    FAIL https://www.reuter
-Story: French billionaire Vincent Bolloré slapped inside 
-    FAIL https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?
-    FAIL https://www.reuter
 
-  Germany's AfD becomes first far-right party to lea images_collected=None content_len=505 best=False results=0
-  Murderer swaps places with daughter to escape Belg images_collected=None content_len=530 best=False results=0
-  British under-16 social media ban could cover 200  images_collected=None content_len=457 best=False results=0
+  Germany's AfD becomes first far-right party to lea images_collected=None content_len=528 best=False results=0
+  Lawyer urges Belgian fugitive to surrender after s images_collected=None content_len=593 best=False results=0
+  Eisenkot moves to form new Israeli government, but images_collected=[] content_len=268 best=True results=1
 
