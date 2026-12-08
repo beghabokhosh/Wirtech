@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-08T06:31:02.725072Z
+WirTech scrape report — 2026-12-08T08:00:46.244607Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 95 (95%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 18, 'Other': 20, 'Business': 19, 'Entertainment': 20, 'Technology': 14, 'Health': 9}
+By category: {'World': 16, 'Other': 32, 'Business': 12, 'Entertainment': 13, 'Sports': 16, 'Technology': 7, 'Health': 3, 'Science': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 220.1s
+Elapsed: 228.72s
 
 --- Debug ---
 Story: Israel's Eisenkot seeks to expand support after an
     FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: French billionaire Vincent Bolloré slapped inside 
-    FAIL https://news.google.com/rss/articles/CBMihAFBVV95cUxPalgxNzRQQnJmX25MO
-    FAIL https://www.reuter
-Story: German parties back unified candidate in state vot
     FAIL https://www.aljazeera.com/new
+Story: French billionaire Vincent Bollore slapped at open
+    FAIL https://www.dw.com/en/vincent-bollore-
+    FAIL https://www.reuter
+Story: A far-right party could govern a German state for 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.bbc.com/new
+Story: Supreme Court will consider deportations of people
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Britain to give Ukraine more long-range missiles, 
+    FAIL https://www.nbcnew
     FAIL https://www.bbc.com/new
 Story: Convicted murderer Jessica Lancini swaps places wi
     FAIL https://abc7.com/po
-    FAIL https://www.nytime
-Story: Britain to give Ukraine more long-range missiles, 
-    FAIL https://www.nbcnew
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Australian accountant arrested on suspicion of spy
-    FAIL https://www.reuter
     FAIL https://www.bbc.com/new
-Story: A new government could finally curb settler violen
-    FAIL https://www.time
-    FAIL https://www.thefp.com/p/the-gro
-Story: Malaysia deports 1,450 Myanmar nationals, includin
+Story: Australian man accused of spying for China charged
+    FAIL https://www.reuter
+    FAIL https://www.yahoo.com/new
+Story: Carney’s Liberals flip Conservative seat in a fres
+    FAIL https://www.politico.com/new
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
-  Israel's Eisenkot seeks to expand support after an images_collected=[] content_len=268 best=True results=1
-  French billionaire Vincent Bolloré slapped inside  images_collected=None content_len=457 best=False results=0
-  German parties back unified candidate in state vot images_collected=None content_len=510 best=False results=0
+  Israel's Eisenkot seeks to expand support after an images_collected=None content_len=455 best=False results=0
+  French billionaire Vincent Bollore slapped at open images_collected=None content_len=485 best=False results=0
+  A far-right party could govern a German state for  images_collected=[] content_len=268 best=True results=1
 
