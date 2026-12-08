@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-08T12:02:09.909929Z
+WirTech scrape report — 2026-12-08T13:22:51.638767Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 98 (98%)
+With full text: 93 (93%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 12, 'World': 19, 'Other': 30, 'Entertainment': 11, 'Technology': 7, 'Sports': 16, 'Science': 2, 'Health': 3}
+By category: {'World': 22, 'Other': 32, 'Business': 9, 'Technology': 5, 'Health': 5, 'Science': 5, 'Sports': 13, 'Entertainment': 9}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 242.38s
+Elapsed: 290.26s
 
 --- Debug ---
-Story: Israel's Eisenkot seeks to expand support after an
+Story: Germany's AfD becomes first far-right party to lea
+    FAIL https://www.dw.com/en/germany
+    FAIL https://www.cnn.com/2026/12/08/europe/afd-leader-win
+Story: Murderer swaps places with daughter to escape Belg
+    FAIL https://www.aljazeera.com/new
+    FAIL https://www.cnn.com/2026/12/07/europe/belgium-pri
+Story: British under-16 social media ban could cover 200 
     FAIL https://www.reuter
-    FAIL https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1RsTkNOY1BLY3ItM
-Story: Britain will ban children under 16 from social med
-    FAIL https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGs1allBaEhMTVVBd
-    FAIL https://www.kcra.com/article/britain-online-ban-teen
-Story: Australian Arrested on Suspicion of Collecting Inf
-    FAIL https://www.nytime
+    FAIL https://www.goodmorningamerica.com/new
+Story: Eisenkot moves to form new Israeli government, but
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: French billionaire Vincent Bollore slapped at open
-    FAIL https://www.dw.com/en/vincent-bollore-
-    FAIL https://www.yahoo.com/new
+    FAIL https://www.nytime
+Story: Australia charges man who allegedly hired private 
+    FAIL https://www.cnbc.com/2026/12/08/au
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Carlson speaks with Iran’s Araghchi about war, nuc
     FAIL https://thehill.com/homenew
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: German parties back unified candidate in state vot
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.cnn.com/2026/12/08/europe/afd-leader-win
 Story: Bodies of foreigners killed in Barrick mine attack
     FAIL https://www.reuter
-    FAIL https://www.nytime
-Story: Eisenkot faces renewed ultra-Orthodox pressure as 
-    FAIL https://www.ynetnew
-    FAIL https://www.nytime
+Story: French billionaire Vincent Bolloré slapped inside 
+    FAIL https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?
+    FAIL https://www.reuter
 
-  Israel's Eisenkot seeks to expand support after an images_collected=None content_len=432 best=False results=0
-  Britain will ban children under 16 from social med images_collected=None content_len=471 best=False results=0
-  Australian Arrested on Suspicion of Collecting Inf images_collected=[] content_len=268 best=True results=1
+  Germany's AfD becomes first far-right party to lea images_collected=None content_len=505 best=False results=0
+  Murderer swaps places with daughter to escape Belg images_collected=None content_len=530 best=False results=0
+  British under-16 social media ban could cover 200  images_collected=None content_len=457 best=False results=0
 
