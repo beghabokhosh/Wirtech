@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-08T16:03:08.679952Z
+WirTech scrape report — 2026-12-08T17:14:54.562568Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 94 (94%)
+With full text: 93 (93%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 16, 'World': 16, 'Other': 27, 'Science': 5, 'Technology': 8, 'Health': 8, 'Sports': 10, 'Entertainment': 10}
+By category: {'Business': 12, 'World': 15, 'Other': 28, 'Entertainment': 14, 'Technology': 10, 'Sports': 9, 'Health': 7, 'Science': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 274.56s
+Elapsed: 246.84s
 
 --- Debug ---
 Story: Germany's AfD becomes first far-right party to lea
     FAIL https://www.dw.com/en/germany
-    FAIL https://www.theguardian.com/world/2026/dec/08/ulrich-
+    FAIL https://www.axio
 Story: Convicted murderer escapes Belgian prison after sw
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.nytime
+Story: Britain to give Ukraine more long-range missiles, 
+    FAIL https://www.nbcnew
+    FAIL https://www.bbc.com/new
 Story: Up to 200 platforms face UK under-16 social media 
     FAIL https://www.reuter
-    FAIL https://www.nydailynew
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Eisenkot Said to Reach Coalition Deal With Key Ult
+    FAIL https://www.nytime
+    FAIL https://www.time
 Story: French billionaire Vincent Bollore slapped at open
     FAIL https://www.dw.com/en/vincent-bollore-
     FAIL https://www.reuter
-Story: Eisenkot Said to Reach Coalition Deal With Key Ult
-    FAIL https://www.nytime
-    FAIL https://www.haaretz.com/opinion/2026-12-08/ty-article-opinion/.premium
 Story: Iranians take increasingly dismal view of their le
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Carlson speaks with Iran’s Araghchi about war, nuc
     FAIL https://thehill.com/homenew
-    FAIL https://www.yahoo.com/new
-Story: China unveils new submarine hunting capabilities a
-    FAIL https://www.reuter
-    FAIL https://www.defen
+    FAIL https://www.bloomberg.com/new
 
-  Germany's AfD becomes first far-right party to lea images_collected=None content_len=526 best=False results=0
+  Germany's AfD becomes first far-right party to lea images_collected=None content_len=501 best=False results=0
   Convicted murderer escapes Belgian prison after sw images_collected=[] content_len=268 best=True results=1
-  Up to 200 platforms face UK under-16 social media  images_collected=None content_len=509 best=False results=0
+  Britain to give Ukraine more long-range missiles,  images_collected=None content_len=560 best=False results=0
 
