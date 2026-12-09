@@ -1,40 +1,41 @@
-WirTech scrape report — 2026-12-09T01:22:53.576242Z
+WirTech scrape report — 2026-12-09T02:44:39.771607Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 11, 'World': 12, 'Other': 28, 'Sports': 19, 'Health': 6, 'Technology': 5, 'Entertainment': 14, 'Science': 5}
+By category: {'Business': 13, 'World': 15, 'Other': 29, 'Sports': 11, 'Health': 7, 'Technology': 7, 'Entertainment': 13, 'Science': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 237.07s
+Elapsed: 225.99s
 
 --- Debug ---
-Story: China unveils new submarine hunting capabilities a
+Story: Syrians brave winter cold to celebrate two years s
     FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Al Jazeera
-    FAIL https://www.aljazeera.com/new
     FAIL https://www.nytime
 Story: Pakistan attacks Afghan site after terror attack o
     FAIL https://www.dw.com/en/paki
     FAIL https://www.reuter
+Story: China unveils new submarine hunting capabilities a
+    FAIL https://www.defen
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Nato countries can withstand Russian air strikes f
     FAIL https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?
+    FAIL https://www.bbc.com/new
+Story: Russia is targeting London's global finance hub, e
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.bbc.com/new
 Story: Russia Poses a Threat to All of Europe, Polish Lea
     FAIL https://www.nytime
     FAIL https://www.reuter
-Story: Russia is targeting London's global finance hub, e
+Story: Supreme Court will consider deportations of people
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
-Story: Supreme Court to hear arguments over Trump's "thir
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: AfD to lead Germany's first far-right state govern
-    FAIL https://www.reuter
+    OK https://www.lawdork.com/p/trump-admin-chain-refoulement-argument -> 5836 chars img=8
+Story: Germany's AfD becomes first far-right party to lea
+    FAIL https://www.dw.com/en/germany
     FAIL https://www.nytime
 
+  Syrians brave winter cold to celebrate two years s images_collected=None content_len=501 best=False results=0
+  Pakistan attacks Afghan site after terror attack o images_collected=None content_len=544 best=False results=0
   China unveils new submarine hunting capabilities a images_collected=[] content_len=268 best=True results=1
-  Al Jazeera images_collected=None content_len=511 best=False results=0
-  Pakistan attacks Afghan site after terror attack o images_collected=None content_len=488 best=False results=0
 
