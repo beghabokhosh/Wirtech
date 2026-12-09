@@ -1,40 +1,40 @@
-WirTech scrape report — 2026-12-08T23:00:50.184678Z
+WirTech scrape report — 2026-12-09T00:01:11.347808Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'World': 14, 'Other': 31, 'Entertainment': 13, 'Business': 7, 'Sports': 17, 'Health': 4, 'Science': 5, 'Technology': 9}
+By category: {'Business': 12, 'World': 16, 'Other': 27, 'Sports': 19, 'Entertainment': 13, 'Health': 4, 'Science': 5, 'Technology': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 294.53s
+Elapsed: 218.24s
 
 --- Debug ---
-Story: Al Jazeera
-    FAIL https://www.aljazeera.com/new
-    FAIL https://www.nytime
-Story: Far-right party takes power in a German state for 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nytime
-Story: Russia is targeting London's global finance hub, e
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
-Story: Afghanistan says it struck targets in Pakistan's B
+Story: Syrians brave winter cold to celebrate two years s
     FAIL https://www.reuter
-    FAIL https://www.dw.com/en/paki
+    FAIL https://www.nytime
+Story: Germany's AfD becomes first far-right party to lea
+    FAIL https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmx0SzBMRVJ0ZWE3b
+    FAIL https://www.nytime
+Story: Afghanistan claims retaliatory raids in Pakistan a
+    FAIL https://www.aljazeera.com/new
+    FAIL https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YU
 Story: Nato countries can withstand Russian air strikes f
-    FAIL https://www.ft.com/content/796863ea-f80e-49d4-be4f-fef64f0feb29?
+    FAIL https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnFSYkNIZHg5ZENHb
     FAIL https://www.bbc.com/new
 Story: Russia Poses a Threat to All of Europe, Polish Lea
     FAIL https://www.nytime
     FAIL https://www.reuter
+Story: Russia is targeting London's global finance hub, e
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.bbc.com/new
 Story: Supreme Court to hear arguments over Trump's "thir
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: US announces raft of new Iran sanctions, vows ‘dev
-    FAIL https://www.time
+Story: Bessent says Iran's economy is collapsing as fresh
+    FAIL https://www.reuter
     FAIL https://www.aljazeera.com/new
 
-  Al Jazeera images_collected=None content_len=475 best=False results=0
-  Far-right party takes power in a German state for  images_collected=[] content_len=268 best=True results=1
-  Russia is targeting London's global finance hub, e images_collected=[] content_len=268 best=True results=1
+  Syrians brave winter cold to celebrate two years s images_collected=None content_len=478 best=False results=0
+  Germany's AfD becomes first far-right party to lea images_collected=None content_len=435 best=False results=0
+  Afghanistan claims retaliatory raids in Pakistan a images_collected=None content_len=469 best=False results=0
 
