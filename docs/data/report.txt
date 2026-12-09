@@ -1,40 +1,41 @@
-WirTech scrape report — 2026-12-09T10:49:52.286274Z
+WirTech scrape report — 2026-12-09T12:37:23.846332Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 13, 'World': 11, 'Other': 31, 'Technology': 6, 'Health': 6, 'Entertainment': 16, 'Science': 4, 'Sports': 13}
+By category: {'Business': 17, 'World': 19, 'Other': 40, 'Technology': 13, 'Health': 7, 'Science': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 287.21s
+Elapsed: 291.72s
 
 --- Debug ---
+Story: Germany shaken as AfD wins post as state governor,
+    FAIL https://news.google.com/rss/articles/CBMingFBVV95cUxNOHB6OGRoa19aTjQyW
+    FAIL https://www.nytime
 Story: Saudi Kingdom Tower damaged, 13 injured in latest 
     FAIL https://www.reuter
-    FAIL https://www.wcvb.com/article/iran-houthi-rebel
-Story: Al Jazeera
+    FAIL https://www.nytime
+Story: 'We are outside of society,' says deportee as U.S.
+    FAIL https://www.npr.org/2026/12/09/nx-
+    FAIL https://www.nytime
+Story: US announces raft of new Iran sanctions, vows ‘dev
+    FAIL https://www.time
+    FAIL https://www.foxbu
+Story: Syrians mark second anniversary of revolution, but
     FAIL https://www.aljazeera.com/new
+    FAIL https://www.npr.org/2026/12/09/nx-
 Story: CIA downplayed Havana syndrome medical findings, H
     FAIL https://www.theguardian.com/world/2026/dec/09/havana-
-    FAIL https://www.bbc.com/new
+    FAIL https://www.npr.org/2026/12/09/nx-
 Story: Israel is one vote away from a post-Netanyahu era.
     FAIL https://www.cnbc.com/2026/12/09/i
-    FAIL https://www.aljazeera.com/new
-Story: Supreme Court to weigh Trump administration deport
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nbcnew
-Story: Germany's AfD becomes first far-right party to lea
-    FAIL https://www.dw.com/en/germany
-    FAIL https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanRtdFFpQkNYaGpPZ
+    FAIL https://www.vox.com/politic
 Story: Reuters
     FAIL https://www.reuter
-    FAIL https://www.bbc.com/new
-Story: US announces raft of new Iran sanctions, vows ‘dev
-    FAIL https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDkzb0JLclFwenQ1O
-    FAIL https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGQzWGxuZFFYLU55Z
+    FAIL https://www.nytime
 
-  Saudi Kingdom Tower damaged, 13 injured in latest  images_collected=None content_len=533 best=False results=0
-  Al Jazeera images_collected=None content_len=486 best=False results=0
-  CIA downplayed Havana syndrome medical findings, H images_collected=None content_len=519 best=False results=0
+  Germany shaken as AfD wins post as state governor, images_collected=None content_len=467 best=False results=0
+  Saudi Kingdom Tower damaged, 13 injured in latest  images_collected=None content_len=600 best=False results=0
+  'We are outside of society,' says deportee as U.S. images_collected=None content_len=548 best=False results=0
 
