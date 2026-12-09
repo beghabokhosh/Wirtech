@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-09T16:46:10.320043Z
+WirTech scrape report — 2026-12-09T18:20:52.455223Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 94 (94%)
+With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 15, 'World': 14, 'Other': 30, 'Entertainment': 11, 'Health': 8, 'Technology': 7, 'Sports': 12, 'Science': 3}
+By category: {'Business': 21, 'World': 14, 'Other': 20, 'Entertainment': 19, 'Sports': 16, 'Technology': 10}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 252.86s
+Elapsed: 269.66s
 
 --- Debug ---
-Story: Houthi Attack on Kingdom Tower in Saudi Arabia Inj
-    FAIL https://www.nytime
-    FAIL https://www.democracynow.org/2026/12/9/headline
+Story: 13 Injured in Houthi Attack on Iconic Saudi Skyscr
+    FAIL https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1R0MDcwNjBaeXlOc
+    FAIL https://www.reuter
 Story: Listen Live: Supreme Court hears arguments on Trum
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWEZxb0VHRkJucnhwY
     FAIL https://www.nytime
-Story: Germany shaken as AfD wins post as state governor,
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
 Story: New US sanctions on Iran’s oil trade: What are the
     FAIL https://www.aljazeera.com/new
-    FAIL https://www.foxbu
+    FAIL https://www.cnbc.com/2026/12/08/be
+Story: Andrew Tate charged in U.K. with sex offenses agai
+    FAIL https://www.nbcnew
+    FAIL https://www.bbc.com/new
 Story: CNN
-    FAIL https://www.cnn.com/2026/12/09/europe/ukraine-war-zelen
+    FAIL https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqb
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Andrew Tate charged with four counts of sexual act
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.cnn.com/2026/12/09/uk/andrew-tate-further-charge
 Story: NPR
     FAIL https://www.npr.org/2026/12/09/nx-
-    FAIL https://www.aljazeera.com/new
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Financial Times
     FAIL https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Germany shaken as AfD wins post as state governor,
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nytime
 
-  Houthi Attack on Kingdom Tower in Saudi Arabia Inj images_collected=None content_len=525 best=False results=0
-  Listen Live: Supreme Court hears arguments on Trum images_collected=[] content_len=268 best=True results=1
-  Germany shaken as AfD wins post as state governor, images_collected=[] content_len=268 best=True results=1
+  13 Injured in Houthi Attack on Iconic Saudi Skyscr images_collected=None content_len=500 best=False results=0
+  Listen Live: Supreme Court hears arguments on Trum images_collected=None content_len=600 best=False results=0
+  New US sanctions on Iran’s oil trade: What are the images_collected=None content_len=519 best=False results=0
 
