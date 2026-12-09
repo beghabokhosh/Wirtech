@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-09T21:10:16.838728Z
+WirTech scrape report — 2026-12-09T22:43:07.757431Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 99 (99%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 13, 'World': 12, 'Other': 28, 'Health': 9, 'Technology': 8, 'Entertainment': 17, 'Sports': 10, 'Science': 3}
+By category: {'World': 12, 'Other': 27, 'Science': 3, 'Entertainment': 21, 'Business': 9, 'Health': 6, 'Sports': 14, 'Technology': 8}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 310.92s
+Elapsed: 230.92s
 
 --- Debug ---
 Story: Supreme Court scrutinizes Trump’s policy of deport
     FAIL https://www.nbcnew
     FAIL https://www.nytime
-Story: Andrew Tate faces further sex offence charges in U
-    FAIL https://www.reuter
-    FAIL https://www.bbc.com/new
-Story: Russian military claims troops are closing in on a
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nbcnew
-Story: Hacks on water facilities more widespread than pre
-    FAIL https://www.npr.org/2026/12/09/nx-
-    OK https://www.wired.com/ -> 8543 chars img=64
-Story: Nobel laureate ‘almost’ certain Israeli leaders wi
-    FAIL https://www.aljazeera.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Zelensky says Trump administration doesn’t want Uk
     FAIL https://meduza.io/en/feature/2026/12/09/zelen
     FAIL https://www.cnn.com/2026/12/09/europe/ukraine-war-zelen
+Story: Hacks on water facilities more widespread than pre
+    FAIL https://www.npr.org/2026/12/09/nx-
+    FAIL https://www.drago
+Story: Russian military claims troops are closing in on a
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nbcnew
 Story: Germany: Merz vows to protect rights of everyone, 
     FAIL https://www.dw.com/en/germany-merz-vow
     FAIL https://www.nytime
-Story: A 99-story skyscraper is struck as Houthis attack 
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: 8 People Killed in ‘Major’ Ukrainian Strike on Tag
+    FAIL https://www.themo
+    FAIL https://www.france24.com/en/europe/20261209-ukrainian-air-
+Story: Israel's Eisenkot set to oust Netanyahu after seal
+    FAIL https://www.reuter
     FAIL https://www.nytime
+Story: Syrians mark second anniversary of revolution, but
+    FAIL https://www.aljazeera.com/new
+    FAIL https://www.npr.org/2026/12/09/nx-
 
-  Supreme Court scrutinizes Trump’s policy of deport images_collected=None content_len=535 best=False results=0
-  Andrew Tate faces further sex offence charges in U images_collected=None content_len=457 best=False results=0
-  Russian military claims troops are closing in on a images_collected=[] content_len=268 best=True results=1
+  Supreme Court scrutinizes Trump’s policy of deport images_collected=None content_len=568 best=False results=0
+  Zelensky says Trump administration doesn’t want Uk images_collected=None content_len=536 best=False results=0
+  Hacks on water facilities more widespread than pre images_collected=None content_len=561 best=False results=0
 
