@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-10T00:02:17.009286Z
+WirTech scrape report — 2026-12-10T01:41:20.844055Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 10, 'World': 9, 'Other': 30, 'Health': 6, 'Technology': 6, 'Sports': 17, 'Entertainment': 19, 'Science': 3}
+By category: {'Business': 10, 'World': 8, 'Other': 33, 'Sports': 15, 'Entertainment': 18, 'Health': 10, 'Technology': 4, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 263.66s
+Elapsed: 264.42s
 
 --- Debug ---
 Story: Supreme Court Justices Appear Skeptical of Trump’s
     FAIL https://www.nytime
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Politico
+    FAIL https://www.politico.com/new
+    FAIL https://thehill.com/policy/international/6270330-rubio-pre
 Story: Hacks on water facilities more widespread than pre
     FAIL https://www.npr.org/2026/12/09/nx-
     FAIL https://www.drago
-Story: Politico
-    FAIL https://www.politico.com/new
+Story: Ginette Kolinka, France’s most prominent remaining
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: 8 People Killed in ‘Major’ Ukrainian Strike on Tag
-    FAIL https://www.themo
-    FAIL https://www.france24.com/en/europe/20261209-ukrainian-air-
 Story: Israel's Eisenkot set to oust Netanyahu after seal
-    FAIL https://www.reuter
-    FAIL https://www.nytime
-Story: Germany: Merz vows to protect rights of everyone, 
-    FAIL https://www.dw.com/en/germany-merz-vow
-    FAIL https://www.nytime
+    FAIL https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ
+    FAIL https://www.cbc.ca/new
 Story: A 99-story skyscraper is struck as Houthis attack 
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nbcnew
+Story: Deadly Ukrainian air strike hits Russian port city
+    FAIL https://www.france24.com/en/europe/20261209-ukrainian-air-
+    FAIL https://www.yahoo.com/new
+Story: Merz denies his conservatives helped elect far-rig
+    FAIL https://www.politico.eu/article/germany-friedrich-merz-denie
     FAIL https://www.nytime
-Story: NPR
-    FAIL https://www.npr.org/2026/12/09/nx-
-    FAIL https://www.aljazeera.com/new
 
   Supreme Court Justices Appear Skeptical of Trump’s images_collected=[] content_len=268 best=True results=1
+  Politico images_collected=None content_len=444 best=False results=0
   Hacks on water facilities more widespread than pre images_collected=None content_len=561 best=False results=0
-  Politico images_collected=[] content_len=268 best=True results=1
 
