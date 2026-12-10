@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-10T20:30:02.004079Z
+WirTech scrape report — 2026-12-10T21:55:11.001160Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 98 (98%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 15, 'World': 17, 'Other': 31, 'Sports': 13, 'Entertainment': 8, 'Technology': 6, 'Science': 4, 'Health': 6}
+By category: {'Business': 13, 'World': 16, 'Other': 26, 'Entertainment': 11, 'Sports': 18, 'Technology': 6, 'Health': 9, 'Science': 1}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 246.08s
+Elapsed: 301.11s
 
 --- Debug ---
-Story: Putin on Ukraine war, the Russian economy and rela
-    FAIL https://www.reuter
+Story: Israel’s Parliament to Vote on New Government That
     FAIL https://www.nytime
-Story: Navi Pillay, a Nobel Peace Laureate, Condemns U.S.
-    FAIL https://www.nytime
+    FAIL https://www.nbcnew
+Story: Putin boasts of nuclear might and Ukraine advances
+    FAIL https://www.nbcnew
+    FAIL https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-w
+Story: Nobel Peace Prize winner Pillay condemns US and Ru
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Israel will have a new prime minister if parliamen
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nytime
 Story: Vladimir Putin vows to expand Crimea corridor and 
     FAIL https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?
-    FAIL https://www.dw.com/en/how-ru
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Greetings from a Nairobi market, where the West's 
     FAIL https://www.npr.org/2026/12/10/g-
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Tanker Owners Grow Increasingly Wary of Transfers 
-    FAIL https://oilprice.com/Late
-    FAIL https://www.bloomberg.com/opinion/article
-Story: For the first time, the UK has banned citizens of 
-    FAIL https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3c
-    FAIL https://www.bbc.com/new
 Story: Hunt for killer tiger intensifies in India as the 
-    FAIL https://news.google.com/rss/articles/CBMidEFVX3lxTE5iTkRJRHhfaU85QmFPT
-    FAIL https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmpxdnVTMi16M19Ib
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nytime
+Story: Brussels stunned as 'toxic Spanish politics' derai
+    FAIL https://www.euronew
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Canada Will Create Its First Foreign Spy Agency, C
+    FAIL https://www.nytime
+    FAIL https://www.bbc.com/new
 
-  Putin on Ukraine war, the Russian economy and rela images_collected=None content_len=491 best=False results=0
-  Navi Pillay, a Nobel Peace Laureate, Condemns U.S. images_collected=[] content_len=268 best=True results=1
-  Israel will have a new prime minister if parliamen images_collected=[] content_len=268 best=True results=1
+  Israel’s Parliament to Vote on New Government That images_collected=None content_len=526 best=False results=0
+  Putin boasts of nuclear might and Ukraine advances images_collected=None content_len=579 best=False results=0
+  Nobel Peace Prize winner Pillay condemns US and Ru images_collected=[] content_len=268 best=True results=1
 
