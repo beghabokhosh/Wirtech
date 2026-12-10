@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-10T07:53:14.294316Z
+WirTech scrape report — 2026-12-10T10:04:48.641139Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 12, 'World': 13, 'Other': 33, 'Sports': 21, 'Health': 7, 'Entertainment': 11, 'Science': 3}
+By category: {'Business': 15, 'World': 15, 'Other': 30, 'Sports': 16, 'Technology': 5, 'Entertainment': 11, 'Health': 6, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 230.41s
+Elapsed: 295.75s
 
 --- Debug ---
-Story: China’s ‘new-type conventional submarine’ gives gl
-    FAIL https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlZZVi1qNnRLZHQxS
+Story: China flexes military muscle at Zhuhai air show as
+    FAIL https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtV
     FAIL https://www.theguardian.com/world/2026/dec/10/china-air
-Story: Humanoid robot soldier wows China air show, but co
-    FAIL https://www.reuter
-    FAIL https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDl1UlpINV9teEJWL
-Story: Japan's military buildup reaches an island paradis
-    FAIL https://www.reuter
-    FAIL https://www.mundoamerica.com/new
-Story: Saudi Arabia’s Powerful Prince Stays in Shadows as
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nytime
-Story: Coalition deal indicates Eisenkot will act to rein
-    FAIL https://www.time
-    FAIL https://www.reuter
 Story: Supreme Court wrestles with Trump’s 3rd-country de
     FAIL https://www.politico.com/new
-    FAIL https://www.nytime
+    FAIL https://news.google.com/rss/articles/CBMihwFBVV95cUxQaWM3TnZBRkJwMXlPN
+Story: Saudi Arabia’s Powerful Prince Stays in Shadows as
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Vietnam opens its biggest defence fair to seek big
     FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Canada unveils new foreign policy to cut US relian
+Story: Australia calls for global response to wave of AI-
+    FAIL https://www.reuter
+    FAIL https://www.abc.net.au/new
+Story: Coalition deal indicates Eisenkot will act to rein
+    FAIL https://www.time
+    FAIL https://www.reuter
+Story: Houthis strike central Riyadh with direct hit on S
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.theguardian.com/world/2026/dec/09/canada-north-
+    FAIL https://www.nytime
+Story: Putin faces Russian public as questions mount over
+    FAIL https://www.nbcnew
+    FAIL https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWZLWGhPalNNMXV0U
 
-  China’s ‘new-type conventional submarine’ gives gl images_collected=None content_len=545 best=False results=0
-  Humanoid robot soldier wows China air show, but co images_collected=None content_len=475 best=False results=0
-  Japan's military buildup reaches an island paradis images_collected=None content_len=405 best=False results=0
+  China flexes military muscle at Zhuhai air show as images_collected=None content_len=561 best=False results=0
+  Supreme Court wrestles with Trump’s 3rd-country de images_collected=None content_len=493 best=False results=0
+  Saudi Arabia’s Powerful Prince Stays in Shadows as images_collected=[] content_len=268 best=True results=1
 
