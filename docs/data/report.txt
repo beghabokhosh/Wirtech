@@ -1,39 +1,41 @@
-WirTech scrape report — 2026-12-10T05:43:40.049557Z
+WirTech scrape report — 2026-12-10T07:53:14.294316Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 11, 'World': 14, 'Other': 32, 'Sports': 17, 'Entertainment': 8, 'Health': 7, 'Technology': 8, 'Science': 3}
+By category: {'Business': 12, 'World': 13, 'Other': 33, 'Sports': 21, 'Health': 7, 'Entertainment': 11, 'Science': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 226.89s
+Elapsed: 230.41s
 
 --- Debug ---
-Story: Supreme Court Justices Appear Skeptical of Trump’s
-    FAIL https://www.nytime
-Story: Insight: Japan's rearmament reaches an island para
-    FAIL https://www.reuter
-    FAIL https://www.mundoamerica.com/new
+Story: China’s ‘new-type conventional submarine’ gives gl
+    FAIL https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlZZVi1qNnRLZHQxS
+    FAIL https://www.theguardian.com/world/2026/dec/10/china-air
 Story: Humanoid robot soldier wows China air show, but co
     FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDl1UlpINV9teEJWL
+Story: Japan's military buildup reaches an island paradis
+    FAIL https://www.reuter
+    FAIL https://www.mundoamerica.com/new
 Story: Saudi Arabia’s Powerful Prince Stays in Shadows as
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.nytime
-Story: DW.com
-    FAIL https://www.dw.com/en/i
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Ukraine’s Radical Idea for Arming Its Military: Le
+Story: Coalition deal indicates Eisenkot will act to rein
+    FAIL https://www.time
+    FAIL https://www.reuter
+Story: Supreme Court wrestles with Trump’s 3rd-country de
+    FAIL https://www.politico.com/new
+    FAIL https://www.nytime
+Story: Vietnam opens its biggest defence fair to seek big
+    FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Canada unveils new foreign policy to cut US relian
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.theguardian.com/world/2026/dec/09/canada-north-
-Story: Politico
-    FAIL https://www.politico.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
-  Supreme Court Justices Appear Skeptical of Trump’s images_collected=None content_len=600 best=False results=0
-  Insight: Japan's rearmament reaches an island para images_collected=None content_len=408 best=False results=0
-  Humanoid robot soldier wows China air show, but co images_collected=[] content_len=268 best=True results=1
+  China’s ‘new-type conventional submarine’ gives gl images_collected=None content_len=545 best=False results=0
+  Humanoid robot soldier wows China air show, but co images_collected=None content_len=475 best=False results=0
+  Japan's military buildup reaches an island paradis images_collected=None content_len=405 best=False results=0
 
