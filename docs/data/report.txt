@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-10T13:44:38.936889Z
+WirTech scrape report — 2026-12-10T15:46:17.388394Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 19, 'World': 17, 'Other': 29, 'Technology': 8, 'Sports': 11, 'Science': 4, 'Health': 3, 'Entertainment': 9}
+By category: {'World': 19, 'Other': 28, 'Business': 17, 'Entertainment': 5, 'Sports': 13, 'Science': 6, 'Technology': 7, 'Health': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 310.44s
+Elapsed: 305.3s
 
 --- Debug ---
-Story: Netanyahu on the brink with Israeli parliament set
-    FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Putin boasts of nuclear might and Ukraine advances
     FAIL https://www.nbcnew
-    FAIL https://www.cnn.com/2026/12/10/europe/putin-annual-pre
-Story: Ahead of Nobel ceremony, Pillay sees an ‘almost ce
-    FAIL https://www.time
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: China flexes military muscle at Zhuhai air show as
+    FAIL https://www.nytime
+Story: Israel’s parliament to vote on new government with
+    FAIL https://www.theguardian.com/world/live/2026/dec/10/i
+    FAIL https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4S
+Story: Nobel Peace Prize laureate Pillay says living thro
     FAIL https://www.reuter
-    FAIL https://www.theguardian.com/world/2026/dec/10/china-air
+    FAIL https://www.democracynow.org/2026/12/10/headline
+Story: For the first time, the UK has banned citizens of 
+    FAIL https://www.cnn.com/2026/12/10/africa/uk-ban
+    FAIL https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQndvcndwVEJ4aGZrO
+Story: Iran grapples with wave of alcohol-related deaths 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.democrata.e
+Story: Russian investigative journalist sentenced to 5 ye
+    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Crocodiles used to disappear victims of powerful g
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.reuter
+    FAIL https://www.bbc.com/new
 Story: Drone Strikes in the Black Sea Imperil Civilian Sh
     FAIL https://www.nytime
-    FAIL https://www.bta.bg/en/new
-Story: Australia calls for global response to wave of AI-
-    FAIL https://www.reuter
-    FAIL https://www.abc.net.au/new
-Story: Vietnam opens its biggest defence fair to seek big
-    FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.euronew
 
-  Netanyahu on the brink with Israeli parliament set images_collected=[] content_len=268 best=True results=1
-  Putin boasts of nuclear might and Ukraine advances images_collected=None content_len=538 best=False results=0
-  Ahead of Nobel ceremony, Pillay sees an ‘almost ce images_collected=[] content_len=268 best=True results=1
+  Putin boasts of nuclear might and Ukraine advances images_collected=None content_len=530 best=False results=0
+  Israel’s parliament to vote on new government with images_collected=None content_len=555 best=False results=0
+  Nobel Peace Prize laureate Pillay says living thro images_collected=None content_len=463 best=False results=0
 
