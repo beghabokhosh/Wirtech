@@ -1,39 +1,39 @@
-WirTech scrape report — 2026-12-10T03:43:43.029915Z
+WirTech scrape report — 2026-12-10T05:43:40.049557Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 12, 'World': 9, 'Other': 31, 'Sports': 19, 'Technology': 7, 'Entertainment': 9, 'Science': 3, 'Health': 10}
+By category: {'Business': 11, 'World': 14, 'Other': 32, 'Sports': 17, 'Entertainment': 8, 'Health': 7, 'Technology': 8, 'Science': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 238.55s
+Elapsed: 226.89s
 
 --- Debug ---
 Story: Supreme Court Justices Appear Skeptical of Trump’s
     FAIL https://www.nytime
-Story: On eve of coalition vote, hundreds protest Eisenko
-    FAIL https://www.time
-    FAIL https://www.cnn.com/2026/12/09/middleea
-Story: A 99-story skyscraper is struck as Houthis attack 
+Story: Insight: Japan's rearmament reaches an island para
+    FAIL https://www.reuter
+    FAIL https://www.mundoamerica.com/new
+Story: Humanoid robot soldier wows China air show, but co
+    FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nbcnew
+Story: Saudi Arabia’s Powerful Prince Stays in Shadows as
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nytime
+Story: DW.com
+    FAIL https://www.dw.com/en/i
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Ukraine’s Radical Idea for Arming Its Military: Le
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Politico
-    FAIL https://www.politico.com/new
-    FAIL https://thehill.com/policy/international/6270330-rubio-pre
 Story: Canada unveils new foreign policy to cut US relian
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.theguardian.com/world/2026/dec/09/canada-north-
-Story: EU to target magnets, inverters as first step to c
-    FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: NPR
-    FAIL https://www.npr.org/2026/12/09/nx-
+Story: Politico
+    FAIL https://www.politico.com/new
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
   Supreme Court Justices Appear Skeptical of Trump’s images_collected=None content_len=600 best=False results=0
-  On eve of coalition vote, hundreds protest Eisenko images_collected=None content_len=542 best=False results=0
-  A 99-story skyscraper is struck as Houthis attack  images_collected=[] content_len=268 best=True results=1
+  Insight: Japan's rearmament reaches an island para images_collected=None content_len=408 best=False results=0
+  Humanoid robot soldier wows China air show, but co images_collected=[] content_len=268 best=True results=1
 
