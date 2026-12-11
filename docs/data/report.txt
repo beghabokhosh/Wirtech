@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-11T17:35:39.651968Z
+WirTech scrape report — 2026-12-11T19:17:01.145336Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 94 (94%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 14, 'World': 18, 'Other': 26, 'Health': 10, 'Technology': 4, 'Science': 5, 'Sports': 19, 'Entertainment': 4}
+By category: {'Business': 12, 'World': 12, 'Other': 26, 'Health': 10, 'Sports': 20, 'Technology': 6, 'Entertainment': 11, 'Science': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 258.8s
+Elapsed: 247.37s
 
 --- Debug ---
-Story: Israel's new prime minister Eisenkot likely to vis
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Eisenkot pledges a ‘new chapter for Israel’ as wor
+    FAIL https://www.euronew
     FAIL https://www.reuter
+Story: Trump says Putin agreed to ‘Holiday Ceasefire’ in 
+    FAIL https://www.cnbc.com/2026/12/11/trump-putin-ru
+    FAIL https://www.cnn.com/2026/12/11/politic
+Story: Car explodes in central Kyiv, killing 4 people, in
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explo
 Story: Punch, the orphaned monkey in Japan that moved man
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.nytime
 Story: Harry and Meghan among millions whose passport dat
     FAIL https://www.reuter
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Car Bomb Explodes in Kyiv, a New Type of Attack in
-    FAIL https://www.nytime
-    FAIL https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explo
 Story: Japan sets $410 billion defence plan as US presses
-    FAIL https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rc
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Zelenskyy says Russia is boosting its forces near 
-    FAIL https://news.google.com/rss/articles/CBMiqAFBVV95cUxQendxRTBodE5RamxCT
-    FAIL https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUE5GdU9FeVRfelRXR
+    FAIL https://www.reuter
+    FAIL https://www.nbcnew
 Story: Businessman linked to coal baron becomes Indonesia
     FAIL https://www.ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?
-    FAIL https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjN1MDBTWHBnemczM
-Story: India deploys drones, elephants and special forces
-    FAIL https://www.reuter
+    FAIL https://www.npr.org/2026/12/11/g-
+Story: Putin Says Russia Is Adding Weapons to NATO’s Bord
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.reuter
 
-  Israel's new prime minister Eisenkot likely to vis images_collected=[] content_len=268 best=True results=1
-  Punch, the orphaned monkey in Japan that moved man images_collected=[] content_len=268 best=True results=1
-  Harry and Meghan among millions whose passport dat images_collected=[] content_len=268 best=True results=1
+  Eisenkot pledges a ‘new chapter for Israel’ as wor images_collected=None content_len=494 best=False results=0
+  Trump says Putin agreed to ‘Holiday Ceasefire’ in  images_collected=None content_len=524 best=False results=0
+  Car explodes in central Kyiv, killing 4 people, in images_collected=[] content_len=268 best=True results=1
 
