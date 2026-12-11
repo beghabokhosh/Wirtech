@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-11T14:20:40.024913Z
+WirTech scrape report — 2026-12-11T16:05:00.194798Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 96 (96%)
+With full text: 94 (94%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 13, 'World': 23, 'Other': 30, 'Health': 7, 'Sports': 9, 'Technology': 5, 'Entertainment': 9, 'Science': 4}
+By category: {'Business': 16, 'World': 16, 'Other': 31, 'Entertainment': 4, 'Sports': 16, 'Technology': 5, 'Health': 7, 'Science': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 278.15s
+Elapsed: 324.71s
 
 --- Debug ---
-Story: Axios
-    FAIL https://www.axio
+Story: The Hill
+    FAIL https://thehill.com/homenew
     FAIL https://www.reuter
-Story: Punch the monkey, who won hearts for bonding with 
-    FAIL https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-die
-    FAIL https://www.cnn.com/2026/12/11/a
-Story: Car Bomb Explodes in Kyiv, a New Type of Attack in
-    FAIL https://www.nytime
-    FAIL https://www.theguardian.com/world/2026/dec/11/
 Story: Harry and Meghan among millions whose passport dat
     FAIL https://www.reuter
     FAIL https://www.cnn.com/2026/12/11/world/harry-meghan-pa
-Story: Escaped killer tiger becomes India’s latest intern
-    FAIL https://www.cnn.com/2026/12/11/a
-    FAIL https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtd
-Story: Politician who replaced murdered daughter on ballo
-    FAIL https://news.google.com/rss/articles/CBMinwFBVV95cUxPSks5akx4R3ZNXzBUN
-    FAIL https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHZsR3dPTkhCOXl6U
-Story: Putin’s war in Ukraine and his economy is in troub
-    FAIL https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnFQRmhTVUl0Z2NXR
-    FAIL https://news.google.com/rss/articles/CBMirAFBVV95cUxPczA1M1NzNy1ONEMzY
-Story: POLITICO.eu
-    FAIL https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzJqQXdHbmhvWnkyQ
+Story: Punch the monkey, who won hearts for bonding with 
+    FAIL https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-die
+    FAIL https://www.nytime
+Story: Car explodes in central Kyiv, killing 4 people, in
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explo
+Story: Zelenskyy says Russia is boosting its forces near 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.reuter
+Story: India deploys drones, elephants and special forces
+    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Israel’s New Government Vows to Reinstate Key Tool
+    FAIL https://www.nytime
+    FAIL https://www.time
+Story: Australia Under Siege as Cyberattacks Spread to Ba
+    FAIL https://www.nytime
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
-  Axios images_collected=None content_len=443 best=False results=0
-  Punch the monkey, who won hearts for bonding with  images_collected=None content_len=502 best=False results=0
-  Car Bomb Explodes in Kyiv, a New Type of Attack in images_collected=None content_len=508 best=False results=0
+  The Hill images_collected=None content_len=427 best=False results=0
+  Harry and Meghan among millions whose passport dat images_collected=None content_len=583 best=False results=0
+  Punch the monkey, who won hearts for bonding with  images_collected=None content_len=581 best=False results=0
 
