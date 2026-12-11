@@ -1,39 +1,39 @@
-WirTech scrape report — 2026-12-11T00:42:11.414246Z
+WirTech scrape report — 2026-12-11T02:52:33.697147Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 99 (99%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 15, 'World': 19, 'Other': 30, 'Sports': 19, 'Entertainment': 9, 'Health': 3, 'Technology': 5}
+By category: {'Business': 17, 'World': 12, 'Other': 29, 'Sports': 19, 'Technology': 8, 'Entertainment': 9, 'Science': 2, 'Health': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 243.43s
+Elapsed: 244.93s
 
 --- Debug ---
-Story: Gadi Eisenkot is Israel’s new leader, winning key 
-    FAIL https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyc
+Story: Axios
+    FAIL https://www.axio
     FAIL https://www.nytime
 Story: Flaunting Nuclear Might, Putin Warns Europe of Ris
     FAIL https://www.nytime
     FAIL https://www.cnn.com/2026/12/10/europe/putin-annual-pre
-Story: Russian ballistic missiles rock Kyiv, key infrastr
-    FAIL https://kyivindependent.com/ru
-    FAIL https://www.npr.org/2026/12/09/nx-
-Story: Zelenskyy says Russia is preparing more disruption
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Nobel Peace Prize winner Pillay condemns US and Ru
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Canada Will Create Its First Foreign Spy Agency, C
     FAIL https://www.nytime
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.cnn.com/2026/12/10/america
 Story: Greetings from a Nairobi market, where the West's 
     FAIL https://www.npr.org/2026/12/10/g-
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Hunt for killer tiger intensifies in India as the 
+Story: Nobel Peace Prize winner Pillay condemns US and Ru
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.bbc.com/new
+Story: Brussels stunned as 'toxic Spanish politics' derai
+    FAIL https://www.euronew
+    FAIL https://www.reuter
+Story: Reuters
+    FAIL https://www.reuter
+Story: Major Sunni Hezbollah ally says Christians will pa
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.aljazeera.com/new
 
-  Gadi Eisenkot is Israel’s new leader, winning key  images_collected=None content_len=485 best=False results=0
-  Flaunting Nuclear Might, Putin Warns Europe of Ris images_collected=None content_len=559 best=False results=0
-  Russian ballistic missiles rock Kyiv, key infrastr images_collected=None content_len=591 best=False results=0
+  Axios images_collected=None content_len=506 best=False results=0
+  Flaunting Nuclear Might, Putin Warns Europe of Ris images_collected=None content_len=537 best=False results=0
+  Canada Will Create Its First Foreign Spy Agency, C images_collected=None content_len=508 best=False results=0
 
