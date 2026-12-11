@@ -1,40 +1,41 @@
-WirTech scrape report — 2026-12-11T19:17:01.145336Z
+WirTech scrape report — 2026-12-11T20:49:56.788623Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 94 (94%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 12, 'World': 12, 'Other': 26, 'Health': 10, 'Sports': 20, 'Technology': 6, 'Entertainment': 11, 'Science': 3}
+By category: {'Business': 13, 'World': 16, 'Other': 31, 'Sports': 10, 'Health': 7, 'Entertainment': 14, 'Technology': 6, 'Science': 3}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 247.37s
+Elapsed: 249.17s
 
 --- Debug ---
-Story: Eisenkot pledges a ‘new chapter for Israel’ as wor
-    FAIL https://www.euronew
+Story: Reuters
     FAIL https://www.reuter
-Story: Trump says Putin agreed to ‘Holiday Ceasefire’ in 
-    FAIL https://www.cnbc.com/2026/12/11/trump-putin-ru
-    FAIL https://www.cnn.com/2026/12/11/politic
-Story: Car explodes in central Kyiv, killing 4 people, in
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explo
-Story: Punch, the orphaned monkey in Japan that moved man
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Harry and Meghan among millions whose passport dat
-    FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.economi
+Story: What Was the Cause of Death for Punch, the Beloved
+    FAIL https://www.today.com/health/new
+    FAIL https://www.nytime
+Story: Car Bomb Attack, a First in Kyiv, Unnerves Ukraine
+    FAIL https://www.nytime
+    FAIL https://www.economi
 Story: Japan sets $410 billion defence plan as US presses
     FAIL https://www.reuter
     FAIL https://www.nbcnew
-Story: Businessman linked to coal baron becomes Indonesia
-    FAIL https://www.ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?
-    FAIL https://www.npr.org/2026/12/11/g-
-Story: Putin Says Russia Is Adding Weapons to NATO’s Bord
+Story: Harry and Meghan among millions whose passport dat
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.bbc.com/new
+Story: EU sanctions Russian banks, soldiers and athletes 
+    FAIL https://www.euronew
+    FAIL https://www.bloomberg.com/new
+Story: Wildlife officials dart an escaped tiger in India 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.yahoo.com/new
+Story: The Hill
+    FAIL https://thehill.com/homenew
     FAIL https://www.reuter
 
-  Eisenkot pledges a ‘new chapter for Israel’ as wor images_collected=None content_len=494 best=False results=0
-  Trump says Putin agreed to ‘Holiday Ceasefire’ in  images_collected=None content_len=524 best=False results=0
-  Car explodes in central Kyiv, killing 4 people, in images_collected=[] content_len=268 best=True results=1
+  Reuters images_collected=None content_len=562 best=False results=0
+  What Was the Cause of Death for Punch, the Beloved images_collected=None content_len=514 best=False results=0
+  Car Bomb Attack, a First in Kyiv, Unnerves Ukraine images_collected=None content_len=540 best=False results=0
 
