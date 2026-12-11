@@ -1,40 +1,39 @@
-WirTech scrape report — 2026-12-10T23:17:57.508151Z
+WirTech scrape report — 2026-12-11T00:42:11.414246Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 97 (97%)
+With full text: 99 (99%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 12, 'World': 19, 'Other': 28, 'Technology': 8, 'Entertainment': 10, 'Sports': 16, 'Health': 6, 'Science': 1}
+By category: {'Business': 15, 'World': 19, 'Other': 30, 'Sports': 19, 'Entertainment': 9, 'Health': 3, 'Technology': 5}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 241.29s
+Elapsed: 243.43s
 
 --- Debug ---
-Story: Gadi Eisenkot sworn in as Israeli PM, ousting Benj
-    FAIL https://www.theguardian.com/world/2026/dec/10/gadi-ei
+Story: Gadi Eisenkot is Israel’s new leader, winning key 
+    FAIL https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyc
     FAIL https://www.nytime
-Story: Putin’s year-end news conference: What are the key
-    FAIL https://www.aljazeera.com/new
+Story: Flaunting Nuclear Might, Putin Warns Europe of Ris
+    FAIL https://www.nytime
     FAIL https://www.cnn.com/2026/12/10/europe/putin-annual-pre
-Story: Nobel Peace Prize winner Pillay condemns US and Ru
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Vladimir Putin vows to expand Crimea corridor and 
-    FAIL https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Russian ballistic missiles rock Kyiv, key infrastr
     FAIL https://kyivindependent.com/ru
-    FAIL https://www.nytime
+    FAIL https://www.npr.org/2026/12/09/nx-
+Story: Zelenskyy says Russia is preparing more disruption
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Nobel Peace Prize winner Pillay condemns US and Ru
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Canada Will Create Its First Foreign Spy Agency, C
     FAIL https://www.nytime
-    FAIL https://www.cbc.ca/new
-Story: China flexes military muscle at Zhuhai air show as
-    FAIL https://www.reuter
-    FAIL https://edition.cnn.com/2026/12/10/china/air
-Story: Alito warns deportation battles ‘could go on forev
-    FAIL https://www.foxnew
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Greetings from a Nairobi market, where the West's 
+    FAIL https://www.npr.org/2026/12/10/g-
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Hunt for killer tiger intensifies in India as the 
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.bbc.com/new
 
-  Gadi Eisenkot sworn in as Israeli PM, ousting Benj images_collected=None content_len=481 best=False results=0
-  Putin’s year-end news conference: What are the key images_collected=None content_len=492 best=False results=0
-  Nobel Peace Prize winner Pillay condemns US and Ru images_collected=[] content_len=268 best=True results=1
+  Gadi Eisenkot is Israel’s new leader, winning key  images_collected=None content_len=485 best=False results=0
+  Flaunting Nuclear Might, Putin Warns Europe of Ris images_collected=None content_len=559 best=False results=0
+  Russian ballistic missiles rock Kyiv, key infrastr images_collected=None content_len=591 best=False results=0
 
