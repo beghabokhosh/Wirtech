@@ -1,25 +1,28 @@
-WirTech scrape report — 2026-12-11T04:41:27.690604Z
+WirTech scrape report — 2026-12-11T06:39:43.743328Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 99 (99%)
 Fallback used: 0
 By source: {'google_news': 80, 'perplexity': 20}
-By category: {'Business': 11, 'World': 17, 'Other': 30, 'Technology': 17, 'Entertainment': 10, 'Sports': 11, 'Health': 3, 'Science': 1}
+By category: {'Business': 7, 'World': 14, 'Other': 30, 'Sports': 13, 'Technology': 22, 'Health': 2, 'Entertainment': 12}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 242.86s
+Elapsed: 270.66s
 
 --- Debug ---
 Story: Axios
     FAIL https://www.axio
     FAIL https://www.nytime
-Story: Flaunting Nuclear Might, Putin Warns Europe of Ris
-    FAIL https://www.nytime
-    FAIL https://www.cnn.com/2026/12/10/europe/putin-annual-pre
-Story: Canada will create foreign spy service to gather i
+Story: Putin boasts about Russia's position in Ukraine an
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-Story: Nobel Peace Prize laureate Pillay urges Europe to 
+    FAIL https://www.bbc.com/new
+Story: Canada launches first foreign spy agency ‘to deter
+    FAIL https://www.theguardian.com/world/2026/dec/10/canada-launche
+    FAIL https://www.nytime
+Story: EXCLUSIVE: US warns China's expanding arsenal pose
     FAIL https://www.reuter
+    FAIL https://edition.cnn.com/2026/12/10/china/air
+Story: Nobel Peace Prize winner Pillay condemns US and Ru
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Greetings from a Nairobi market, where the West's 
     FAIL https://www.npr.org/2026/12/10/g-
@@ -29,12 +32,9 @@ Story: Brussels stunned as 'toxic Spanish politics' derai
     FAIL https://www.reuter
 Story: Major Sunni Hezbollah ally says Christians will pa
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.aljazeera.com/new
-Story: Germany’s Political Crisis Is Becoming a Problem f
-    FAIL https://www.kyivpo
-    FAIL https://www.dw.com/en/far-right-afd-move
+    FAIL https://www.economi
 
-  Axios images_collected=None content_len=476 best=False results=0
-  Flaunting Nuclear Might, Putin Warns Europe of Ris images_collected=None content_len=547 best=False results=0
-  Canada will create foreign spy service to gather i images_collected=[] content_len=268 best=True results=1
+  Axios images_collected=None content_len=462 best=False results=0
+  Putin boasts about Russia's position in Ukraine an images_collected=[] content_len=268 best=True results=1
+  Canada launches first foreign spy agency ‘to deter images_collected=None content_len=499 best=False results=0
 
