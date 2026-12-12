@@ -1,40 +1,39 @@
-WirTech scrape report — 2026-12-12T11:03:15.841063Z
+WirTech scrape report — 2026-12-12T12:11:33.550735Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 98 (98%)
+With full text: 97 (97%)
 Fallback used: 0
 By source: {'google_news': 81, 'perplexity': 19}
-By category: {'Business': 13, 'World': 14, 'Other': 26, 'Science': 2, 'Entertainment': 13, 'Sports': 25, 'Technology': 5, 'Health': 2}
+By category: {'Business': 11, 'World': 13, 'Other': 30, 'Entertainment': 8, 'Science': 4, 'Health': 3, 'Sports': 27, 'Technology': 4}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 254.17s
+Elapsed: 219.96s
 
 --- Debug ---
-Story: Netanyahu Vows to Fight Israel’s New Government. I
-    FAIL https://www.nytime
-    FAIL https://www.cnn.com/2026/12/11/politic
 Story: A huge blast at a Serbian explosives factory cause
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.reuter
-Story: A pro-business mayor is shaking up France’s presid
-    FAIL https://www.cnbc.com/2026/12/12/david-li
+Story: Netanyahu Vows to Fight Israel’s New Government. I
     FAIL https://www.nytime
+    FAIL https://www.nbcnew
 Story: Modi kicks off trip to repair Canada ties, boost t
     FAIL https://www.reuter
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://news.google.com/rss/articles/CBMigwFBVV95cUxObUF6Y19MN1Z0OHdtQ
 Story: Yemen's Houthis threaten attacks on Riyadh financi
     FAIL https://www.reuter
-    FAIL https://www.aljazeera.com/new
-Story: WSJ
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.ilfoglio.it/en/world/2026/12/11/new
-Story: Supreme Court temporarily halts order that could r
+Story: Death toll from strike on Houthi-run prison climbs
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.nytime
 Story: Harry, Meghan, Altman: What we know about the glob
     FAIL https://www.aljazeera.com/new
-    FAIL https://www.cnn.com/2026/12/11/world/harry-meghan-pa
+    FAIL https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpvcDNSamZYYURyd
+Story: What Was the Cause of Death for Punch, the Beloved
+    FAIL https://www.today.com/health/new
+    FAIL https://www.cnn.com/2026/12/11/a
+Story: Supreme Court temporarily halts order that could r
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 
-  Netanyahu Vows to Fight Israel’s New Government. I images_collected=None content_len=478 best=False results=0
   A huge blast at a Serbian explosives factory cause images_collected=[] content_len=268 best=True results=1
-  A pro-business mayor is shaking up France’s presid images_collected=None content_len=472 best=False results=0
+  Netanyahu Vows to Fight Israel’s New Government. I images_collected=None content_len=503 best=False results=0
+  Modi kicks off trip to repair Canada ties, boost t images_collected=None content_len=540 best=False results=0
 
