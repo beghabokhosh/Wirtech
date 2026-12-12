@@ -1,41 +1,41 @@
-WirTech scrape report — 2026-12-12T05:02:33.365567Z
+WirTech scrape report — 2026-12-12T06:34:13.656578Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
 With full text: 98 (98%)
 Fallback used: 0
 By source: {'google_news': 81, 'perplexity': 19}
-By category: {'Business': 16, 'World': 12, 'Other': 29, 'Technology': 3, 'Sports': 22, 'Entertainment': 12, 'Health': 3, 'Science': 3}
+By category: {'Business': 21, 'World': 10, 'Other': 26, 'Sports': 21, 'Technology': 5, 'Entertainment': 12, 'Health': 3, 'Science': 2}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 250.55s
+Elapsed: 268.54s
 
 --- Debug ---
-Story: Eisenkot pledges a ‘new chapter for Israel’ as wor
-    FAIL https://www.euronew
-    FAIL https://www.cnn.com/2026/12/11/politic
 Story: Yemen's Houthis threaten attacks on Riyadh financi
     FAIL https://www.reuter
     FAIL https://www.aljazeera.com/new
-Story: Air show marks ‘graduation party’ for China’s weap
-    FAIL https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+Story: Eisenkot pledges a ‘new chapter for Israel’ as wor
+    FAIL https://www.euronew
+    FAIL https://www.cnn.com/2026/12/11/politic
 Story: Supreme Court temporarily halts order that could r
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
     FAIL https://www.cnn.com/2026/12/10/politic
-Story: How Canada's Carney and India's Modi are mending r
-    FAIL https://www.bbc.com/new
-    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: WSJ
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://voennoedelo.com/en/po
+    FAIL https://www.ilfoglio.it/en/world/2026/12/11/new
+Story: Modi kicks off trip to repair Canada ties, boost t
+    FAIL https://www.reuter
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
 Story: Harry, Meghan, Altman: What we know about the glob
     FAIL https://www.aljazeera.com/new
-    FAIL https://www.abc.net.au/new
+    FAIL https://www.cnn.com/2026/12/11/world/harry-meghan-pa
 Story: What Was the Cause of Death for Punch, the Beloved
     FAIL https://www.today.com/health/new
     FAIL https://www.nytime
+Story: Car explodes in central Kyiv, killing 4 people, in
+    OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
+    FAIL https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explo
 
-  Eisenkot pledges a ‘new chapter for Israel’ as wor images_collected=None content_len=496 best=False results=0
   Yemen's Houthis threaten attacks on Riyadh financi images_collected=None content_len=466 best=False results=0
-  Air show marks ‘graduation party’ for China’s weap images_collected=[] content_len=268 best=True results=1
+  Eisenkot pledges a ‘new chapter for Israel’ as wor images_collected=None content_len=528 best=False results=0
+  Supreme Court temporarily halts order that could r images_collected=[] content_len=268 best=True results=1
 
