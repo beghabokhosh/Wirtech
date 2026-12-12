@@ -1,41 +1,40 @@
-WirTech scrape report — 2026-12-12T16:11:12.250481Z
+WirTech scrape report — 2026-12-12T17:37:14.021795Z
 Brand: WirTech | is_demo=False
 Total items: 100
 With image: 100 (100%)
-With full text: 92 (92%)
+With full text: 95 (95%)
 Fallback used: 0
 By source: {'google_news': 81, 'perplexity': 19}
-By category: {'Business': 13, 'World': 18, 'Other': 32, 'Sports': 15, 'Science': 2, 'Entertainment': 8, 'Technology': 4, 'Health': 8}
+By category: {'Business': 16, 'World': 16, 'Other': 30, 'Science': 3, 'Entertainment': 7, 'Sports': 12, 'Technology': 6, 'Health': 10}
 Jalali: [{'gregorian': '2026-03-21', 'expected': '1405/01/01', 'got': '1405/01/01', 'ok': True}, {'gregorian': '2026-12-03', 'expected': '1405/09/12', 'got': '1405/09/12', 'ok': True}, {'gregorian': '2024-03-20', 'expected': '1403/01/01', 'got': '1403/01/01', 'ok': True}]
-Elapsed: 240.23s
+Elapsed: 281.8s
 
 --- Debug ---
-Story: Serbian Authorities Are Not Ruling Out Sabotage as
+Story: Serbian Authorities Do Not Rule Out Sabotage in Ex
     FAIL https://www.nytime
-    FAIL https://www.cnn.com/2026/12/12/europe/
+    FAIL https://www.cnn.com/2026/12/12/world/live-new
 Story: Moroccan, Tunisian and Libyan Jewish heritage in I
     FAIL https://www.euronew
     FAIL https://www.nytime
-Story: Catalan separatist Puigdemont returns from exile, 
+Story: Palestinian basketball player among 10 killed in I
     FAIL https://www.reuter
-    FAIL https://www.yahoo.com/new
-Story: What Was the Cause of Death for Punch, the Beloved
-    FAIL https://www.today.com/health/new
-    FAIL https://www.nytime
-Story: Pregnant woman and husband among six killed in Isr
+    FAIL https://www.theguardian.com/world/2026/dec/12/gaza-baby-
+Story: Catalan separatist Puigdemont returns to Spain aft
     FAIL https://www.aljazeera.com/new
     FAIL https://www.bbc.com/new
 Story: Russians attack public transport in Zaporizhzhia f
     FAIL https://www.pravda.com.ua/eng/new
-    FAIL https://www.reuter
+    FAIL https://www.bbc.com/new
+Story: What Was the Cause of Death for Punch, the Beloved
+    FAIL https://www.today.com/health/new
+    FAIL https://www.nytime
 Story: Carney, Modi eye trade deal as Canada shifts from 
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.dw.com/en/india-canada-
 Story: Death toll from strike on Houthi-run prison climbs
     OK https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiw -> 268 chars img=0
-    FAIL https://www.aljazeera.com/new
+    FAIL https://www.nytime
 
-  Serbian Authorities Are Not Ruling Out Sabotage as images_collected=None content_len=581 best=False results=0
-  Moroccan, Tunisian and Libyan Jewish heritage in I images_collected=None content_len=487 best=False results=0
-  Catalan separatist Puigdemont returns from exile,  images_collected=None content_len=499 best=False results=0
+  Serbian Authorities Do Not Rule Out Sabotage in Ex images_collected=None content_len=573 best=False results=0
+  Moroccan, Tunisian and Libyan Jewish heritage in I images_collected=None content_len=488 best=False results=0
+  Palestinian basketball player among 10 killed in I images_collected=None content_len=521 best=False results=0
 
